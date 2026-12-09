@@ -1,0 +1,59 @@
+{{ define "main" }}
+{{- $d := hugo.Data.yayinlar }}
+{{- $tr := eq .Site.Language.Lang "tr" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <p class="muted small">{{ i18n "pubsource" }} {{ i18n "generated" }}: {{ $d.meta.uretim_tarihi }} · {{ len $d.yayinlar }} {{ i18n "pubcount" }}.</p>
+
+  <div class="pubfilter" hidden>
+    <input type="search" id="pubq" placeholder="{{ i18n "search" }}" aria-label="{{ i18n "search" }}">
+    <div role="group">
+      <button type="button" data-t="" aria-pressed="true">{{ i18n "all" }}</button>
+      <button type="button" data-t="makale">{{ i18n "journal" }}</button>
+      <button type="button" data-t="bildiri">{{ i18n "conference" }}</button>
+      <button type="button" data-t="kitap">{{ i18n "book" }} / {{ i18n "chapter" }}</button>
+    </div>
+  </div>
+
+  {{- $types := slice (dict "k" "makale" "t" (i18n "journal")) (dict "k" "bildiri" "t" (i18n "conference")) (dict "k" "kitap" "t" (i18n "book")) (dict "k" "kitap-bolumu" "t" (i18n "chapter")) (dict "k" "diger" "t" (i18n "otherpubs")) }}
+  {{- range $types }}
+    {{- $k := .k }}
+    {{- $items := where $d.yayinlar "tur" $k }}
+    {{- with $items }}
+    <section class="pubsec" data-sec="{{ if eq $k "kitap-bolumu" }}kitap{{ else }}{{ $k }}{{ end }}">
+      <h2>{{ index (dict "makale" (i18n "journal") "bildiri" (i18n "conference") "kitap" (i18n "book") "kitap-bolumu" (i18n "chapter") "diger" (i18n "otherpubs")) $k }} <span class="muted">({{ len . }})</span></h2>
+      <ol class="pubs" reversed>
+      {{- range . }}
+        <li class="pub" data-t="{{ if eq .tur "kitap-bolumu" }}kitap{{ else }}{{ .tur }}{{ end }}">
+          {{- $yaz := slice }}{{ range .yazarlar }}{{ $n := . }}{{ if findRE "S[öo]ylemez" $n }}{{ $yaz = $yaz | append (printf "<b>%s</b>" (htmlEscape $n)) }}{{ else }}{{ $yaz = $yaz | append (htmlEscape $n) }}{{ end }}{{ end }}
+          <span class="au">{{ delimit $yaz ", " | safeHTML }}</span>
+          {{- with .yil }} <span class="yr">({{ . }})</span>{{ end }}.
+          <span class="ti">{{ .baslik }}</span>.
+          {{- with .yayin_yeri }} <i>{{ . }}</i>{{ end }}
+          {{- with .cilt }}, {{ . }}{{ end }}{{ with .sayi }}({{ . }}){{ end }}{{ with .sayfa }}, {{ . }}{{ end }}.
+          {{- with .doi }} <a href="https://doi.org/{{ . }}">doi:{{ . }}</a>{{ end }}
+          {{- with .isbn }} ISBN {{ . }}{{ end }}
+        </li>
+      {{- end }}
+      </ol>
+    </section>
+    {{- end }}
+  {{- end }}
+</article>
+<script>
+(function(){
+  var box=document.querySelector('.pubfilter'); if(!box) return; box.hidden=false;
+  var q=document.getElementById('pubq'), t='', btns=box.querySelectorAll('button');
+  var norm=function(s){return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i');};
+  var pubs=[].slice.call(document.querySelectorAll('.pub')).map(function(li){return {li:li,s:norm(li.textContent)};});
+  function run(){
+    var v=norm(q.value.trim());
+    pubs.forEach(function(p){p.li.hidden=!((!t||p.li.dataset.t===t)&&(!v||p.s.indexOf(v)>=0));});
+    document.querySelectorAll('.pubsec').forEach(function(s){s.hidden=!s.querySelector('.pub:not([hidden])');});
+  }
+  q.addEventListener('input',run);
+  btns.forEach(function(b){b.addEventListener('click',function(){t=b.dataset.t;btns.forEach(function(x){x.setAttribute('aria-pressed',x===b);});run();});});
+})();
+</script>
+{{ end }}

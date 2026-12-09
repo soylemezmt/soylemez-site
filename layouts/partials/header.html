@@ -1,0 +1,39 @@
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ .Site.Home.RelPermalink }}">
+      <span class="brand-name">M. Turan Söylemez</span>
+      <span class="brand-sub">Prof. Dr. · {{ if eq .Site.Language.Lang "tr" }}İTÜ{{ else }}ITU{{ end }}</span>
+    </a>
+    <input type="checkbox" id="navchk" class="navchk" aria-hidden="true" tabindex="-1">
+    <label for="navchk" class="navbtn">{{ i18n "menu" }}</label>
+    <nav class="mainnav" aria-label="{{ i18n "menu" }}">
+        <ul>
+        {{- $cur := . }}
+        {{- range .Site.Menus.main }}
+          {{- $active := or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) }}
+          {{- with .Page }}{{ if and (not $active) (not .IsHome) }}{{ $active = or (eq $cur .) ($cur.IsDescendant .) }}{{ end }}{{ end }}
+          {{- if .HasChildren }}
+          <li class="has-sub">
+            <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}<span class="caret" aria-hidden="true"></span></a>
+            <ul class="sub">
+            {{- range .Children }}
+              {{- $dis := hasPrefix .URL "http" }}
+              <li><a href="{{ .URL }}"{{ if $cur.IsMenuCurrent "main" . }} aria-current="page"{{ end }}{{ if $dis }} rel="noopener"{{ end }}>{{ .Name }}{{ if $dis }} <span class="ext" aria-hidden="true">↗</span>{{ end }}</a></li>
+            {{- end }}
+            </ul>
+          </li>
+          {{- else }}
+          <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}{{ if hasPrefix .URL "http" }} <span class="ext" aria-hidden="true">↗</span>{{ end }}</a></li>
+          {{- end }}
+        {{- end }}
+        </ul>
+    </nav>
+    <div class="lang">
+      {{- if .IsTranslated }}
+        {{- range .Translations }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Lang }}">{{ upper .Language.Lang }}</a>{{ end }}
+      {{- else }}
+        {{- range hugo.Sites }}{{ if ne .Language.Lang $.Site.Language.Lang }}<a href="{{ .Home.RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Lang }}">{{ upper .Language.Lang }}</a>{{ end }}{{ end }}
+      {{- end }}
+    </div>
+  </div>
+</header>

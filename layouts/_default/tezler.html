@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $all := sort (append hugo.Data.tezler_ana_kayit hugo.Data.tezler_wp) "yil" "desc" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{- range slice (dict "k" "doktora" "t" (i18n "phd")) (dict "k" "yuksek-lisans" "t" (i18n "msc")) (dict "k" "suren-yl" "t" (i18n "ongoing")) }}
+    {{- $sec := . }}
+    {{- with where $all "duzey" .k }}
+    <h2>{{ $sec.t }} <span class="muted">({{ len . }})</span></h2>
+    <ol class="theses" reversed>
+      {{- range . }}
+      <li>
+        {{ with .yil }}<span class="yr">{{ . }}</span> · {{ end }}<strong>{{ .ogrenci }}</strong> — {{ if .konu }}<span class="muted">{{ i18n "topic" }}:</span> {{ end }}<span class="ti">{{ .baslik }}</span>{{ with .program }}. <span class="muted">{{ . }}</span>{{ end }}{{ with .not }} <span class="muted small">({{ . }})</span>{{ end }}
+      </li>
+      {{- end }}
+    </ol>
+    {{- end }}
+  {{- end }}
+</article>
+{{ end }}

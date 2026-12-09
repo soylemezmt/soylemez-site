@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <ul class="profiles">
+      {{- range hugo.Data.profiller }}<li><a href="{{ .url }}" rel="me noopener">{{ .ad }}</a></li>{{ end }}
+    </ul>
+    <p>
+      © {{ now.Year }} Mehmet Turan Söylemez ·
+      <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a> ·
+      <a href="https://web.itu.edu.tr/soylemezm/eski/">{{ i18n "oldhome" }}</a>
+    </p>
+  </div>
+</footer>

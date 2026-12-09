@@ -1,0 +1,25 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome (printf "Prof. Dr. %s" .Site.Title) (printf "%s · %s" .Title .Site.Title) }}
+<title>{{ $title }}</title>
+{{- $desc := .Description | default .Summary | default .Site.Language.Params.description | plainify | truncate 160 }}
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="Mehmet Turan Söylemez">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{- end }}
+{{- if .IsTranslated }}{{ range .AllTranslations }}{{ if eq .Language.Lang "tr" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}{{ end }}
+<meta property="og:type" content="{{ if .IsHome }}profile{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ replace .Site.Language.Locale "-" "_" }}">
+{{- with resources.Get .Site.Params.photo }}{{ with .Fill "600x600 Center" }}
+<meta property="og:image" content="{{ .Permalink }}">
+{{- end }}{{ end }}
+{{- with .Draft }}<meta name="robots" content="noindex">{{ end }}
+{{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{{- if .IsHome }}{{ partial "jsonld-person.html" . }}{{ end }}

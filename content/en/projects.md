@@ -1,0 +1,16 @@
+---
+title: "Projects and Industry"
+translationKey: "projects"
+layout: "projeler"
+aliases: ["/projeler/"]
+---
+
+A large part of my academic work grew out of joint projects with the railway industry: traction power and
+operation simulations, signalling and interlocking design, safety assessments and consultancy. Project titles
+below are given in their original (mostly Turkish) form.
+
+## HISIM Technology
+
+[HISIM Technology](https://hisim.com.tr/), which I co-founded in 2016 and have been running as general manager
+since then, develops simulation and engineering solutions for railway systems at ITU ARI Teknokent. The railway
+operation and traction power simulation software [SimuX](http://www.simulatorx.com/) is a product of this work.

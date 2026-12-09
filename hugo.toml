@@ -1,0 +1,290 @@
+baseURL = "https://soylemez.com/"
+title = "M. Turan Söylemez"
+defaultContentLanguage = "tr"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+timeZone = "Europe/Istanbul"
+
+[markup.goldmark.renderer]
+  unsafe = true   # taşınan sayfalardaki tablolar HTML olarak duruyor
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+[imaging]
+  resampleFilter = "Lanczos"
+  [imaging.jpeg]
+    quality = 82
+  [imaging.webp]
+    quality = 80
+
+[sitemap]
+  changeFreq = "monthly"
+
+[params]
+  orcid = "0000-0002-7600-0707"
+  scopus = "7003470187"
+  researcherid = "O-3333-2013"
+  openalex = "A5059955311"
+  email = "soylemezm@itu.edu.tr"
+  phone = "+90 212 285 35 70"
+  photo = "img/m-turan-soylemez.jpg"
+
+[languages]
+  [languages.tr]
+    label = "Türkçe"
+    locale = "tr-TR"
+    weight = 1
+    contentDir = "content/tr"
+    [languages.tr.params]
+      description = "Prof. Dr. M. Turan Söylemez — İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Bölümü öğretim üyesi. Dayanıklı kontrol, PID kontrol, raylı sistem sinyalizasyonu ve benzetimi."
+      jobTitle = "Profesör"
+      affiliation = "İstanbul Teknik Üniversitesi, Kontrol ve Otomasyon Mühendisliği Bölümü"
+  [languages.en]
+    label = "English"
+    locale = "en-GB"
+    weight = 2
+    contentDir = "content/en"
+    [languages.en.params]
+      description = "Prof. Dr. M. Turan Söylemez — Professor at the Control and Automation Engineering Department, Istanbul Technical University. Robust control, PID control, railway signalling and simulation."
+      jobTitle = "Professor"
+      affiliation = "Istanbul Technical University, Control and Automation Engineering Department"
+
+# Menüler (alt menüler parent = üst öğenin identifier değeri)
+[[languages.tr.menus.main]]
+  name = "Ana Sayfa"
+  pageRef = "/"
+  identifier = "home"
+  weight = 1
+[[languages.tr.menus.main]]
+  name = "Araştırma"
+  pageRef = "/arastirma"
+  identifier = "arastirma"
+  weight = 2
+[[languages.tr.menus.main]]
+  name = "Projeler"
+  pageRef = "/projeler"
+  parent = "arastirma"
+  weight = 1
+[[languages.tr.menus.main]]
+  name = "Yayınlar"
+  pageRef = "/yayinlar"
+  parent = "arastirma"
+  weight = 2
+[[languages.tr.menus.main]]
+  name = "Öğrenciler ve Tezler"
+  pageRef = "/ogrenciler"
+  parent = "arastirma"
+  weight = 3
+[[languages.tr.menus.main]]
+  name = "Tez Konuları"
+  pageRef = "/tez-konulari"
+  parent = "arastirma"
+  weight = 4
+[[languages.tr.menus.main]]
+  name = "Dersler"
+  pageRef = "/dersler"
+  identifier = "dersler"
+  weight = 3
+[[languages.tr.menus.main]]
+  name = "KON 314 – Kontrol Sistem Tasarımı"
+  pageRef = "/dersler/kon314"
+  parent = "dersler"
+  weight = 1
+[[languages.tr.menus.main]]
+  name = "KON 314E – Control System Design"
+  pageRef = "/dersler/kon314e"
+  parent = "dersler"
+  weight = 2
+[[languages.tr.menus.main]]
+  name = "KON 411 – Kontrol Laboratuvarı"
+  pageRef = "/dersler/kon411"
+  parent = "dersler"
+  weight = 3
+[[languages.tr.menus.main]]
+  name = "KOM 501E – Control of Systems with Parameter Uncertainties"
+  pageRef = "/dersler/kom501e"
+  parent = "dersler"
+  weight = 4
+[[languages.tr.menus.main]]
+  name = "KOM 604E – Robust Control Systems"
+  pageRef = "/dersler/kom604e"
+  parent = "dersler"
+  weight = 5
+[[languages.tr.menus.main]]
+  name = "RSM 511E – Railway Signalling System"
+  url = "http://www.rsm.itu.edu.tr/tr/program/rsm511e/"
+  parent = "dersler"
+  weight = 6
+[[languages.tr.menus.main]]
+  name = "Blog"
+  pageRef = "/blog"
+  identifier = "blog"
+  weight = 4
+[[languages.tr.menus.main]]
+  name = "Karadeniz Fıkraları"
+  pageRef = "/blog/karadeniz-fikralari"
+  parent = "blog"
+  weight = 1
+[[languages.tr.menus.main]]
+  name = "Nasreddin Hoca"
+  pageRef = "/blog/nasreddin-hoca"
+  parent = "blog"
+  weight = 2
+[[languages.tr.menus.main]]
+  name = "Diğer Fıkralar"
+  pageRef = "/blog/diger-fikralar"
+  parent = "blog"
+  weight = 3
+[[languages.tr.menus.main]]
+  name = "Düşündüren Hikâyeler"
+  pageRef = "/blog/dusunduren-hikayeler"
+  parent = "blog"
+  weight = 4
+[[languages.tr.menus.main]]
+  name = "Özlü Sözler"
+  pageRef = "/blog/ozlu-sozler"
+  parent = "blog"
+  weight = 5
+[[languages.tr.menus.main]]
+  name = "Şiir"
+  pageRef = "/blog/siir"
+  parent = "blog"
+  weight = 6
+[[languages.tr.menus.main]]
+  name = "Galeri"
+  pageRef = "/galeri"
+  identifier = "galeri"
+  weight = 5
+[[languages.tr.menus.main]]
+  name = "CV"
+  pageRef = "/cv"
+  identifier = "cv"
+  weight = 6
+[[languages.tr.menus.main]]
+  name = "İletişim"
+  pageRef = "/iletisim"
+  identifier = "iletisim"
+  weight = 7
+[[languages.tr.menus.main]]
+  name = "Eski Ev Sayfam"
+  url = "https://web.itu.edu.tr/soylemezm/eski/"
+  identifier = "eski"
+  weight = 8
+
+[[languages.en.menus.main]]
+  name = "Home"
+  pageRef = "/"
+  identifier = "home"
+  weight = 1
+[[languages.en.menus.main]]
+  name = "Research"
+  pageRef = "/research"
+  identifier = "research"
+  weight = 2
+[[languages.en.menus.main]]
+  name = "Projects"
+  pageRef = "/projects"
+  parent = "research"
+  weight = 1
+[[languages.en.menus.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  parent = "research"
+  weight = 2
+[[languages.en.menus.main]]
+  name = "Students and Theses"
+  pageRef = "/students"
+  parent = "research"
+  weight = 3
+[[languages.en.menus.main]]
+  name = "Thesis Topics"
+  pageRef = "/thesis-topics"
+  parent = "research"
+  weight = 4
+[[languages.en.menus.main]]
+  name = "Teaching"
+  pageRef = "/teaching"
+  identifier = "teaching"
+  weight = 3
+[[languages.en.menus.main]]
+  name = "KON 314 – Kontrol Sistem Tasarımı (TR)"
+  pageRef = "/teaching/kon314"
+  parent = "teaching"
+  weight = 1
+[[languages.en.menus.main]]
+  name = "KON 314E – Control System Design"
+  pageRef = "/teaching/kon314e"
+  parent = "teaching"
+  weight = 2
+[[languages.en.menus.main]]
+  name = "KON 411E – Control Laboratory"
+  pageRef = "/teaching/kon411e"
+  parent = "teaching"
+  weight = 3
+[[languages.en.menus.main]]
+  name = "KOM 501E – Control of Systems with Parameter Uncertainties"
+  pageRef = "/teaching/kom501e"
+  parent = "teaching"
+  weight = 4
+[[languages.en.menus.main]]
+  name = "KOM 604E – Robust Control Systems"
+  pageRef = "/teaching/kom604e"
+  parent = "teaching"
+  weight = 5
+[[languages.en.menus.main]]
+  name = "RSM 511E – Railway Signalling System"
+  url = "http://www.rsm.itu.edu.tr/tr/program/rsm511e/"
+  parent = "teaching"
+  weight = 6
+[[languages.en.menus.main]]
+  name = "Blog"
+  pageRef = "/blog"
+  identifier = "blog"
+  weight = 4
+[[languages.en.menus.main]]
+  name = "Jokes"
+  pageRef = "/blog/jokes"
+  parent = "blog"
+  weight = 1
+[[languages.en.menus.main]]
+  name = "Short Jokes"
+  pageRef = "/blog/short-jokes"
+  parent = "blog"
+  weight = 2
+[[languages.en.menus.main]]
+  name = "I've Learned"
+  pageRef = "/blog/ive-learned"
+  parent = "blog"
+  weight = 3
+[[languages.en.menus.main]]
+  name = "Short Stories"
+  pageRef = "/blog/short-stories"
+  parent = "blog"
+  weight = 4
+[[languages.en.menus.main]]
+  name = "The Revenge"
+  pageRef = "/blog/the-revenge"
+  parent = "blog"
+  weight = 5
+[[languages.en.menus.main]]
+  name = "Gallery"
+  pageRef = "/gallery"
+  identifier = "gallery"
+  weight = 5
+[[languages.en.menus.main]]
+  name = "CV"
+  pageRef = "/cv"
+  identifier = "cv"
+  weight = 6
+[[languages.en.menus.main]]
+  name = "Contact"
+  pageRef = "/contact"
+  identifier = "contact"
+  weight = 7
+[[languages.en.menus.main]]
+  name = "Old Home Page"
+  url = "https://web.itu.edu.tr/soylemezm/eski/"
+  identifier = "eski"
+  weight = 8

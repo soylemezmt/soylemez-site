@@ -1,0 +1,66 @@
+# Yayından önce kararınızı bekleyen konular
+
+Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyografiler bugünkü siteden (10/2025)
+**aynen** taşındı. Aşağıdakiler sizin onayınızı ya da bilginizi bekliyor.
+
+## A. İçerikte çelişkiler (Ana Kayıt'ta da işaretli)
+
+1. **Sayılar biyografide tutarsız.** TR: "1 kitap, 28 dergi makalesi, 150+ bildiri; 8 doktora, 45+ YL".
+   EN: "150+ makale; 10 doktora, ~60 YL". İTÜ Akademi: 11 doktora, 52 YL. Yayınlar sayfasında bugün 75 dergi
+   makalesi ve 143 bildiri listeleniyor (ORCID + OpenAlex + eski site + Ana Kayıt, tekrarlar elenmiş; ulusal ve
+   indekslenmeyen yayınlar dahil). Öğrenciler sayfasında 11 doktora ve 49 YL var.
+   → Biyografideki sayılar güncellensin mi, yoksa sayı vermeyelim mi?
+2. **IFAC TC 9.x:** TR biyografi "TC 9.2, 2009–2012", EN biyografi "TC 9.3, 2011–2013". Hangisi doğru?
+3. **Tarihler TR ve EN biyografide farklı:** Elektrik Müh. Böl. Bşk. Yrd. (2002–2008 / 2003–2008), Kontrol Müh. Böl.
+   Bşk. Yrd. (2008–2010 / 2008–2013), Shift2Rail Bilimsel Komite (2015–2023 / 2016–2023). CV sayfası her dilde kendi
+   biyografisini izliyor.
+4. **Tezler:** Ersin Atabay tezi (EU25 "2020, tamamlandı", YÖK24 "devam ediyor") listede yok. Canevi ve Akyol
+   doktoraları İTÜ Akademi'ye göre tamamlanmış diye listelendi. 2019–2021 arası bitmiş YL tezleri eksik:
+   Akademi 52 diyor, sitede 49 var. Ünal, Sulak, Solak ve Kaya tezlerinin yalnız konusu biliniyor (Akademi özeti); sitede "Konu:" diye gösteriliyor.
+   Çiftcioğlu tezinin başlığı Ana Kayıt'ta kısaltılmış ("On the trail of west–east signalling interoperability: …");
+   sitede Türkçe konu özetiyle duruyor. Bu beş tezin tam başlıkları lazım.
+5. **Projeler:** HISIM/İTÜ'nün 2021 sonrası endüstriyel projeleri listede yok (Ana Kayıt §6: "listeyi sizden
+   almam gerekiyor").
+6. **Bölüm adı:** Ana sayfada "Kontrol ve Otomasyon Mühendisliği Bölüm Başkanı (2024–)" yazıyor (10/2025
+   biyografisi ve İTÜ Akademi). EU25 ve YÖK24 "Robotik ve Otonom Sistemler Müh." diyor.
+
+## B. Taşıma kararları (değiştirmek isterseniz kolay)
+
+7. **Eski CV sayfasındaki kişisel bilgiler** (doğum yeri, medeni hâl, lise, TOEFL/KPDS puanları, eski programlama
+   dilleri listesi) yeni CV sayfasına **alınmadı**. Metni `_kaynak/wordpress-export/md/tr-cv.md` içinde duruyor.
+8. **Blog** (10.12.2026) eski ev sayfasının "Interests" bölümünden dolduruldu ve yayında: TR'de Karadeniz Fıkraları,
+   Nasreddin Hoca, Diğer Fıkralar, Düşündüren Hikâyeler, Özlü Sözler, Şiir; EN'de Jokes, Short Jokes, I've Learned,
+   Short Stories ve kendi öykünüz The Revenge. Metinler eskisi gibi bırakıldı (bir kısmı Türkçe karaktersiz yazılmış;
+   yalnız başlıklar düzeltildi). Alınmayanlar: Cahit Sıtkı Tarancı'nın "Otuz Beş Yaş" şiiri (telif süresi 1.1.2027'de
+   doluyor) ve İbrahim Okur'un "Black-Sea Anecdotes" derlemesi (başka yazarın eseri; EN blogdan eski sayfaya bağlantı
+   var). TR blogun giriş paragrafı eski İngilizce metninizin benim çevirim, gözden geçirin. Eski WordPress
+   taslakları `_kaynak/Önceki sürüm 2026-12-09 blog taslakları/` klasöründe. Boş "Kontrol Mühendisliği Nedir?"
+   yazısı taşınmadı.
+9. **Eski "Görevler" sayfası** (2016–2017 tarihli, "Aktif" yazan bitmiş görevlerle) taşınmadı. CV sayfasındaki
+   görev listesi 10/2025 biyografisinden üretildi. `/gorevler/` adresi CV sayfasına yönleniyor.
+10. Ana sayfadaki **logo ızgarası** (İTÜ, IEEE, IFAC … logoları) yerine yalın bir bağlantı satırı kondu. Eski bağlantılardan
+    shift2rail.org, cedm.itu.edu.tr ve fbe.itu.edu.tr çıkarıldı (kurumlar adını değiştirdi). Çalışmayan TOK (`/tr`, `/en`),
+    EEF ve IEEE VTS standart bağlantıları çalışan adreslerle değiştirildi. ResearchGate, LinkedIn ve İTÜ Research
+    bağlantıları bot korumasıyla açılmadığı için doğrulanamadı (eski siteden / Ana Kayıt'tan alındı).
+11. **Yeni yazdığım kısa metinler** (gözden geçirin): Araştırma sayfasının giriş paragrafı, Projeler sayfasındaki
+    HISIM paragrafı ve ana sayfadaki tek cümlelik tanıtım (`lead`). EN ilgi alanlarındaki "Modelling and Simulation
+    of Multiagent Systems" maddesini, TR'deki karşılığına uyması için "…of Railway Systems" yaptım.
+12. **Profil fotoğrafı** 2011 tarihli (eski siteden). Yenisi varsa `assets/img/m-turan-soylemez.jpg`'nin yerine konabilir.
+13. **CV PDF'i** şu an `Europass-CV-20261209-Söylemez-EN-TASLAK.pdf`'in kopyası. Son hâli hazır olunca
+    `static/cv/M-Turan-Soylemez-CV-EN.pdf` değiştirilmeli.
+14. **Ders sayfaları** eski siteden olduğu gibi taşındı (KON 314: 2026 Bahar, KOM 501E: 2026 Güz ders planları).
+    Her dönem başında bu Markdown dosyaları güncellenmeli.
+15. **Google Scholar profili yok.** Footer'daki eski "Scholar arama" bağlantısı kaldırıldı. Profil açılırsa
+    `data/profiller.json`'a eklenir.
+
+16b. **Yayın listesi** ORCID'de olmayan 2021–2024 eserlerinin çoğunu OpenAlex'ten alıyor. ORCID kaydınızı
+    tamamlamanız (OpenAlex/Crossref'ten içe aktarma) listeyi daha güvenilir kılar. TOK 2022/2023 bildirileri
+    (Ana Kayıt: "7 bildiri, tam liste YÖKSİS'ten alınacak") hiçbir açık kaynakta bulunamadı.
+
+16c. **Menü** eski sitedeki gibi alt menülü: Araştırma ▸ Projeler, Yayınlar, Öğrenciler ve Tezler, Tez Konuları;
+    Dersler ▸ dersler + RSM 511E; Blog ▸ yazılar; sonda "Eski Ev Sayfam". Eski sitedeki "Görevler" menüde yok (CV'ye
+    yönleniyor).
+
+## C. Barındırma
+
+16. GitHub Pages mi, Turhost mu? (Karşılaştırma ve öneri: `YAYIN-VE-DNS-YONERGESI.md`.)

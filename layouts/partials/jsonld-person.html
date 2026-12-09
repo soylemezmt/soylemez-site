@@ -1,0 +1,29 @@
+{{- $p := .Site.Params -}}
+{{- $same := slice -}}
+{{- range hugo.Data.profiller }}{{ $same = $same | append .url }}{{ end -}}
+{{- $img := "" -}}
+{{- with resources.Get $p.photo }}{{ with .Fill "600x600 Center" }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "@id" (printf "%s#person" site.Home.Permalink)
+  "name" "Mehmet Turan Söylemez"
+  "alternateName" (slice "M. Turan Söylemez" "Turan Söylemez" "M. T. Söylemez")
+  "honorificPrefix" "Prof. Dr."
+  "jobTitle" .Site.Language.Params.jobTitle
+  "url" site.Home.Permalink
+  "image" $img
+  "email" (printf "mailto:%s" $p.email)
+  "telephone" $p.phone
+  "worksFor" (dict "@type" "CollegeOrUniversity" "name" .Site.Language.Params.affiliation "url" "https://www.itu.edu.tr")
+  "alumniOf" (slice
+      (dict "@type" "CollegeOrUniversity" "name" "University of Manchester Institute of Science and Technology (UMIST)")
+      (dict "@type" "CollegeOrUniversity" "name" "İstanbul Teknik Üniversitesi"))
+  "knowsAbout" (slice "Robust control" "PID control" "Pole assignment" "Time-delay systems" "Multi-agent systems" "Railway signalling" "Railway simulation" "Traction power")
+  "sameAs" $same
+  "identifier" (slice
+      (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" $p.orcid)
+      (dict "@type" "PropertyValue" "propertyID" "Scopus Author ID" "value" $p.scopus)
+      (dict "@type" "PropertyValue" "propertyID" "ResearcherID" "value" $p.researcherid))
+-}}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>

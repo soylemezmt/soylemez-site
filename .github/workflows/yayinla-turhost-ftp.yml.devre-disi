@@ -1,0 +1,41 @@
+# Turhost (veya başka bir FTP'li paylaşımlı barındırma) seçilirse kullanılacak iş akışı.
+# Etkinleştirmek için: dosya adının sonundaki ".devre-disi" ekini kaldırın ve GitHub'da
+# Settings → Secrets and variables → Actions altına FTP_SUNUCU, FTP_KULLANICI, FTP_SIFRE ekleyin
+# (bu bilgileri Turhost panelinden siz girersiniz).
+name: Turhost'a FTP ile yayınla
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+
+env:
+  HUGO_VERSION: 0.171.2
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Yayın listesini tazele
+        continue-on-error: true
+        run: python _kaynak/araclar/guncelle_yayinlar.py
+      - name: Hugo kur ve derle
+        run: |
+          wget -q -O hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i hugo.deb
+          hugo --gc --minify
+      - name: FTP ile gönder (yalnız değişen dosyalar)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SUNUCU }}
+          username: ${{ secrets.FTP_KULLANICI }}
+          password: ${{ secrets.FTP_SIFRE }}
+          protocol: ftps
+          local-dir: ./public/
+          server-dir: ./public_html/

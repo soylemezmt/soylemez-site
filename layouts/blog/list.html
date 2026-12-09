@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{- $sayfalar := .Pages }}
+  {{- $gruplu := slice }}
+  {{- range .Params.kategoriler }}
+    {{- $k := . }}
+    {{- $ps := where $sayfalar "Params.kategori" $k }}
+    {{- if $ps }}
+  <h2>{{ $k }}</h2>
+  <ul class="cards">
+    {{- range $ps.ByWeight }}{{ partial "blog-kart.html" . }}{{ end }}
+  </ul>
+    {{- end }}
+    {{- $gruplu = $gruplu | append $ps }}
+  {{- end }}
+  {{- $digerleri := complement $gruplu $sayfalar }}
+  {{- with $digerleri }}
+  {{- if $.Params.kategoriler }}<h2>{{ i18n "posts" }}</h2>{{ end }}
+  <ul class="cards">
+    {{- range .ByDate.Reverse }}{{ partial "blog-kart.html" . }}{{ end }}
+  </ul>
+  {{- end }}
+  {{- if not $sayfalar }}<p class="muted">{{ i18n "noposts" }}</p>{{ end }}
+</article>
+{{ end }}

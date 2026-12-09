@@ -1,0 +1,5 @@
+<li>
+  <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>
+  {{- if not .Params.koleksiyon }}<span class="muted small"> · {{ .Date.Format "2006-01-02" }}</span>{{ end }}
+  {{- with .Description }}<p>{{ . }}</p>{{ end }}
+</li>

@@ -1,0 +1,425 @@
+[
+ {
+  "duzey": "doktora",
+  "yil": 2019,
+  "ogrenci": "E Dincel",
+  "baslik": "Robust Dominant Pole Placement with Low Order Controllers",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2017,
+  "ogrenci": "İ Mutlu",
+  "baslik": "Determination of Parameter Regions for Diagonal Dominance and Stability of MIMO Systems",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2017,
+  "ogrenci": "Ö Ararat",
+  "baslik": "Slip-Slide Control System for Railway Vehicles",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2016,
+  "ogrenci": "B S Nesimioğlu",
+  "baslik": "Calculation of All Stabilizing Low-Order Controllers for Time-Delay Systems and Effects of the Positive Feedback to the Stability",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2014,
+  "ogrenci": "M S Durmuş",
+  "baslik": "A Control and Automation Engineering Approach to Railway Interlocking System Design",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2009,
+  "ogrenci": "İ Üstoğlu",
+  "baslik": "Analysis and Design of Fixed Order Stabilizing Controllers for SISO and TITO Systems: A Computer Algebra Point of View",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2008,
+  "ogrenci": "N Bayhan",
+  "baslik": "Robust P and PI Controller Design",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2008,
+  "ogrenci": "S Açıkbaş",
+  "baslik": "Energy Efficient Train Scheduling for Multi-Train Multi-Line Railway Systems",
+  "program": "Electrical Engineering Program",
+  "not": "co-supervisor: Prof. Dr. Adnan Kaypmaz",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2019,
+  "ogrenci": "E Büyükakıncak",
+  "baslik": "Analysis of Energy Efficiency by Coasting Application on ERTMS/ETCS Fitted Railway Lines that have Different Gradient Profiles and Maximum Operating Speed",
+  "program": "Railway Systems Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2019,
+  "ogrenci": "A Ateş",
+  "baslik": "Comparison of Disturbance Resolution between Timetable-Based and Headway-Based Regulations: A Case Study of MARMARAY",
+  "program": "Railway Systems Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2018,
+  "ogrenci": "M A Baydar",
+  "baslik": "Raylı Sistemlerde Tasarım ve Test Süreçlerinde İyileştirmeler",
+  "program": "Railway Systems Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2018,
+  "ogrenci": "B Sir",
+  "baslik": "Raylı Sistem Araçlarında Cer Motorlarının Modellenmesi ve Bulanık Kontrolü",
+  "program": "Railway Systems Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2018,
+  "ogrenci": "H Aydın",
+  "baslik": "Otomatik Tam Bariyerli Hemzemin Geçit Sisteminin Kontrolü ve Emniyet Analizi",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2017,
+  "ogrenci": "F Hacıoğlu",
+  "baslik": "Multiagent Intersection Management Considering Energy Consumption",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2017,
+  "ogrenci": "V Söylemez",
+  "baslik": "CBTC ve Fallback Sistemlerin Kullanılabilirlik Değerlendirmesi",
+  "program": "Railway Systems Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2017,
+  "ogrenci": "M Saraoğlu",
+  "baslik": "Simulation-Based Tool for Error Propogation Analysis of Simulink Models",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "M Cibooğlu",
+  "baslik": "Hybrid Controller Approach for Autonomous Vehicle Path Tracking Problem",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "A ElHayek",
+  "baslik": "Designing, Verification and Validation of Railway Signaling Systems Using Coloured Petri Nets",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "O Kırbıyık",
+  "baslik": "Automatic Control of Half Barrier Level Crossing Systems and The Risk Model",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "S Rostami",
+  "baslik": "Control of Multi-Agent Systems",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "E Balkış",
+  "baslik": "Fractional Order PI Controller Design for First Order System with Dead Time",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "İ E Akyol",
+  "baslik": "Position Sensorless Field Oriented Control of IPMSM Under Parameter Uncertainties",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2016,
+  "ogrenci": "T Bodrumlu",
+  "baslik": "Modelling and Control of the Qball X4 Quadrotor System Based on PID and Fuzzy Logic Structure",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2015,
+  "ogrenci": "İ Yakın",
+  "baslik": "Reliability Availability Maintainability Safety (RAMS) Management of Railway Signalling Systems & FMES-FTA Analysis Application",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2012,
+  "ogrenci": "S F Avşar",
+  "baslik": "Katsayı Diyagramı Yöntemi ve Çeşitli Uygulamaları",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2012,
+  "ogrenci": "K Akın",
+  "baslik": "Sabit Kanatlı İnsansız Hava Aracının Dikey Uçuş Kontrolü",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "D Yıldırım",
+  "baslik": "An Algorithm for Decoupling and Pole Assignment of Linear Multivariable Systems",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "M Tekin",
+  "baslik": "Antenna Control with PI, LQG and H ∞ Controllers",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "U Yıldırım",
+  "baslik": "Calculation of All Stabilizing PID Controllers for Linear Systems: A Computer Algebra Approach",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "S Türk",
+  "baslik": "Automatic Interlocking Algorithm and Code Generation Method for Railway Transportation Signalization Systems",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "A Sonat",
+  "baslik": "Interlocking Table Design and Automatic Code Generation with Automaton Approach in Rail Transportation Systems",
+  "program": "Control and Automation Engineering Program",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "B Birol",
+  "baslik": "Elektrikli Ulaşım Sistemlerinde Sinyalizasyon",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2010,
+  "ogrenci": "Ö T Çalışkan",
+  "baslik": "Hava Trafik Kontrolünde Çarpışmaların Çözümlenmesi",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı, İngilizce",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "B S Nesimioğlu",
+  "baslik": "Zaman Gecikmeli Sistemler için Düşük Mertebeli Kontrolör Tasarımı",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "C Karaca",
+  "baslik": "Altı Bacaklı Robotik Platformun Modellenmesi, Kontrolü ve Gerçek Zamanlı Sistem Uygulaması",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "İ M C Uygan",
+  "baslik": "Uyarlamalı Melez Araç Kontrolü",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "E Akgök",
+  "baslik": "Petri Ağları ile Demiryolu Anklaşman ve Sinyalizasyon Tasarımı",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "Ö E Avşaroğulları",
+  "baslik": "Anklaşman Sistemleri için Raylı Sistem Sinyalizasyon Simülasyonu ve SCADA Tasarımı Projesi",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2008,
+  "ogrenci": "U Özdemir",
+  "baslik": "Sabit Kanatlı Uçakların Uçuş Benzetimi ve Kontrolü",
+  "program": "Uçak ve Uzay Mühendisliği Programı",
+  "not": "eş danışman: Prof. Dr. M. Ş. Kavsaoğlu",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2008,
+  "ogrenci": "E Börü",
+  "baslik": "Top-Plaka Deney Setinin Tasarım ve Kontrolü",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2007,
+  "ogrenci": "B Aytekin",
+  "baslik": "Endüksiyon Ocak Elektronik Kontrol Sistem Tasarımı",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2007,
+  "ogrenci": "S Ekinci",
+  "baslik": "Bir (İHA) İnsansız Hava Aaracı ve Uçuş Kontrol Sisteminin Tasarımı",
+  "program": "Mekatronik Mühendisliği Programı (eşdanışman: Yrd. Doç. Dr. Hayri Acar)",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2006,
+  "ogrenci": "E M Bozkurt",
+  "baslik": "Numerik Kutup Yerleştirme İşleminde Hata Analizi",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2006,
+  "ogrenci": "D Toklu",
+  "baslik": "Görsel Final Kalite Kontrol Sistemleri",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2005,
+  "ogrenci": "Ö C Özkan",
+  "baslik": "Dayanıklı PID Kontrolör Tasarımı",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2005,
+  "ogrenci": "F Köse",
+  "baslik": "Dişli Çark Hatalarının Görüntü İşleme Yöntemleri ile Ölçümü",
+  "program": "Mekatronik Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2003,
+  "ogrenci": "A Doğancı",
+  "baslik": "F16 Uçağının Boylamsal Hareketinin Dayanıklı Kontrolü",
+  "program": "Kontrol Sistemleri ve Otomasyon Mühendisliği Programı",
+  "not": "",
+  "kaynak": "Eski site (2019)"
+ }
+]

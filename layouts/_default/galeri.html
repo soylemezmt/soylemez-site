@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <div class="gallery">
+    {{- range (resources.Match "galeri/*.jpg") }}
+      {{- $img := . }}
+      {{- $th := $img.Fill "400x300 Smart webp" }}
+      {{- $big := $img.Fit "1800x1800 webp" }}
+      <a href="{{ $big.RelPermalink }}"><img src="{{ $th.RelPermalink }}" width="{{ $th.Width }}" height="{{ $th.Height }}" loading="lazy" alt="{{ i18n "photo" }}: {{ $img.Name | path.Base | replaceRE `\.\w+$` "" }}"></a>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

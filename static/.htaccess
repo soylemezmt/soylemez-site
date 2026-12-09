@@ -1,0 +1,20 @@
+# Yalnız Apache sunucularda (ör. Turhost paylaşımlı barındırma) kullanılır; GitHub Pages / Cloudflare Pages yok sayar.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # HTTPS'e ve www'suz adrese yönlendir (SSL sertifikası kurulduktan SONRA etkinleştirin: aşağıdaki iki satırın başındaki # işaretini kaldırın)
+  # RewriteCond %{HTTPS} off [OR]
+  # RewriteCond %{HTTP_HOST} ^www\. [NC]
+  # RewriteRule ^ https://soylemez.com%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  <FilesMatch "\.(css|js|webp|jpg|png|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
