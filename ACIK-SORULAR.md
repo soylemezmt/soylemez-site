@@ -89,3 +89,12 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
     yalnız alan adının kökünde okunur: soylemez.com bu siteye geçince etkili olur. Sizin yapmanız gerekenler:
     Google Search Console ve Bing Webmaster'da siteyi doğrulayıp site haritasını göndermek; ORCID, Scopus,
     İTÜ Akademi, LinkedIn, ResearchGate profillerinde web sitesi olarak soylemez.com'u göstermek.
+24. **Site–CV eşitlemesi (2026-12-10, Europass CV TR/EN):** CV sayfaları, biyografiler, görev hattı, projeler
+    (67: 19 Ar-Ge + 48 seçilmiş endüstriyel, TR/EN) ve tezler (11 doktora, 56 YL) CV'ye göre güncellendi. Eski
+    `projeler.json` ve `tezler_ana_kayit.json` `_kaynak/Önceki sürüm/` klasöründe. Açık kalanlar:
+    - Yayınlar sayfası hâlâ ORCID tabanlı 225 kayıt (sınıflama da farklı: 75 makale / 143 bildiri); CV 245
+      (47 makale / 194 bildiri). Eşitleme ayrı bir iş.
+      → 2026-12-10 yapıldı: CV'ye CoDIT 2014 ve ACATTA 2013 bildirileri eklendi; site ve CV artık 247 yayın
+      (47 makale / 196 bildiri). Ayrıntı: `_kaynak/2026-12-10 yayin karsilastirma raporu.md`.
+    - "Verdiğim dersler" CV'deki güncel derslerden farklı: sitede KON 314, KON 411, KOM 604E gibi eski dersler
+      var; CV'deki KON 4901E/4902E ve KON 492E sitede yok.

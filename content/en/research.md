@@ -28,8 +28,8 @@ Signalling Standards Committee.
 
 ## Professional communities
 
-Since 2009 I have been the general secretary of [TOK](https://www.tok.itu.edu.tr/) (Otomatik Kontrol Türk Milli
-Komitesi), the Turkish National Member Organization of IFAC, and I co-chaired the Turkish Automatic Control
+Since 2009 I have been the general secretary of the [Turkish National Committee of Automatic
+Control](https://www.tok.itu.edu.tr/) (TOK), the national member organisation of IFAC, and I co-chaired the Turkish Automatic Control
 Conference in 2008, 2013 and 2023 (TOK'08, TOK'13, TOK'23). Since August 2026 I have chaired IFAC Technical
 Committee 7.4 on Transportation Systems.
 

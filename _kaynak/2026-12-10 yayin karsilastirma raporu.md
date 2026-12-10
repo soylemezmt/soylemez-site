@@ -112,3 +112,11 @@ Değerlendirme:
 - Bazı Crossref kayıtlarında yazar adları Türkçe karaktersiz (ör. "Ilhan Tunc"); önceki veride de böyleydi, değiştirilmedi.
 - Üretici: `_kaynak/araclar/yayinlari_cvden_uret.py`. Eski `guncelle_yayinlar.py` yeniden çalıştırılırsa listeyi ORCID'den yeniden üretip bu eşitlemenin üzerine yazar (taşınan `yayinlar_ek.json`/`yayinlar_ana_kayit.json` dosyalarını da artık bulamaz).
 - Önceki dosyalar: `_kaynak/Önceki sürüm/2026-12-10 … (CV öncesi).*`.
+
+## 5. Güncelleme (2026-12-10, kullanıcının değerlendirmesiyle)
+
+- Ocean Engineering 2011 ve CNSNS 2012 gemi yalpa makaleleri M. Turan Söylemez'in değil, **Muhittin Söylemez**'in yayınları (ORCID'de yanlış eşleşme); listeye alınmadı.
+- "Lineer sistemler için kararlılığı sağlayan tüm PID kontrolörlerin bulunması…" (2010) U. Yıldırım'ın yüksek lisans teziyle aynı kopya kayıt; alınmadı.
+- CoDIT 2014 "Calculation of All Gains Providing Time-Delay Independent Stability via Root Locus" ve ACATTA 2013 "Train Speed Control in Moving-Block Railway Systems…" bildirileri özgeçmişe eklendi (`2026-12-10 build_cv.py`, ADD). Özgeçmiş ve site artık **247 yayın**: kitap 1, kitap bölümü 3, makale 34 + 13, bildiri 123 + 73.
+- Özgeçmişteki 6 bilimsel rapor sitede de ayrı bölüm olarak gösteriliyor (yayın sayısına dahil değil).
+- CV dışı kayıtların her birinin nedeni `_kaynak/yayinlar_cv_disi.json` içindeki `neden` alanında.

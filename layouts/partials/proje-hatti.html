@@ -8,8 +8,10 @@
   {{- $s := int (trim (index $parts 0) " ") }}
   {{- $live := and (gt (len $parts) 1) (eq (trim (index $parts 1) " ") "") }}
   {{- $e := cond (gt (len $parts) 1) (cond $live 9999 (int (trim (index $parts 1) " "))) $s }}
-  {{- $res := findRE "TÜBİTAK|BAP|Teknokent|KAMAG|İkili" .destekci }}
-  {{- $list = $list | append (dict "y" .yillar "t" .baslik "by" .destekci "rol" .rol "desc" .aciklama "s" $s "e" $e "live" $live "res" (gt (len $res) 0) "key" (add (cond $live 100000 0) $s)) }}
+  {{- $res := cond (isset . "tur") (eq .tur "res") (gt (len (findRE "TÜBİTAK|BAP|Teknokent|KAMAG|İkili" .destekci)) 0) }}
+  {{- $en := ne $lang "tr" }}
+  {{- $t := cond (and $en .en) .en .baslik }}{{ $by := cond (and $en .destekci_en) .destekci_en .destekci }}{{ $rol := cond (and $en .rol_en) .rol_en .rol }}
+  {{- $list = $list | append (dict "y" .yillar "t" $t "by" $by "rol" $rol "desc" .aciklama "s" $s "e" $e "live" $live "res" $res "key" (add (cond $live 100000 0) $s)) }}
 {{- end }}
 {{- $list = sort $list "key" "desc" }}
 {{- with .adet }}{{ $list = first . $list }}{{ end }}

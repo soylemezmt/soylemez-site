@@ -7,7 +7,7 @@
 {{- with resources.Get $p.photo }}{{ with .Fill "600x600 Center" }}{{ $img = .Permalink }}{{ end }}{{ end -}}
 {{- $pid := printf "%s#person" ("" | absURL) -}}
 {{- if .IsHome -}}
-{{- $tok := cond (eq $lang "tr") "Otomatik Kontrol Türk Milli Komitesi (TOK)" "TOK – Turkish National Member Organization of IFAC" -}}
+{{- $tok := cond (eq $lang "tr") "Otomatik Kontrol Türk Milli Komitesi (TOK)" "Turkish National Committee of Automatic Control (TOK)" -}}
 {{- $person := dict
   "@type" "Person"
   "@id" $pid

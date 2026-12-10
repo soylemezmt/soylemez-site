@@ -13,3 +13,8 @@ hareket simülasyonları, sinyalizasyon ve anklaşman tasarımı, güvenlik değ
 2016'dan beri ortak kurucusu olduğum ve genel müdürlüğünü yürüttüğüm [HISIM Teknoloji](https://hisim.com.tr/),
 İTÜ Arı Teknokent'te raylı sistemler için benzetim ve mühendislik çözümleri geliştiriyor. Raylı sistem işletme
 ve cer gücü benzetim yazılımı [SimuX](http://www.simulatorx.com/) bu çalışmaların ürünüdür.
+HISIM'in müşterileri arasında Prota, ASELSAN, AECOM (Singapur, Endonezya), TEKFEN, Alstom, ABB, Gülermak, Yüksel
+Proje, Metro İstanbul, Burulaş, CYI ve Kocaeli Büyükşehir Belediyesi bulunuyor.
+
+Aşağıdaki liste araştırma-geliştirme projelerimi ve İTÜ ile HISIM'de yürüttüğüm seçilmiş endüstriyel projeleri
+içerir; ayrıntılar için [özgeçmişime](/cv/) bakabilirsiniz.

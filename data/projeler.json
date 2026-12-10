@@ -1,266 +1,576 @@
 [
  {
-  "baslik": "HISIMDAS: Hızlı ve Enerji Verimli Sürüş İçin Mobil Dijital Asistan Sistemi",
   "yillar": "2024–",
+  "baslik": "HISIMDAS: Hızlı ve Enerji Verimli Sürüş için Mobil Dijital Asistan Sistemi",
+  "en": "HISIMDAS: Mobile Digital Assistant System for Fast and Energy-Efficient Driving",
   "destekci": "TÜBİTAK",
+  "destekci_en": "TÜBİTAK",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Parametrik Belirsiz Sistemler için Düşük Derece Dayanıklı Kontrolörlerin Performansının Geliştirilmesi",
-  "yillar": "2020–2025",
-  "destekci": "İTÜ BAP",
-  "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "yillar": "2023–2025",
+  "baslik": "Raylı sistemlerde kaçak akım analizi (KAA)",
+  "en": "Stray current analysis in railway systems (KAA)",
+  "destekci": "İTÜ ARI Teknokent",
+  "destekci_en": "İTÜ ARI Teknokent",
+  "rol": "HI-SIM Ar-Ge projesi",
+  "rol_en": "HI-SIM R&D project",
+  "tur": "res"
  },
  {
-  "baslik": "DC Cer Gücü Sistemi Koruma Parametrelerinin Belirlenmesi için Kısa Devre Analiz Yöntemi",
+  "yillar": "2022–2024",
+  "baslik": "Kapasite tahsisi izleme ve planlama programı için tren hareket simülasyonu (KATİP-THS)",
+  "en": "Train movement simulation for the capacity allocation monitoring and planning programme (KATİP-THS)",
+  "destekci": "İTÜ ARI Teknokent",
+  "destekci_en": "İTÜ ARI Teknokent",
+  "rol": "HI-SIM Ar-Ge projesi",
+  "rol_en": "HI-SIM R&D project",
+  "tur": "res"
+ },
+ {
   "yillar": "2021–2023",
-  "destekci": "Özel kuruluş",
+  "baslik": "DC cer gücü sistemlerinin koruma parametrelerinin belirlenmesi için kullanımı kolay bir kısa devre analiz yönteminin geliştirilmesi",
+  "en": "Development of an easy-to-use short-circuit analysis method for determining the protection parameters of DC traction power systems",
+  "destekci": "sanayi destekli",
+  "destekci_en": "industry funded",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "ERTMS/DTYS Araçüstü Frenleme Eğrisi Algoritması Tasarımı",
   "yillar": "2021–2023",
-  "destekci": "Özel kuruluş",
+  "baslik": "ERTMS/ETCS araç üstü fren eğrisi algoritması tasarımı",
+  "en": "ERTMS/ETCS on-board braking curve algorithm design",
+  "destekci": "sanayi destekli",
+  "destekci_en": "industry funded",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Araçüstü Otomatik Tren İşletimi Hız Kontrol Algoritması Tasarımı",
   "yillar": "2020–2022",
-  "destekci": "",
+  "baslik": "Araç üstü otomatik tren işletimi (ATO) hız kontrol algoritması tasarımı, Milli CBTC Sinyalizasyon Projesi",
+  "en": "On-board automatic train operation (ATO) speed control algorithm design, National CBTC Signalling Project",
+  "destekci": "ASELSAN / İTÜ ARI Teknokent",
+  "destekci_en": "ASELSAN / İTÜ ARI Teknokent",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Raylı Sistem İşletme Simülasyonu Projesi",
+  "yillar": "2019–2022",
+  "baslik": "Otomatik tren koruma (ATP) ve ATO algoritmaları, Milli CBTC Sinyalizasyon Projesi",
+  "en": "Automatic train protection (ATP) and ATO algorithms, National CBTC Signalling Project",
+  "destekci": "ASELSAN",
+  "destekci_en": "ASELSAN",
+  "rol": "ATP ve ATO ekiplerinin lideri",
+  "rol_en": "leader of the ATP and ATO teams",
+  "tur": "res"
+ },
+ {
+  "yillar": "2020–2025",
+  "baslik": "Parametrik belirsizliğe sahip sistemler için düşük mertebeli dayanıklı kontrolörlerin performansının iyileştirilmesi",
+  "en": "Improving the performance of low-order robust controllers for parametric uncertain systems",
+  "destekci": "İTÜ BAP",
+  "destekci_en": "İTÜ BAP",
+  "rol": "yürütücü",
+  "rol_en": "principal investigator",
+  "tur": "res"
+ },
+ {
   "yillar": "2020–2021",
-  "destekci": "",
+  "baslik": "Demiryolu işletme simülasyonu projesi",
+  "en": "Railway operation simulation project",
+  "destekci": "ulusal",
+  "destekci_en": "national",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Çok Etmenli Sistemlerin Ulaşım Uygulaması",
   "yillar": "2019–2024",
+  "baslik": "Çok ajanlı sistemlerin ulaşım uygulamaları",
+  "en": "Transport applications of multi-agent systems",
   "destekci": "İTÜ BAP",
+  "destekci_en": "İTÜ BAP",
   "rol": "yürütücü",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Demiryolu Araç Altyapı Yeni Nesil Güvenli Haberleşme Sistemleri (TÜBİTAK 1140093)",
-  "yillar": "2015–",
-  "destekci": "TÜBİTAK",
+  "yillar": "2017–2021",
+  "baslik": "E5000 elektrikli lokomotifinin geliştirilmesi",
+  "en": "Development of the E5000 electric locomotive",
+  "destekci": "TÜBİTAK 1007",
+  "destekci_en": "TÜBİTAK 1007",
   "rol": "danışman",
-  "aciklama": "",
-  "kaynak": "Ana Kayıt §6 (YÖK24, İTÜ Akademi)"
+  "rol_en": "consultant",
+  "tur": "res"
  },
  {
-  "baslik": "E5000 Elektrikli Lokomotifinin Tasarımı",
-  "yillar": "2017–",
-  "destekci": "TÜBİTAK KAMAG 1007 Projesi",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
+  "yillar": "2016–2020",
+  "baslik": "Raylı sistem simülasyonu projesi (raylı sistem simülasyonunun iyileştirilmesi)",
+  "en": "Railway system simulation project (improvement of railway simulation)",
+  "destekci": "İTÜ ARI Teknokent",
+  "destekci_en": "İTÜ ARI Teknokent",
+  "rol": "yürütücü",
+  "rol_en": "principal investigator",
+  "tur": "res"
  },
  {
-  "baslik": "Raylı Sistem Araçlarının Elektrik Tahrik Sistemlerinin Dayanıklı Kontrolü",
   "yillar": "2016–2018",
-  "destekci": "TÜBİTAK İkili İşbirliği Programı - Beyaz Rusya",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
+  "baslik": "Raylı sistem cer elektrik sürücü sistemlerinin dayanıklı kontrolü",
+  "en": "Robust control of railway traction electric drive systems",
+  "destekci": "TÜBİTAK – Belarus Ulusal Bilimler Akademisi",
+  "destekci_en": "TÜBİTAK – Belarusian National Academy of Sciences",
+  "rol": "proje yöneticisi",
+  "rol_en": "project manager",
+  "tur": "res"
  },
  {
-  "baslik": "IDIS Demiryolu İzleme ve Sinyalizasyon Projesi",
+  "yillar": "2015–2017",
+  "baslik": "1140093: Demiryolları için yeni nesil emniyetli araç–altyapı haberleşme sistemleri",
+  "en": "1140093: New-generation safe vehicle–infrastructure communication systems for railways",
+  "destekci": "TÜBİTAK",
+  "destekci_en": "TÜBİTAK",
+  "rol": "danışman",
+  "rol_en": "consultant",
+  "tur": "res"
+ },
+ {
   "yillar": "2013–2016",
-  "destekci": "ITU Teknokent Projesi",
-  "rol": "",
-  "aciklama": "İTÜ Teknokentte kurulu bulunan Yapı Merkezi İDİS firmasının yürütmekte olduğu demiryolu sinyalizasyon projesine danışman olarak destek verilmiştir.",
-  "kaynak": "Eski site (2018)"
+  "baslik": "IDIS demiryolu denetim ve sinyalizasyon projesi",
+  "en": "IDIS railway supervision and signalling project",
+  "destekci": "ABE – Yapı Merkezi-IDIS – İTÜ ARI Teknokent",
+  "destekci_en": "ABE – Yapı Merkezi-IDIS – İTÜ ARI Teknokent",
+  "rol": "danışman",
+  "rol_en": "consultant",
+  "tur": "res"
  },
  {
-  "baslik": "Ankara M1 Hattında Negatif Dönüş Kablolarının Bir Raya Bağlanmasının Değerlendirilmesi",
-  "yillar": "2013–2014",
-  "destekci": "ANSALDO STS",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "MARMARAY Projesi Akademik Danışmanı",
-  "yillar": "2014–2015",
-  "destekci": "TCDD",
-  "rol": "",
-  "aciklama": "Marmaray projesi elektromekanik işlerine yönelik akademik danışmanlık.",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Yeni Hatların Cer Gücü Sistemi için Akademik Danışman",
-  "yillar": "2013–2014",
-  "destekci": "TCDD",
-  "rol": "",
-  "aciklama": "TCDD’de yenilenmekte olan hat kesimlerinin cer gücü sistemlerinin yeterliliğinin belirlenmesine yönelik danışmanlık.",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Ulusal Demiryolu Sinyalizasyon Projesi",
   "yillar": "2009–2012",
-  "destekci": "TÜBİTAK KAMAG 1007 Projesi",
-  "rol": "",
-  "aciklama": "İTÜ ve TÜBİTAK-BİLGEM ortaklığında yürütülen bu projede sabit bloklu bir sinyalizasyon sistemine yönelik anklaşman ve kumanda merkezi geliştirilmiş ve Adapazarı Mithatpaşa İstasyonuna prototip kurulum gerçekleştirilmiştir.",
-  "kaynak": "Eski site (2018)"
+  "baslik": "Ulusal Demiryolu Sinyalizasyon Projesi",
+  "en": "Turkish National Railway Signalling Project",
+  "destekci": "TÜBİTAK 1007 (TÜBİTAK BİLGEM ile)",
+  "destekci_en": "TÜBİTAK 1007 (with TÜBİTAK BİLGEM)",
+  "rol": "İTÜ ekibinin proje yöneticisi",
+  "rol_en": "project manager of the İTÜ team",
+  "tur": "res"
  },
  {
-  "baslik": "MARMARAY Projesi SIMS Sistemi Dış Güvenlik Değerlendiricisi",
-  "yillar": "2012–2013",
-  "destekci": "Mitsubishi Elektrik",
-  "rol": "",
-  "aciklama": "Marmaray BC1 projesinin tüm elektromekanik sistemleri SIMS (Station Information Management System) adı verilen SCADA sistemi tarafından kontrol edilerek izlenmektedir. Bu alt sistemler arasında tünel ve istasyon havalandırma, güç dağıtım sistemleri, aydınlatma, sel kapakları, yangın algılama ve söndürme sistemleri yer almaktadır.",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Ankara M1, M2 M3 Metro Hatları Cer Gücü Simülasyonu",
-  "yillar": "2012–2013",
-  "destekci": "Atilla Makine - Alarko",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Bursa T1 Tramvay Hattı Cer Gücü Simülasyonu",
-  "yillar": "2012",
-  "destekci": "Burulaş",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Ankara M1 Hattı Ray Paralelleme Bağlantılarının Değerlendirilmesi",
-  "yillar": "2011",
-  "destekci": "Ansaldo STS",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Bursa Nostaljik Tramvay Hattı Cer Gücü Simülasyonu",
-  "yillar": "2011",
-  "destekci": "Burulaş",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "İzmir Metro Hattının Uzatılmasına İlişkin Cer Gücü Simülasyonu",
-  "yillar": "2010",
-  "destekci": "Öztaş",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Kadıköy-Kartal Metro Hattı için En İyi Süzülme Noktalarının Hesap Edilmesi ve Cer Gücü Simülasyonu",
-  "yillar": "2009",
-  "destekci": "Avrasya Metro Grubu",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Gaziantep Tramvay Hattı Cer Gücü Simülasyonu",
-  "yillar": "2009",
-  "destekci": "E+M",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "İzmir Metro Hattı Cer Gücü Simülasyonu",
-  "yillar": "2008",
-  "destekci": "Batıray",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Otogar-Kirazlı Metro Hattı Cer Gücü Simülasyonu",
-  "yillar": "2008",
-  "destekci": "E+M",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Sultançiftliği-Topkapı Tramvay Hattı Cer Gücü Simülasyonu",
-  "yillar": "2007",
-  "destekci": "E+M",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Kirazlı 1-Olimpiyat Köy-Başak Şehir 4 Metro Hattı Cer Gücü Simülasyonu",
-  "yillar": "2007–2008",
-  "destekci": "E+M",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Akademik Danışman",
-  "yillar": "2006",
-  "destekci": "İstanbul Ulaşım AŞ",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Afet ve Acil Durum Yönetimi Danışman ve Eğitmeni",
   "yillar": "2005",
-  "destekci": "İPRAGAZ",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
+  "baslik": "Kontrol Mühendisliği programının eğitim kalitesini artırmaya yönelik otomasyon projesi",
+  "en": "Automation project for improving the education quality of the Control Engineering programme",
+  "destekci": "İTÜ",
+  "destekci_en": "İTÜ",
+  "rol": "yürütücü",
+  "rol_en": "manager",
+  "tur": "res"
  },
  {
-  "baslik": "Kontrol Mühendisliği Programı Eğitim Kalitesini Artırmaya Yönelik Otomasyon Projesi",
-  "yillar": "2005",
-  "destekci": "İTÜ BAP",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Eminönü-Zeytinburnu Cadde Tramvayı Cer Gücü Simülasyonu",
-  "yillar": "2004",
-  "destekci": "İTÜ Geliştirme Vakfı",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Üsküdar-Ümraniye Metro Hattı Cer Gücü Simülasyonu",
-  "yillar": "2004",
-  "destekci": "İTÜ Geliştirme Vakfı",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
- },
- {
-  "baslik": "Afete Hazırlıklı Toplumların İncelenmesi",
   "yillar": "2002",
-  "destekci": "İTÜ BAP",
-  "rol": "",
-  "aciklama": "",
-  "kaynak": "Eski site (2018)"
+  "baslik": "Afete hazır toplulukların incelenmesi",
+  "en": "Investigation of disaster-prepared communities",
+  "destekci": "İTÜ",
+  "destekci_en": "İTÜ",
+  "rol": "koordinatör",
+  "rol_en": "coordinator",
+  "tur": "res"
+ },
+ {
+  "yillar": "2000–2001",
+  "baslik": "ACHIEVE afet yönetimi eğitim projesi",
+  "en": "ACHIEVE disaster management training project",
+  "destekci": "uluslararası ikili program",
+  "destekci_en": "international bilateral programme",
+  "rol": "araştırmacı",
+  "rol_en": "researcher",
+  "tur": "res"
+ },
+ {
+  "yillar": "2026",
+  "baslik": "Tren performans analizi ve işletme simülasyonu, Kirazlı–Halkalı metro hattı",
+  "en": "Train performance analysis and operation simulation, Kirazlı–Halkalı metro line",
+  "destekci": "Kalyon – MİKA",
+  "destekci_en": "Kalyon – MİKA",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2025–2026",
+  "baslik": "Jeneratörle besleme simülasyonu, Marmaray hattı",
+  "en": "Generator supply simulation, Marmaray line",
+  "destekci": "OHLA – Siemens İG",
+  "destekci_en": "OHLA – Siemens JV",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2025",
+  "baslik": "Cer gücü ve işletme simülasyonu, Samsun Şehir Hastanesi–Kamu Kampüsü tramvay hattı",
+  "en": "Traction power and operation simulation, Samsun Şehir Hastanesi–Kamu Kampüsü tramway line",
+  "destekci": "Proyapı",
+  "destekci_en": "Proyapı",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2025",
+  "baslik": "Cer gücü, sefer aralığı ve tren performans simülasyonu, Ankara M2 Çayyolu–M3 Sincan bağlantı hattı",
+  "en": "Traction power, headway and train performance simulation, Ankara M2 Çayyolu–M3 Sincan connection line",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023",
+  "baslik": "Enerji verimli sürüş çalışması, Basmane–Uşak ve Basmane–Denizli hatları",
+  "en": "Energy-efficient driving study, Basmane–Uşak and Basmane–Denizli lines",
+  "destekci": "TCDD Taşımacılık",
+  "destekci_en": "TCDD Taşımacılık",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021–2025",
+  "baslik": "Araç üstü fren eğrisi algoritmasının geliştirilmesi ve temel sürüm güncellemeleri (DTYS)",
+  "en": "On-board braking curve algorithm development and baseline updates (DTYS)",
+  "destekci": "ASELSAN",
+  "destekci_en": "ASELSAN",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023–2024",
+  "baslik": "Cer gücü ve işletme performansı simülasyonu, Ankara M2 ve M4 metro hatları (M4 deposu dahil)",
+  "en": "Traction power and operation performance simulation, Ankara M2 and M4 metro lines (including the M4 depot)",
+  "destekci": "ARUP",
+  "destekci_en": "ARUP",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023",
+  "baslik": "Cer gücü simülasyonu, Ankara M5 Kızılay–Dikmen metro hattı",
+  "en": "Traction power simulation, Ankara M5 Kızılay–Dikmen metro line",
+  "destekci": "Rasyonel",
+  "destekci_en": "Rasyonel",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023",
+  "baslik": "Cer gücü simülasyonu, Antalya tramvayı 4. ve 5. etaplar",
+  "en": "Traction power simulation, Antalya tramway stages 4 and 5",
+  "destekci": "Rasyonel",
+  "destekci_en": "Rasyonel",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023–2026",
+  "baslik": "Cer gücü simülasyonu, Bursa Emek–Şehir Hastanesi hattı ve deposu",
+  "en": "Traction power simulation, Bursa Emek–Şehir Hastanesi line and depot",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022–2024",
+  "baslik": "Cer gücü ve işletme simülasyonu, Mersin T1 ve M2 tramvay hatları",
+  "en": "Traction power and operation simulation, Mersin T1 and M2 tramway lines",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023",
+  "baslik": "Tek araç ve pilot kesim cer gücü simülasyonu, İstanbul Metrobüs hattında e-BRT sistemi",
+  "en": "Single-vehicle and pilot-section traction power simulation, e-BRT system on the İstanbul Metrobüs line",
+  "destekci": "Bozankaya",
+  "destekci_en": "Bozankaya",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2023",
+  "baslik": "İşletme performansı ve cer gücü simülasyonu, İzmir Karabağlar–Gaziemir hafif raylı sistem hattı (6. etap)",
+  "en": "Operation performance and traction power simulation, İzmir Karabağlar–Gaziemir light rail line (6th stage)",
+  "destekci": "Su Yapı",
+  "destekci_en": "Su Yapı",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022–2023",
+  "baslik": "AC cer gücü simülasyonu ve tren cer paketi optimizasyonu, İstanbul Hızray hattı",
+  "en": "AC traction power simulation and train traction package optimisation, İstanbul Hızray line",
+  "destekci": "Metro İstanbul",
+  "destekci_en": "Metro Istanbul",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022",
+  "baslik": "Cer gücü simülasyonu (katener sistemi), İzmir Örnekköy–Yeni Girne tramvay hattı",
+  "en": "Traction power simulation (catenary system), İzmir Örnekköy–Yeni Girne tramway line",
+  "destekci": "Yüksel Proje",
+  "destekci_en": "Yüksel Proje",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022",
+  "baslik": "Demiryolu işletme ve cer gücü simülasyonu, Füzuli–Şuşa demiryolu, Azerbaycan",
+  "en": "Railway operation and traction power simulation, Fuzuli–Shusha railway, Azerbaijan",
+  "destekci": "Yüksel Proje",
+  "destekci_en": "Yüksel Proje",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022",
+  "baslik": "Ön DC cer gücü simülasyonu, Cluj-Napoca Metrosu, Romanya",
+  "en": "Preliminary DC traction power simulation, Cluj-Napoca Metro, Romania",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022",
+  "baslik": "Depo cer gücü simülasyonu, Bursa T2 tramvay hattı",
+  "en": "Depot traction power simulation, Bursa T2 tramway line",
+  "destekci": "Sumiral",
+  "destekci_en": "Sumiral",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2022",
+  "baslik": "Cer gücü simülasyonu, Kayseri Talas Mevlana–Furkan Doğan tramvay hattı",
+  "en": "Traction power simulation, Kayseri Talas Mevlana–Furkan Doğan tramway line",
+  "destekci": "Gülermak – YDA",
+  "destekci_en": "Gülermak – YDA",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021",
+  "baslik": "Cer gücü simülasyonu, Kayseri Anafartalar tramvay hattı",
+  "en": "Traction power simulation, Kayseri Anafartalar tramway line",
+  "destekci": "Rasyonel",
+  "destekci_en": "Rasyonel",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021–2023",
+  "baslik": "Cer gücü simülasyonu, Pendik–Kaynarca–Tuzla metro hatları",
+  "en": "Traction power simulation, Pendik–Kaynarca–Tuzla metro lines",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021",
+  "baslik": "Cer gücü simülasyonu, Halkalı–İstanbul Havalimanı metro hattı",
+  "en": "Traction power simulation, Halkalı–İstanbul Airport metro line",
+  "destekci": "KKC Metro",
+  "destekci_en": "KKC Metro",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021–2022",
+  "baslik": "Cer gücü ve işletme simülasyonu, Çekmeköy–Sancaktepe–Sultanbeyli metro hattı",
+  "en": "Traction power and operation simulation, Çekmeköy–Sancaktepe–Sultanbeyli metro line",
+  "destekci": "TEKFEN",
+  "destekci_en": "TEKFEN",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021",
+  "baslik": "Kısmi ve ilk açılışlar için cer gücü simülasyonu, Gayrettepe–İstanbul Havalimanı ve Göztepe–Ataşehir–Ümraniye metro hatları",
+  "en": "Traction power simulation for partial and initial openings, Gayrettepe–İstanbul Airport and Göztepe–Ataşehir–Ümraniye metro lines",
+  "destekci": "GYH Metro, Yüksel Proje",
+  "destekci_en": "GYH Metro, Yüksel Proje",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2021",
+  "baslik": "Fider kablosu sayıları, ters akımlar ve DC kısa devre analizi, İzmir Fahrettin Altay–Narlıdere metro hattı",
+  "en": "Feeder cable numbers, reverse currents and DC short-circuit analysis, İzmir Fahrettin Altay–Narlıdere metro line",
+  "destekci": "Gülermak",
+  "destekci_en": "Gülermak",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2020–2023",
+  "baslik": "Cer gücü ve depo simülasyonu, Gebze–Darıca metro hattı",
+  "en": "Traction power and depot simulation, Gebze–Darıca metro line",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2020–2021",
+  "baslik": "Bursaray SS14 güç merkezinin DC koruma rölesi ayarları",
+  "en": "DC protection relay settings for power substation SS14 of Bursaray",
+  "destekci": "ABB",
+  "destekci_en": "ABB",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2020",
+  "baslik": "Kısmi açılış dahil cer gücü simülasyonu, Ataköy–İkitelli metro hattı",
+  "en": "Traction power simulation including partial opening, Ataköy–İkitelli metro line",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2020",
+  "baslik": "İşletme simülasyonu ve sefer aralığı analizi, Hastane–Taşdelen–Yenidoğan metro hattı",
+  "en": "Operation simulation and headway analysis, Hastane–Taşdelen–Yenidoğan metro line",
+  "destekci": "TEKFEN",
+  "destekci_en": "TEKFEN",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2020",
+  "baslik": "Demiryolu işletme ve elektrifikasyon sistemi simülasyonu, Hudat–Şahdağ ana hattı, Azerbaycan",
+  "en": "Railway operation and electrification system simulation, Xudat–Shahdag main line, Azerbaijan",
+  "destekci": "PROMATA",
+  "destekci_en": "PROMATA",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2019",
+  "baslik": "Tren hız simülasyonu, Jakarta LRT",
+  "en": "Train speed simulation, Jakarta LRT",
+  "destekci": "AECOM Endonezya",
+  "destekci_en": "AECOM Indonesia",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2019",
+  "baslik": "Cer gücü simülasyonu, Kocaeli tramvay uzatması",
+  "en": "Traction power simulation, Kocaeli tramway extension",
+  "destekci": "Kocaeli Büyükşehir Belediyesi",
+  "destekci_en": "Greater City Municipality of Kocaeli",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018",
+  "baslik": "İşletme simülasyonu, Malezya–Singapur Hızlı Toplu Taşıma Sistemi (RTS) Bağlantısı",
+  "en": "Operation simulation, Rapid Transit System (RTS) Link between Malaysia and Singapore",
+  "destekci": "AECOM Singapur",
+  "destekci_en": "AECOM Singapore",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018–2019",
+  "baslik": "Cer gücü, tren performansı ve sefer aralığı analizi, Gayrettepe–İstanbul Havalimanı metro hattı",
+  "en": "Traction power, train performance and headway analysis, Gayrettepe–İstanbul Airport metro line",
+  "destekci": "GYH Metro",
+  "destekci_en": "GYH Metro",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018–2020",
+  "baslik": "Cer gücü, tren performansı ve sefer aralığı analizi, Mersin Gar–Mezitli metro hattı",
+  "en": "Traction power, train performance and headway analysis, Mersin Gar–Mezitli metro line",
+  "destekci": "Prota",
+  "destekci_en": "Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018–2019",
+  "baslik": "Cer gücü, tren performansı ve sefer aralığı analizi, Gaziantep metro hattı",
+  "en": "Traction power, train performance and headway analysis, Gaziantep metro line",
+  "destekci": "CYI",
+  "destekci_en": "CYI",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018",
+  "baslik": "Bursaray metro hattının bütünüyle değerlendirilmesi ve sefer aralığını kısaltmaya yönelik iyileştirme önerileri",
+  "en": "Complete assessment of the Bursaray metro line and improvement proposals to reduce headway",
+  "destekci": "Burulaş",
+  "destekci_en": "Burulaş",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018",
+  "baslik": "İzmir, Ümraniye–Ataköy–Göztepe, Başakşehir–Kayaşehir ve 3KBİT metro hatları ile Eskişehir tramvay uzatmalarının cer gücü simülasyonu",
+  "en": "Traction power simulation of İzmir, Ümraniye–Ataköy–Göztepe, Başakşehir–Kayaşehir and 3KBİT metro lines and Eskişehir tramway extensions",
+  "destekci": "Gülermak, Yüksel Proje, CYI, Atayol",
+  "destekci_en": "Gülermak, Yüksel Proje, CYI, Atayol",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2017–2018",
+  "baslik": "Cer gücü simülasyonu, Eminönü–Alibeyköy tramvayı (APS sistemi)",
+  "en": "Traction power simulation, Eminönü–Alibeyköy tramway (APS system)",
+  "destekci": "Elsitel / Alstom",
+  "destekci_en": "Elsitel / Alstom",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2017",
+  "baslik": "Samsun, Sabiha Gökçen–Kurtköy, Dudullu–Bostancı, Bursa–Kestel, İzmir Üçyol–Buca, Ataköy–İkitelli ve Kirazlı–Bakırköy hatlarının cer gücü simülasyonu",
+  "en": "Traction power simulation of Samsun, Sabiha Gökçen–Kurtköy, Dudullu–Bostancı, Bursa–Kestel, İzmir Üçyol–Buca, Ataköy–İkitelli and Kirazlı–Bakırköy lines",
+  "destekci": "Metroray, Yüksel Proje, EMAY, Burulaş, Prota",
+  "destekci_en": "Metroray, Yüksel Proje, EMAY, Burulaş, Prota",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2017–2018",
+  "baslik": "Tren performansı ve sefer aralığı analizi, Sultangazi–Arnavutköy ve Seyrantepe–Alibeyköy metro hatları",
+  "en": "Train performance and headway analysis, Sultangazi–Arnavutköy and Seyrantepe–Alibeyköy metro lines",
+  "destekci": "Metro İstanbul",
+  "destekci_en": "Metro Istanbul",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2016",
+  "baslik": "Cer gücü simülasyonu, İstanbul Havalimanı–Halkalı metro hattı ve Şanlıurfa trambüsü",
+  "en": "Traction power simulation, İstanbul Airport–Halkalı metro line and Şanlıurfa trambus",
+  "destekci": "Yüksel Proje, Kayseray",
+  "destekci_en": "Yüksel Proje, Kayseray",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2018–2020",
+  "baslik": "Eğitim: demiryolu sinyalizasyonu (temel) ve cer gücü simülasyonu (ileri)",
+  "en": "Training: railway signalling (basic) and traction power simulation (advanced)",
+  "destekci": "Alstom, SAVRONİK",
+  "destekci_en": "Alstom, SAVRONİK",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2011–2014",
+  "baslik": "Dönüş rayı çapraz bağlantıları ve negatif dönüş fideri değerlendirmeleri, Ankara M1 metro hattı",
+  "en": "Return-rail cross-bonding and negative return feeder assessments, Ankara M1 metro line",
+  "destekci": "Ansaldo STS",
+  "destekci_en": "Ansaldo STS",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2012–2013",
+  "baslik": "SIMS sisteminin bağımsız emniyet değerlendirmesi, MARMARAY",
+  "en": "Independent safety assessment of the SIMS system, MARMARAY",
+  "destekci": "Mitsubishi Electric",
+  "destekci_en": "Mitsubishi Electric",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2012–2013",
+  "baslik": "Cer gücü simülasyonu, Ankara M1, M2 ve M3 metro hatları",
+  "en": "Traction power simulation, Ankara M1, M2 and M3 metro lines",
+  "destekci": "Atilla Makine – Alarko",
+  "destekci_en": "Atilla Makine – Alarko",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2009",
+  "baslik": "Cer gücü simülasyonu ve en uygun yürüme (coasting) noktaları (eko-sürüş), Kadıköy–Kartal metro hattı",
+  "en": "Traction power simulation and optimal coasting points (eco-driving), Kadıköy–Kartal metro line",
+  "destekci": "Avrasya Metro Grubu",
+  "destekci_en": "Avrasya Metro Group",
+  "tur": "ind"
+ },
+ {
+  "yillar": "2004–2012",
+  "baslik": "Cer gücü simülasyonları: Üsküdar–Ümraniye (750 V ve 1500 V DC karşılaştırması), Eminönü–Zeytinburnu, Sultançiftliği–Topkapı, Otogar–Kirazlı, Kirazlı–Başakşehir, İzmir metrosu, Gaziantep tramvayı, Bursa T1 ve nostaljik tramvay",
+  "en": "Traction power simulations: Üsküdar–Ümraniye (750 V vs 1500 V DC comparison), Eminönü–Zeytinburnu, Sultançiftliği–Topkapı, Otogar–Kirazlı, Kirazlı–Başakşehir, İzmir metro, Gaziantep tramway, Bursa T1 and nostalgic tramway",
+  "destekci": "Metro İstanbul, E+M, Batıray, Öztaş, Burulaş",
+  "destekci_en": "Metro Istanbul, E+M, Batıray, Öztaş, Burulaş",
+  "tur": "ind"
  }
 ]

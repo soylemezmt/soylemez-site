@@ -2,11 +2,11 @@
  "meta": {
   "uretim_tarihi": "2026-12-10",
   "kaynak_cv": "Europass-CV-20261210-Söylemez",
-  "toplam": 245,
+  "toplam": 247,
   "sayilar": {
    "makale-uluslararasi": 34,
    "makale-ulusal": 13,
-   "bildiri-uluslararasi": 121,
+   "bildiri-uluslararasi": 123,
    "bildiri-ulusal": 73,
    "kitap-bolumu": 3,
    "kitap": 1
@@ -1976,6 +1976,22 @@
    "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
+   "baslik": "Calculation of All Gains Providing Time-Delay Independent Stability via Root Locus",
+   "yazarlar": [
+    "Baris Samim Nesimioglu",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2014,
+   "yayin_yeri": "2014 International Conference on Control, Decision and Information Technologies (CoDIT)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "566-571",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/codit.2014.6996957",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
    "baslik": "Determination of Static Diagonal Controllers to Achieve Diagonal Dominance for TITO Systems at Fixed Frequencies",
    "yazarlar": [
     "Ilhan Mutlu",
@@ -2120,6 +2136,24 @@
    ],
    "yil": 2013,
    "yayin_yeri": "1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013), Istanbul, Turkey, pp 77-82",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Train Speed Control in Moving-Block Railway Systems: An Online Adaptive PD Controller Design",
+   "yazarlar": [
+    "M S Durmuş",
+    "K Uçak",
+    "G Öke",
+    "M T Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013), Istanbul, Turkey, pp 7-12",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
@@ -4154,6 +4188,105 @@
    "kapsam": "uluslararasi",
    "doi": null,
    "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  }
+ ],
+ "raporlar": [
+  {
+   "baslik": "Fast Calculation of Stabilizing PID Controllers",
+   "yazarlar": [
+    "M T Söylemez",
+    "N Munro",
+    "H Baki"
+   ],
+   "yil": 1999,
+   "yayin_yeri": "Control Systems Centre Report 883, UMIST, Manchester, UK. Also in Automatica 39(1), pp 121–126",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Computation of D-Stabilizing Low Order Compensators",
+   "yazarlar": [
+    "N Munro",
+    "M T Söylemez",
+    "H Baki"
+   ],
+   "yil": 1999,
+   "yayin_yeri": "Control Systems Centre Report 882, UMIST, Manchester, UK",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "A New Technique for Partial Pole Placement Using Constant Output-Feedback",
+   "yazarlar": [
+    "M T Söylemez",
+    "N Munro"
+   ],
+   "yil": 1997,
+   "yayin_yeri": "Control Systems Centre Report 873, UMIST, Manchester, UK. Also in Conf. Decision & Control, Tampa, FL, USA, pp. 1722–1727",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "State Feedback Dyadic Pole Assignment Methods: A Unification",
+   "yazarlar": [
+    "M T Söylemez"
+   ],
+   "yil": 1997,
+   "yayin_yeri": "Control Systems Centre Report 872, UMIST, Manchester, UK",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "A Note on Pole Assignment in Uncertain Systems",
+   "yazarlar": [
+    "M T Söylemez",
+    "N Munro"
+   ],
+   "yil": 1995,
+   "yayin_yeri": "Control Systems Centre Report 841, UMIST, Manchester, UK",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Robust Pole Assignment in Uncertain Systems",
+   "yazarlar": [
+    "M T Söylemez",
+    "N Munro"
+   ],
+   "yil": 1995,
+   "yayin_yeri": "Control Systems Centre Report 840, UMIST, Manchester, UK",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "rapor",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   }
  ]
 }

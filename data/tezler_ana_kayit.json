@@ -1,17 +1,202 @@
 [
- {"duzey": "doktora", "yil": 2024, "ogrenci": "M Canevi", "baslik": "Improving performance of low order robust controllers for parametric uncertain systems", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24 + İTÜ Akademi 9.12.2026)", "dogrulama": "", "konu": false},
- {"duzey": "doktora", "yil": 2023, "ogrenci": "İ Tunç", "baslik": "Applications of multi-agent systems in transportation", "program": "Mekatronik Mühendisliği", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "doktora", "yil": 2023, "ogrenci": "İ E Akyol", "baslik": "Analysis and design of robust disturbance observers", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24 + İTÜ Akademi 9.12.2026)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2025, "ogrenci": "H S Ünal", "baslik": "Raylı sistemlerde enerji verimliliği için sabit batarya enerji depolama", "program": "", "kaynak": "Ana Kayıt §4 (İTÜ Akademi 9.12.2026)", "dogrulama": "Başlık İTÜ Akademi özetinden; tam başlık doğrulanacak", "konu": true},
- {"duzey": "yuksek-lisans", "yil": 2025, "ogrenci": "Ş C Sulak", "baslik": "STPA ve ARP 4761 ile aviyonik emniyet analizi", "program": "", "kaynak": "Ana Kayıt §4 (İTÜ Akademi 9.12.2026)", "dogrulama": "Başlık İTÜ Akademi özetinden; tam başlık doğrulanacak", "konu": true},
- {"duzey": "yuksek-lisans", "yil": 2024, "ogrenci": "Ç K Çiftcioğlu", "baslik": "Batı–doğu sinyalizasyon birlikte çalışabilirliği: STM ve ETCS araçüstü işletimi", "program": "Raylı Sistemler Mühendisliği", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "Ana Kayıt'ta başlık kısaltılmış (On the trail of west–east signalling interoperability: …STM… ETCS onboard); tam tez başlığı doğrulanacak", "konu": true},
- {"duzey": "yuksek-lisans", "yil": 2024, "ogrenci": "H Can", "baslik": "Determination of system architectures based on RAMS analysis", "program": "Kontrol ve Otomasyon Mühendisliği", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2023, "ogrenci": "B E Durmaz Çalıcıoğlu", "baslik": "F-16 hava aracının doğrusal olmayan dinamik tersleme tabanlı dayanıklı kontrol yöntemleri ile kontrolü", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2023, "ogrenci": "A E Çalıcıoğlu", "baslik": "Asenkron motorun farklı kontrol yöntemleri ile hız kontrolü ve raylı sistemlere uygulanması", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2022, "ogrenci": "H Efe", "baslik": "Functionality of virtual signals in marshaling yard and workshop area signaling systems", "program": "Raylı Sistemler Mühendisliği", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2021, "ogrenci": "A Y Yeşilyurt", "baslik": "A reservation based multi agent intersection management for autonomous vehicles", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2021, "ogrenci": "M İ Yıldız", "baslik": "Açık hatla istasyon bölgelerinin hatada güvenli anklaşman tasarımı ve PLC'de gerçeklenmesi", "program": "Raylı Sistemler Mühendisliği", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "yuksek-lisans", "yil": 2021, "ogrenci": "A Duman Mammadov", "baslik": "Ayrık zamanlı PID ve PIR kontrolörlerin baskın kutup atama yöntemi ile tasarımı", "program": "", "kaynak": "Ana Kayıt §4 (YÖK24)", "dogrulama": "", "konu": false},
- {"duzey": "suren-yl", "yil": null, "ogrenci": "B Solak", "baslik": "Taret stabilizasyonu", "program": "", "kaynak": "Ana Kayıt §4 (İTÜ Akademi 9.12.2026)", "dogrulama": "Konu başlığı İTÜ Akademi özetinden", "konu": true},
- {"duzey": "suren-yl", "yil": null, "ogrenci": "M M Kaya", "baslik": "Sabit/hareketli blok ve sanal kuplajda tren aralığı (headway)", "program": "", "kaynak": "Ana Kayıt §4 (İTÜ Akademi 9.12.2026)", "dogrulama": "Konu başlığı İTÜ Akademi özetinden", "konu": true}
+ {
+  "duzey": "doktora",
+  "yil": 2024,
+  "ogrenci": "M Canevi",
+  "baslik": "Improving performance of low order robust controllers for parametric uncertain systems",
+  "program": "",
+  "kaynak": "Ana Kayıt §4 (YÖK24 + İTÜ Akademi 9.12.2026)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2023,
+  "ogrenci": "İ Tunç",
+  "baslik": "Applications of multi-agent systems in transportation",
+  "program": "Mekatronik Mühendisliği",
+  "kaynak": "Ana Kayıt §4 (YÖK24)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "doktora",
+  "yil": 2023,
+  "ogrenci": "İ E Akyol",
+  "baslik": "Analysis and design of robust disturbance observers",
+  "program": "",
+  "kaynak": "Ana Kayıt §4 (YÖK24 + İTÜ Akademi 9.12.2026)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2026,
+  "ogrenci": "B Solak",
+  "baslik": "Turret stabilization using neuro-adaptive control technique",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2026,
+  "ogrenci": "M M Kaya",
+  "baslik": "Raylı sistemlerde sabit blok, hareketli blok ve sanal kuplaj prensiplerinin headway ve hat kapasitesi açısından karşılaştırılması",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2025,
+  "ogrenci": "H S Ünal",
+  "baslik": "Demiryolu taşımacılığında enerji verimliliği için enerji depolama sistemi teknolojilerinin analizi",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2025,
+  "ogrenci": "Ş C Sulak",
+  "baslik": "Enhancing aircraft avionics safety: Integrating STPA with ARP 4761 analysis",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2024,
+  "ogrenci": "Ç K Çiftcioğlu",
+  "baslik": "On the trail of west–east signalling interoperability: A novel proposal for an STM and an interface for ETCS onboard operating on Class B trackside signalling systems",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2024,
+  "ogrenci": "H Can",
+  "baslik": "Determination of system architectures based on RAMS analysis",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2023,
+  "ogrenci": "B E Durmaz Çalıcıoğlu",
+  "baslik": "F-16 hava aracının doğrusal olmayan dinamik tersleme tabanlı dayanıklı kontrol yöntemleri ile kontrolü",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2023,
+  "ogrenci": "A E Çalıcıoğlu",
+  "baslik": "Asenkron motorun farklı kontrol yöntemleri ile hız kontrolü ve raylı sistemlere uygulanması",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2022,
+  "ogrenci": "H Efe",
+  "baslik": "Functionality of virtual signals in marshalling yard and workshop area signalling systems",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2021,
+  "ogrenci": "A Y Yeşilyurt",
+  "baslik": "A reservation based multi-agent intersection management for autonomous vehicles",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2021,
+  "ogrenci": "M İ Yıldız",
+  "baslik": "Açık hatla istasyon bölgelerinin hatada güvenli anklaşman tasarımı ve PLC'de gerçeklenmesi",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2021,
+  "ogrenci": "A Duman Mammadov",
+  "baslik": "Ayrık zamanlı PID ve PIR kontrolörlerin baskın kutup atama yöntemi ile tasarımı",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2020,
+  "ogrenci": "C B Gençer",
+  "baslik": "Haberleşme temelli tren kontrol sisteminde emniyetli fren modeli",
+  "program": "Raylı Sistemler Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2020,
+  "ogrenci": "U Kırız Atak",
+  "baslik": "Hava aracı modeli ve uçuş kontrol sistemi tasarımı",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2020,
+  "ogrenci": "B Kaçmaz",
+  "baslik": "Control of separation clutch system for clutch closing",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2013,
+  "ogrenci": "F Mecitoğlu",
+  "baslik": "Demiryolu Sinyalizasyon Sistemi Simülatörü ve SCADA Sistemi",
+  "program": "Kontrol ve Otomasyon Mühendisliği",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ },
+ {
+  "duzey": "yuksek-lisans",
+  "yil": 2009,
+  "ogrenci": "S Dinçer",
+  "baslik": "Dijital Görüntü İşleme Teknikleri ile Matlab ve Mikrokontrolör Kullanılarak İki Boyutlu Görüntünün Çizdirilmesi",
+  "program": "",
+  "kaynak": "Özgeçmiş 2026-12-10 (Europass TR)",
+  "dogrulama": "",
+  "konu": false
+ }
 ]

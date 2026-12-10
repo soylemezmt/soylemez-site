@@ -3,7 +3,7 @@
 
 Omurga: CV'nin "List of publications" ekindeki 6 kategori (kitap, kitap bölümü, uluslararası/ulusal dergi
 makalesi, uluslararası/ulusal bildiri). Bilimsel raporlar (UMIST CSC Reports) CV'nin yayın sayısına
-girmediği için alınmaz. Her CV kaydı önceki site verisiyle (ORCID/OpenAlex/Crossref, eski site) eşleştirilir:
+girmediği için ayrı "raporlar" anahtarına yazılır. Her CV kaydı önceki site verisiyle (ORCID/OpenAlex/Crossref, eski site) eşleştirilir:
 DOI → elle verilen çeviri eşleri → başlık benzerliği (aynı türe öncelik). Eşleşen kayıttan tam yazar adları,
 DOI, cilt/sayı/sayfa alınır; tür, kapsam, yıl ve başlık CV'den gelir. CV'de olmayan site kayıtları
 _kaynak/yayinlar_cv_disi.json dosyasına yazılır, eşleştirme özeti _kaynak/yayin_cv_eslestirme.tsv'ye.
@@ -30,6 +30,17 @@ CATS = [("Book", "kitap", None), ("Book chapters", "kitap-bolumu", None),
 CEVIRI = {"optimizationofcoastingpointsinamassrailtransitsystem": "raylitoplutasimasistemlerindebostagitme",
           "stabilizingconstantdiagonalcontrollersfortitosystems": "titosistemlerikararlikilansabit",
           "pandpicontrollerdesignforsystemswithunstructureduncertainty": "yapisalolmayanbelirsizligesahip"}
+
+# CV dışı kayıtların açıklaması (kullanıcının 2026-12-10 değerlendirmesi)
+NEDEN = {"stochasticrollingmotionofships": "M. Turan Söylemez'in değil, Muhittin Söylemez'in yayını (ORCID'de yanlış eşleşme)",
+         "determinationofminimumrequireddamping": "M. Turan Söylemez'in değil, Muhittin Söylemez'in yayını (ORCID'de yanlış eşleşme)",
+         "lgneersgstemler": "U. Yıldırım'ın 2010 yüksek lisans teziyle aynı (kopya kayıt)",
+         "automaticgenerationofpetrinetsupervisorsforinterlockingdesign": "yinelenen kayıt (ELECO 2010 bildirisi listede)",
+         "polynomialcontrolsystems": "yinelenen kayıt (DOI'li kayıt listede)",
+         "controlofasinglelinkrobotarm": "yinelenen kayıt (CCA 2003 bildirisi listede)",
+         "turkishjournalofelectricalengineeringandcomputersciencesguest": "editörlük yazısı",
+         "untitled": "editörlük yazısı (TJEECS konuk editörlük)",
+         "advancesincontroltheoryandapplications": "editörlük yazısı (TIMC özel sayı)"}
 
 
 def nt(t):
@@ -159,7 +170,21 @@ def main():
                                         s["baslik"] if s else "", s.get("tur", "") if s else "", e["doi"] or ""])))
     yay.sort(key=lambda e: (-e["yil"], e["_k"]))
     for e in yay: del e["_k"]
-    disi = [dict(s, neden="özgeçmişte yok") for j, s in enumerate(site) if j not in site_kul]
+    # Bilimsel raporlar (UMIST CSC Reports): CV'deki gibi ayrı listelenir, yayın sayısına girmez
+    rap = []
+    for raw in cv.get("Scientific reports", []):
+        p = parse(raw)
+        rap.append(dict(baslik=p["baslik"], yazarlar=p["yazarlar"], yil=p["yil"], yayin_yeri=p["yayin_yeri"].replace("--", "–"),
+                        cilt=None, sayi=None, sayfa=None, tur="rapor", kapsam=None, doi=None,
+                        kaynak="Özgeçmiş 2026-12-10"))
+    rap_n = {nt(r["baslik"]) for r in rap}
+    def neden(s):
+        n = nt(s["baslik"])
+        if n in rap_n: return "özgeçmişte bilimsel rapor"
+        for bas, ned in NEDEN.items():
+            if n.startswith(bas): return ned
+        return "özgeçmişte yok"
+    disi = [dict(s, neden=neden(s)) for j, s in enumerate(site) if j not in site_kul]
 
     from collections import Counter
     say = Counter((e["tur"], e["kapsam"]) for e in yay)
@@ -167,10 +192,10 @@ def main():
                 toplam=len(yay), sayilar={f"{t}{'-' + k if k else ''}": n for (t, k), n in say.items()},
                 not_tr="Bu liste güncel özgeçmişimdeki yayın listesinden üretilmiştir; DOI ve künye ayrıntıları ORCID, OpenAlex ve Crossref kayıtlarından tamamlanmıştır.",
                 not_en="This list is generated from the publication list of my current CV; DOIs and bibliographic details are completed from ORCID, OpenAlex and Crossref records.")
-    OUT.write_text(json.dumps(dict(meta=meta, yayinlar=yay), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps(dict(meta=meta, yayinlar=yay, raporlar=rap), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     DISI.write_text(json.dumps(disi, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     TSV.write_text("\n".join(tsv) + "\n", encoding="utf-8")
-    print(len(yay), dict(say), "eşleşen", len(es), "(site", sum(1 for v in es.values() if v[0] == 0), ") cv-dışı", len(disi))
+    print(len(yay), dict(say), "rapor", len(rap), "eşleşen", len(es), "(site", sum(1 for v in es.values() if v[0] == 0), ") cv-dışı", len(disi))
 
 
 if __name__ == "__main__":

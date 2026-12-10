@@ -15,41 +15,7 @@
   "tur": "makale",
   "doi": "10.1177/0142331215575469",
   "kaynak": "ORCID+Crossref",
-  "neden": "özgeçmişte yok"
- },
- {
-  "baslik": "Calculation of all gains providing time-delay independent stability via root locus",
-  "yazarlar": [
-   "Baris Samim Nesimioglu",
-   "Mehmet Turan Soylemez"
-  ],
-  "yil": 2014,
-  "yayin_yeri": "2014 International Conference on Control, Decision and Information Technologies (CoDIT)",
-  "cilt": null,
-  "sayi": null,
-  "sayfa": "566-571",
-  "tur": "bildiri",
-  "doi": "10.1109/codit.2014.6996957",
-  "kaynak": "ORCID+Crossref",
-  "neden": "özgeçmişte yok"
- },
- {
-  "baslik": "Train speed control in moving-block railway systems: An online adaptive pd controller design",
-  "yazarlar": [
-   "Durmus, M.S.",
-   "Ucak, K.",
-   "Oke, G.",
-   "Soylemez, M.T."
-  ],
-  "yil": 2013,
-  "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
-  "cilt": null,
-  "sayi": null,
-  "sayfa": null,
-  "tur": "bildiri",
-  "doi": null,
-  "kaynak": "ORCID",
-  "neden": "özgeçmişte yok"
+  "neden": "editörlük yazısı (TIMC özel sayı)"
  },
  {
   "baslik": "Determination of minimum required damping in stochastic following seas modeled by using Gaussian white noise",
@@ -65,7 +31,7 @@
   "tur": "makale",
   "doi": "10.1016/j.cnsns.2012.05.012",
   "kaynak": "ORCID+Crossref",
-  "neden": "özgeçmişte yok"
+  "neden": "M. Turan Söylemez'in değil, Muhittin Söylemez'in yayını (ORCID'de yanlış eşleşme)"
  },
  {
   "baslik": "Stochastic rolling motion of ships in following seas",
@@ -81,7 +47,7 @@
   "tur": "makale",
   "doi": "10.1016/j.oceaneng.2011.03.008",
   "kaynak": "ORCID+Crossref",
-  "neden": "özgeçmişte yok"
+  "neden": "M. Turan Söylemez'in değil, Muhittin Söylemez'in yayını (ORCID'de yanlış eşleşme)"
  },
  {
   "baslik": "Automatic generation of petri net supervisors for interlocking design,Anklaşman tasarimi için petri aǧi denetç ilerinin otomatik oluşturulmasi",
@@ -98,7 +64,7 @@
   "tur": "bildiri",
   "doi": null,
   "kaynak": "ORCID",
-  "neden": "özgeçmişte yok"
+  "neden": "yinelenen kayıt (ELECO 2010 bildirisi listede)"
  },
  {
   "baslik": "LĠNEER SĠSTEMLER ĠÇĠN KARARLILIĞI SAĞLAYAN TÜM PID KONTROLÖRLERĠN BULUNMASI: BĠLGĠSAYAR CEBRĠ YAKLAġIMI",
@@ -113,7 +79,7 @@
   "tur": "makale",
   "doi": null,
   "kaynak": "OpenAlex",
-  "neden": "özgeçmişte yok"
+  "neden": "U. Yıldırım'ın 2010 yüksek lisans teziyle aynı (kopya kayıt)"
  },
  {
   "baslik": "Turkish Journal of Electrical Engineering and Computer Sciences: Guest editorial",
@@ -130,7 +96,7 @@
   "tur": "makale",
   "doi": null,
   "kaynak": "ORCID",
-  "neden": "özgeçmişte yok"
+  "neden": "editörlük yazısı"
  },
  {
   "baslik": "Untitled",
@@ -147,7 +113,7 @@
   "tur": "makale",
   "doi": null,
   "kaynak": "ORCID",
-  "neden": "özgeçmişte yok"
+  "neden": "editörlük yazısı (TJEECS konuk editörlük)"
  },
  {
   "baslik": "Polynomial Control Systems",
@@ -164,7 +130,7 @@
   "doi": null,
   "kaynak": "Eski site (AVESİS, 2017)",
   "endeks": "SCI-Expanded",
-  "neden": "özgeçmişte yok"
+  "neden": "yinelenen kayıt (DOI'li kayıt listede)"
  },
  {
   "baslik": "Control of a single-link robot-arm using a multi-loop PI controller",
@@ -182,7 +148,7 @@
   "tur": "makale",
   "doi": null,
   "kaynak": "ORCID",
-  "neden": "özgeçmişte yok"
+  "neden": "yinelenen kayıt (CCA 2003 bildirisi listede)"
  },
  {
   "baslik": "Computation of D stabilizing low order compensators",
@@ -200,7 +166,7 @@
   "doi": null,
   "kaynak": "Eski site (AVESİS, 2017)",
   "endeks": "Endekste taranmıyor",
-  "neden": "özgeçmişte yok"
+  "neden": "özgeçmişte bilimsel rapor"
  },
  {
   "baslik": "State Feedback Dyadic Pole Assignment Methods: A Unification",
@@ -216,6 +182,6 @@
   "doi": null,
   "kaynak": "Eski site (AVESİS, 2017)",
   "endeks": "Endekste taranmıyor",
-  "neden": "özgeçmişte yok"
+  "neden": "özgeçmişte bilimsel rapor"
  }
 ]

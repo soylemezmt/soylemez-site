@@ -24,15 +24,19 @@
       (dict "k" "bildiri" "kap" "ulusal" "t" (cond $tr "Ulusal bildiriler (çoğu Türkçe)" "National conference papers (mostly in Turkish)"))
       (dict "k" "kitap" "kap" "" "t" (i18n "book"))
       (dict "k" "kitap-bolumu" "kap" "" "t" (i18n "chapter"))
-      (dict "k" "diger" "kap" "" "t" (i18n "otherpubs")) }}
+      (dict "k" "diger" "kap" "" "t" (i18n "otherpubs"))
+      (dict "k" "rapor" "kap" "" "t" (cond $tr "Bilimsel raporlar" "Scientific reports")) }}
   {{- range $types }}
     {{- $k := .k }}
     {{- $t := .t }}
-    {{- $items := where $d.yayinlar "tur" $k }}
+    {{- $items := where (cond (eq $k "rapor") ($d.raporlar | default slice) $d.yayinlar) "tur" $k }}
     {{- with .kap }}{{ $items = where $items "kapsam" . }}{{ end }}
     {{- with $items }}
     <section class="pubsec" data-sec="{{ if eq $k "kitap-bolumu" }}kitap{{ else }}{{ $k }}{{ end }}">
       <h2>{{ $t }} <span class="muted">({{ len . }})</span></h2>
+      {{- if eq $k "rapor" }}
+      <p class="muted small">{{ if $tr }}Özgeçmişteki gibi ayrı listelenir; yukarıdaki yayın sayısına dahil değildir.{{ else }}Listed separately, as in my CV; not included in the publication count above.{{ end }}</p>
+      {{- end }}
       <ol class="pubs" reversed>
       {{- range . }}
         <li class="pub" data-t="{{ if eq .tur "kitap-bolumu" }}kitap{{ else }}{{ .tur }}{{ end }}">
