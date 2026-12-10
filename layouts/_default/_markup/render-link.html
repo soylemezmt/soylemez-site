@@ -1,0 +1,5 @@
+{{- /* Kök-göreli bağlantılar (/yayinlar/) alt dizinde yayında da çalışsın diye relURL'den geçer */ -}}
+{{- $u := .Destination -}}
+{{- if and (hasPrefix $u "/") (not (hasPrefix $u "//")) }}{{ $u = strings.TrimPrefix "/" $u | relURL }}{{ end -}}
+<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* */ -}}

@@ -19,6 +19,15 @@ timeZone = "Europe/Istanbul"
   [imaging.webp]
     quality = 80
 
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms"]
+
 [sitemap]
   changeFreq = "monthly"
 
@@ -38,8 +47,8 @@ timeZone = "Europe/Istanbul"
     weight = 1
     contentDir = "content/tr"
     [languages.tr.params]
-      description = "Prof. Dr. M. Turan Söylemez — İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Bölümü öğretim üyesi. Dayanıklı kontrol, PID kontrol, raylı sistem sinyalizasyonu ve benzetimi."
-      jobTitle = "Profesör"
+      description = "Prof. Dr. M. Turan Söylemez — İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Profesörü; uzmanlık alanı raylı sistemler. Otomatik kontrol, dayanıklı ve PID kontrol, raylı sistem simülasyonu ve sinyalizasyonu."
+      jobTitle = "Kontrol ve Otomasyon Mühendisliği Profesörü"
       affiliation = "İstanbul Teknik Üniversitesi, Kontrol ve Otomasyon Mühendisliği Bölümü"
   [languages.en]
     label = "English"
@@ -47,8 +56,8 @@ timeZone = "Europe/Istanbul"
     weight = 2
     contentDir = "content/en"
     [languages.en.params]
-      description = "Prof. Dr. M. Turan Söylemez — Professor at the Control and Automation Engineering Department, Istanbul Technical University. Robust control, PID control, railway signalling and simulation."
-      jobTitle = "Professor"
+      description = "Prof. Dr. M. Turan Söylemez — Professor of Control and Automation Engineering at Istanbul Technical University, specialising in railway systems. Automatic control, robust and PID control, railway system simulation and signalling."
+      jobTitle = "Professor of Control and Automation Engineering"
       affiliation = "Istanbul Technical University, Control and Automation Engineering Department"
 
 # Menüler (alt menüler parent = üst öğenin identifier değeri)

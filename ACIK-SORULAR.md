@@ -78,5 +78,14 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
     EN CV PDF'i) yalnız `soylemezmt.github.io/soylemez-site/` adresinde kırık; soylemez.com kök adreste
     yayınlanınca düzelir.
 21. **IFAC TC 7.4 başkanlığı (Ağustos 2026–)** sitede işlendi (ana sayfa, biyografi, CV sayfası, görev hattı).
-    İndirilebilir CV PDF'i (`static/cv/`) ve CV taslağını üreten `build_cv.py` hâlâ "vice-chair" diyor; CV
-    yeniden üretilince düzelir.
+    2026-12-10: CV PDF'i (`static/cv/M-Turan-Soylemez-CV-EN.pdf`) yeni Europass CV ile değiştirildi (TC 7.4
+    başkanlığı, yeni alt başlık, 11 doktora / 56 YL, 245 yayın); dosya adı aynı kaldı. Eski PDF
+    `_kaynak/Önceki sürüm/` klasöründe (depoya eklenmedi).
+22. **Yayın sayısı farkı:** biyografi ve CV 245 yayın diyor; Yayınlar sayfası `data/yayinlar.json`'dan 225
+    kayıt listeliyor (75 makale, 143 bildiri…). Liste CV ile eşitlenince fark kapanır.
+23. **Arama motorları ve yapay zekâ indekslemesi (2026-12-10):** ad biçimleri ve konu terimleri `data/kimlik.json`'da;
+    JSON-LD (ProfilePage + Person), anasayfa başlığı, Araştırma/Projeler metinleri ve `llms.txt` bunları kullanıyor.
+    Kök-göreli bağlantılar (madde 20) bağlantı işleyicisi ve `relURL` ile düzeltildi. `robots.txt` ve `llms.txt`
+    yalnız alan adının kökünde okunur: soylemez.com bu siteye geçince etkili olur. Sizin yapmanız gerekenler:
+    Google Search Console ve Bing Webmaster'da siteyi doğrulayıp site haritasını göndermek; ORCID, Scopus,
+    İTÜ Akademi, LinkedIn, ResearchGate profillerinde web sitesi olarak soylemez.com'u göstermek.

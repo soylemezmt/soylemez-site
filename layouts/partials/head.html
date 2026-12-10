@@ -2,11 +2,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="color-scheme" content="light dark">
-{{- $title := cond .IsHome (printf "Prof. Dr. %s" .Site.Title) (printf "%s · %s" .Title .Site.Title) }}
+{{- $title := cond .IsHome (.Params.baslik | default (printf "Prof. Dr. %s" .Site.Title)) (printf "%s · %s" .Title .Site.Title) }}
 <title>{{ $title }}</title>
 {{- $desc := .Description | default .Summary | default .Site.Language.Params.description | plainify | truncate 160 }}
 <meta name="description" content="{{ $desc }}">
 <meta name="author" content="Mehmet Turan Söylemez">
+{{- if .IsHome }}
+<meta name="keywords" content="{{ delimit (first 6 hugo.Data.kimlik.adlar) ", " }}, {{ delimit (index hugo.Data.kimlik.konular .Site.Language.Lang) ", " }}">
+{{- end }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{- range .AllTranslations }}
 <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
@@ -20,11 +23,11 @@
 {{- with resources.Get .Site.Params.photo }}{{ with .Fill "600x600 Center" }}
 <meta property="og:image" content="{{ .Permalink }}">
 {{- end }}{{ end }}
-{{- with .Draft }}<meta name="robots" content="noindex">{{ end }}
+{{- if .Draft }}<meta name="robots" content="noindex">{{ else }}<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">{{ end }}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 {{- $css := resources.Get "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-{{- if .IsHome }}{{ partial "jsonld-person.html" . }}{{ end }}
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+{{ partial "jsonld-person.html" . }}

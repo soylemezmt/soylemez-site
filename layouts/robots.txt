@@ -1,3 +1,6 @@
+# Bütün arama motorları ve yapay zekâ tarayıcıları (GPTBot, ClaudeBot, Google-Extended, PerplexityBot vb.) serbest.
 User-agent: *
 Allow: /
+
 Sitemap: {{ "sitemap.xml" | absURL }}
+# llms.txt: {{ "llms.txt" | absURL }}

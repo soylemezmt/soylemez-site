@@ -1,0 +1,26 @@
+{
+ "adlar": [
+  "Mehmet Turan Söylemez", "M. Turan Söylemez", "Turan Söylemez", "Mehmet Söylemez", "Mehmet T. Söylemez",
+  "M. T. Söylemez", "M.T. Söylemez", "Söylemez, M. T.", "Prof. Dr. Turan Söylemez",
+  "Mehmet Turan Soylemez", "M. Turan Soylemez", "Turan Soylemez", "Mehmet Soylemez", "M. T. Soylemez",
+  "Mehmet Turan Soeylemez"
+ ],
+ "konular": {
+  "tr": [
+   "Otomatik kontrol", "Dayanıklı kontrol", "PID kontrol", "Düşük dereceli kontrolör tasarımı", "Kutup atama",
+   "Zaman gecikmeli sistemler", "Bilgisayar cebri ile kontrol sistemi tasarımı", "Çok etkenli sistemler",
+   "Raylı sistem simülasyonu", "Cer gücü simülasyonu", "İşletme simülasyonu", "Hareket simülasyonu",
+   "Tren performans hesabı", "Raylı sistem sinyalizasyonu", "Sinyalizasyon", "Anklaşman", "CBTC",
+   "Emniyet kritik sistem tasarımı", "Fonksiyonel güvenlik", "Raylı araçların kontrolü",
+   "Otomatik Kontrol Türk Milli Komitesi (TOK)", "IFAC"
+  ],
+  "en": [
+   "Automatic control", "Robust control", "PID control", "Low-order controller design", "Pole assignment",
+   "Time-delay systems", "Computer algebra in control system design", "Multi-agent systems",
+   "Railway system simulation", "Traction power simulation", "Railway operation simulation",
+   "Train movement simulation", "Train performance calculation", "Railway signalling", "Signalling",
+   "Interlocking", "CBTC", "Safety-critical system design", "Functional safety", "Control of railway vehicles",
+   "TOK, the Turkish National Member Organization of IFAC", "IFAC"
+  ]
+ }
+}

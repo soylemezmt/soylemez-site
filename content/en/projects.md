@@ -3,10 +3,11 @@ title: "Projects and Industry"
 translationKey: "projects"
 layout: "projeler"
 aliases: ["/projeler/"]
+description: "Railway projects of Mehmet Turan Söylemez: traction power simulation, railway operation simulation, train movement simulation, signalling and interlocking design, safety assessments; HISIM Technology and SimuX."
 ---
 
-A large part of my academic work grew out of joint projects with the railway industry: traction power and
-operation simulations, signalling and interlocking design, safety assessments and consultancy. Project titles
+A large part of my academic work grew out of joint projects with the railway industry: traction power,
+operation and train movement simulations, signalling and interlocking design, safety assessments and consultancy. Project titles
 below are given in their original (mostly Turkish) form.
 
 ## HISIM Technology

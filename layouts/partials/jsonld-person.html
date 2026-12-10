@@ -1,29 +1,64 @@
 {{- $p := .Site.Params -}}
+{{- $lang := .Site.Language.Lang -}}
+{{- $k := hugo.Data.kimlik -}}
 {{- $same := slice -}}
 {{- range hugo.Data.profiller }}{{ $same = $same | append .url }}{{ end -}}
 {{- $img := "" -}}
 {{- with resources.Get $p.photo }}{{ with .Fill "600x600 Center" }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+{{- $pid := printf "%s#person" ("" | absURL) -}}
+{{- if .IsHome -}}
+{{- $tok := cond (eq $lang "tr") "Otomatik Kontrol Türk Milli Komitesi (TOK)" "TOK – Turkish National Member Organization of IFAC" -}}
 {{- $person := dict
-  "@context" "https://schema.org"
   "@type" "Person"
-  "@id" (printf "%s#person" site.Home.Permalink)
+  "@id" $pid
   "name" "Mehmet Turan Söylemez"
-  "alternateName" (slice "M. Turan Söylemez" "Turan Söylemez" "M. T. Söylemez")
+  "givenName" "Mehmet"
+  "additionalName" "Turan"
+  "familyName" "Söylemez"
+  "alternateName" (after 1 $k.adlar)
   "honorificPrefix" "Prof. Dr."
   "jobTitle" .Site.Language.Params.jobTitle
+  "description" .Site.Language.Params.description
   "url" site.Home.Permalink
   "image" $img
   "email" (printf "mailto:%s" $p.email)
   "telephone" $p.phone
-  "worksFor" (dict "@type" "CollegeOrUniversity" "name" .Site.Language.Params.affiliation "url" "https://www.itu.edu.tr")
+  "worksFor" (slice
+      (dict "@type" "CollegeOrUniversity" "name" .Site.Language.Params.affiliation "url" "https://www.itu.edu.tr")
+      (dict "@type" "Organization" "name" "HISIM Teknoloji" "url" "https://hisim.com.tr/"))
   "alumniOf" (slice
       (dict "@type" "CollegeOrUniversity" "name" "University of Manchester Institute of Science and Technology (UMIST)")
       (dict "@type" "CollegeOrUniversity" "name" "İstanbul Teknik Üniversitesi"))
-  "knowsAbout" (slice "Robust control" "PID control" "Pole assignment" "Time-delay systems" "Multi-agent systems" "Railway signalling" "Railway simulation" "Traction power")
+  "memberOf" (slice
+      (dict "@type" "Organization" "name" $tok "url" "https://www.tok.itu.edu.tr/")
+      (dict "@type" "Organization" "name" "IFAC Technical Committee 7.4 Transportation Systems" "url" "https://www.ifac-control.org/")
+      (dict "@type" "Organization" "name" "IEEE" "url" "https://www.ieee.org"))
+  "knowsAbout" (index $k.konular $lang)
+  "knowsLanguage" (slice "tr" "en")
   "sameAs" $same
   "identifier" (slice
       (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" $p.orcid)
       (dict "@type" "PropertyValue" "propertyID" "Scopus Author ID" "value" $p.scopus)
-      (dict "@type" "PropertyValue" "propertyID" "ResearcherID" "value" $p.researcherid))
+      (dict "@type" "PropertyValue" "propertyID" "ResearcherID" "value" $p.researcherid)
+      (dict "@type" "PropertyValue" "propertyID" "OpenAlex" "value" $p.openalex))
 -}}
-<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- $page := dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "url" .Permalink
+  "inLanguage" .Site.Language.Locale
+  "about" (dict "@id" $pid)
+  "mainEntity" $person
+-}}
+<script type="application/ld+json">{{ $page | jsonify | safeJS }}</script>
+{{- else -}}
+{{- $page := dict
+  "@context" "https://schema.org"
+  "@type" "WebPage"
+  "url" .Permalink
+  "name" .Title
+  "inLanguage" .Site.Language.Locale
+  "author" (dict "@type" "Person" "@id" $pid "name" "Mehmet Turan Söylemez" "url" site.Home.Permalink)
+-}}
+<script type="application/ld+json">{{ $page | jsonify | safeJS }}</script>
+{{- end -}}

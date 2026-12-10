@@ -2,10 +2,11 @@
 title: "Projeler ve Endüstri"
 translationKey: "projects"
 layout: "projeler"
+description: "Mehmet Turan Söylemez'in raylı sistem projeleri: cer gücü simülasyonu, işletme simülasyonu, hareket simülasyonu, sinyalizasyon ve anklaşman tasarımı, emniyet değerlendirmeleri; HISIM Teknoloji ve SimuX."
 ---
 
-Akademik çalışmalarımın önemli bir bölümü raylı sistemler sektörüyle ortak projelerden doğdu: cer gücü ve işletme
-benzetimleri, sinyalizasyon ve anklaşman tasarımı, güvenlik değerlendirmeleri ve danışmanlıklar.
+Akademik çalışmalarımın önemli bir bölümü raylı sistemler sektörüyle ortak projelerden doğdu: cer gücü, işletme ve
+hareket simülasyonları, sinyalizasyon ve anklaşman tasarımı, güvenlik değerlendirmeleri ve danışmanlıklar.
 
 ## HISIM Teknoloji
 

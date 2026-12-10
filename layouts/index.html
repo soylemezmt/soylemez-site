@@ -15,6 +15,9 @@
       <span>{{ .Params.unvan | safeHTML }}</span>
     </div>
     <h1>Mehmet Turan Söylemez</h1>
+    {{- with .Params.altbaslik }}
+    <p class="subtitle">{{ . }}</p>
+    {{- end }}
     <p class="lead">{{ .Params.lead }}</p>
     {{- $prof := hugo.Data.profiller }}
     <ul class="ids">
@@ -72,6 +75,7 @@
     <div>
       <h2 class="first" id="hK">{{ if $tr }}Kısaca{{ else }}In brief{{ end }}</h2>
       {{- range .Params.kisaca }}<p>{{ . | markdownify }}</p>{{ end }}
+      {{- with .Params.adNotu }}<p class="adnotu">{{ . }}</p>{{ end }}
       <details class="full">
         <summary>{{ if $tr }}Biyografinin tamamı ve eğitim{{ else }}Full biography and education{{ end }}</summary>
         {{ .Content }}

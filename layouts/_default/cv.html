@@ -1,7 +1,12 @@
 {{ define "main" }}
 <article class="page">
   <h1>{{ .Title }}</h1>
-  <p><a class="button" href="/cv/M-Turan-Soylemez-CV-EN.pdf" download>{{ i18n "downloadcv" }}</a></p>
+  {{- if eq .Site.Language.Lang "tr" }}
+  <p><a class="button" href="{{ "cv/M-Turan-Soylemez-CV-TR.pdf" | relURL }}" download>{{ i18n "downloadcv" }}</a>
+     <a class="button ikincil" href="{{ "cv/M-Turan-Soylemez-CV-EN.pdf" | relURL }}" download hreflang="en">CV (English, PDF)</a></p>
+  {{- else }}
+  <p><a class="button" href="{{ "cv/M-Turan-Soylemez-CV-EN.pdf" | relURL }}" download>{{ i18n "downloadcv" }}</a></p>
+  {{- end }}
   {{ .Content }}
 </article>
 {{ end }}

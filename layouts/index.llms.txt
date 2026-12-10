@@ -1,0 +1,43 @@
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+{{- $k := hugo.Data.kimlik -}}
+# Mehmet Turan Söylemez
+
+> {{ .Site.Language.Params.description }}
+
+{{ if $tr }}Ad biçimleri{{ else }}Name forms{{ end }}: {{ delimit $k.adlar "; " }}
+
+{{ if $tr }}Unvan{{ else }}Title{{ end }}: Prof. Dr., {{ .Params.altbaslik }}
+{{ if $tr }}Kurum{{ else }}Affiliation{{ end }}: {{ .Site.Language.Params.affiliation }}; HISIM {{ if $tr }}Teknoloji{{ else }}Technology{{ end }}
+ORCID: {{ .Site.Params.orcid }} · Scopus Author ID: {{ .Site.Params.scopus }} · ResearcherID: {{ .Site.Params.researcherid }} · OpenAlex: {{ .Site.Params.openalex }}
+
+## {{ if $tr }}Uzmanlık alanları{{ else }}Areas of expertise{{ end }}
+
+{{ range index $k.konular .Site.Language.Lang }}- {{ . }}
+{{ end }}
+## {{ if $tr }}Kısaca{{ else }}In brief{{ end }}
+
+{{ range .Params.kisaca }}{{ . | markdownify | plainify | htmlUnescape }}
+
+{{ end -}}
+{{ range .Params.oneCikanlar }}- {{ .b }}: {{ .a }}
+{{ end }}
+## {{ if $tr }}Sayfalar{{ else }}Pages{{ end }}
+
+- [{{ if $tr }}Ana sayfa{{ else }}Home{{ end }}]({{ .Permalink }})
+{{- range slice (cond $tr "/arastirma" "/research") (cond $tr "/yayinlar" "/publications") (cond $tr "/projeler" "/projects") (cond $tr "/ogrenciler" "/students") "/cv" }}
+{{- with $.Site.GetPage . }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- end }}
+{{- if $tr }}
+- [Özgeçmiş (PDF, Türkçe)]({{ "cv/M-Turan-Soylemez-CV-TR.pdf" | absURL }})
+{{- end }}
+- [CV (PDF, English)]({{ "cv/M-Turan-Soylemez-CV-EN.pdf" | absURL }})
+{{- range .Translations }}
+- [{{ .Language.Label }}]({{ .Permalink }}llms.txt)
+{{- end }}
+
+## {{ if $tr }}Profiller{{ else }}Profiles{{ end }}
+
+{{ range hugo.Data.profiller }}- [{{ .ad }}]({{ .url }})
+{{ end -}}
