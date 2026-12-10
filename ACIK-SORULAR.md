@@ -98,3 +98,7 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
       (47 makale / 196 bildiri). Ayrıntı: `_kaynak/2026-12-10 yayin karsilastirma raporu.md`.
     - "Verdiğim dersler" CV'deki güncel derslerden farklı: sitede KON 314, KON 411, KOM 604E gibi eski dersler
       var; CV'deki KON 4901E/4902E ve KON 492E sitede yok.
+25. **ORCID otomatik tazeleme kapatıldı (2026-12-10):** GitHub Actions her derlemede `guncelle_yayinlar.py` ile
+    yayın listesini ORCID'den yeniden üretiyor ve CV'ye göre eşitlenen 247 kaydın üzerine yazıyordu (canlıda 149
+    görünüyordu). Kullanıcı onayıyla adım ve aylık zamanlama iş akışından çıkarıldı; liste artık
+    `yayinlari_cvden_uret.py` ile CV'den üretiliyor. Yeni yayın eklenince önce CV, sonra bu betik.

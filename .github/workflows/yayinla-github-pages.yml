@@ -1,13 +1,12 @@
 # GitHub Pages'e yayın. Depo GitHub'a gönderilip Settings → Pages → Source: "GitHub Actions" seçildiğinde çalışır.
 # - Her push'ta (main) siteyi derler ve yayınlar.
-# - Ayda bir (ve elle "Run workflow" ile) yayın listesini ORCID/Crossref'ten tazeleyip yeniden yayınlar.
+# - Yayın listesi (data/yayinlar.json) özgeçmişten üretilir (_kaynak/araclar/yayinlari_cvden_uret.py);
+#   ORCID'den otomatik tazeleme 2026-12-10'da kapatıldı, çünkü CV'ye göre eşitlenen listenin üzerine yazıyordu.
 name: Siteyi derle ve yayınla
 
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "0 4 1 * *"   # her ayın 1'i, 07:00 (TR)
   workflow_dispatch:
 
 permissions:
@@ -27,12 +26,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Yayın listesini ORCID/Crossref'ten tazele (başarısız olursa depodaki liste kullanılır)
-        continue-on-error: true
-        run: python _kaynak/araclar/guncelle_yayinlar.py
       - name: Hugo kur
         run: |
           wget -q -O hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
