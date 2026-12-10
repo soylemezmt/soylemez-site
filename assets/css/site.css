@@ -113,11 +113,33 @@ main.home { padding-top: 0; }
 .hero h1 { font-size: clamp(2.3rem, 5vw, 3.5rem); line-height: 1.02; font-variation-settings: "wdth" 72; }
 .hero .lead { margin: 0 0 1.25rem; max-width: 34rem; }
 .who { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.4rem; }
-.who img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; }
+.who img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px #15925A; flex: none; }
 .who span { font-size: .95rem; color: var(--muted); line-height: 1.4; }
 .ids { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
-.ids a { font-size: .85rem; text-decoration: none; border: 1px solid var(--line); border-radius: 3px; padding: .25rem .6rem; background: var(--card); display: inline-block; }
+.ids a { font-size: .85rem; font-weight: 600; text-decoration: none; color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: .3rem .7rem .3rem .35rem; background: var(--card); display: inline-flex; align-items: center; gap: .45rem; }
 .ids a:hover { border-color: var(--accent); }
+/* profil simgeleri (partials/simge.html) */
+.ic { display: inline-flex; width: 1.35rem; height: 1.35rem; flex: none; --icbg: currentColor; --icfg: var(--bg); }
+.ic svg { width: 100%; height: 100%; }
+.ic .bg { fill: var(--icbg); } .ic .f { fill: var(--icfg); } .ic .s { stroke: var(--icfg); }
+a:hover .ic, a:focus-visible .ic { --icbg: var(--b); --icfg: #fff; }
+.social { list-style: none; padding: 0; margin: .7rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.social a { display: inline-flex; padding: .3rem; border-radius: .6rem; }
+.social a:hover { background: var(--line); }
+.social .ic { width: 1.7rem; height: 1.7rem; --icbg: var(--b); --icfg: #fff; border-radius: .4rem; box-shadow: 0 0 0 1px var(--line); transition: transform .15s; }
+.social a:hover .ic { transform: translateY(-2px); }
+/* fotoğraf şeridi ve kareler */
+.band { position: relative; height: clamp(7rem, 18vw, 13rem); margin: 0 calc(50% - 50vw) 0; overflow: hidden; }
+.band img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--bg) 0%, transparent 35%, transparent 70%, var(--bg) 100%), linear-gradient(0deg, var(--bg) 0%, transparent 45%); }
+html, body { overflow-x: clip; }
+.hero.has-band { margin-top: -4.2rem; position: relative; }
+.shots { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; }
+@media (min-width: 60rem) { .shots { grid-template-columns: repeat(6, 1fr); } }
+@media (max-width: 30rem) { .shots { grid-template-columns: repeat(2, 1fr); } }
+.shots a { display: block; border-radius: .7rem; overflow: hidden; border: 1px solid var(--line); }
+.shots img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; transition: transform .3s; }
+.shots a:hover img { transform: scale(1.04); }
 .loop { width: 100%; height: auto; display: block; color: var(--fg); }
 .loop .wire { fill: none; stroke: var(--muted); stroke-width: 2; }
 .loop .blk rect { fill: var(--card); stroke: var(--fg); stroke-width: 2; }
@@ -256,7 +278,10 @@ details.full h2 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
 
 /* ---------- Alt bilgi ---------- */
 .site-footer { border-top: 1px solid var(--line); padding: 1.75rem 0 2.25rem; font-size: .9rem; color: var(--muted); }
-.profiles { list-style: none; padding: 0; margin: 0 0 .75rem; display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
+.profiles { list-style: none; padding: 0; margin: 0 0 .75rem; display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
+.profiles a { display: inline-flex; align-items: center; gap: .4rem; color: inherit; text-decoration: none; }
+.profiles a:hover span { text-decoration: underline; }
+.site-footer .social { margin: 0 0 .9rem; }
 
 @media print { .site-header, .site-footer, .pubfilter, .themebtn { display: none; } body { background: #fff; color: #000; } }
 @media (max-width: 52rem) {

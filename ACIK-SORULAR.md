@@ -77,3 +77,6 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
 20. **github.io alt adresi:** İçerikteki "/" ile başlayan bazı bağlantılar (favicon, birkaç blog/ders bağlantısı,
     EN CV PDF'i) yalnız `soylemezmt.github.io/soylemez-site/` adresinde kırık; soylemez.com kök adreste
     yayınlanınca düzelir.
+21. **IFAC TC 7.4 başkanlığı (Ağustos 2026–)** sitede işlendi (ana sayfa, biyografi, CV sayfası, görev hattı).
+    İndirilebilir CV PDF'i (`static/cv/`) ve CV taslağını üreten `build_cv.py` hâlâ "vice-chair" diyor; CV
+    yeniden üretilince düzelir.

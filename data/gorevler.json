@@ -18,7 +18,8 @@
   {"hat": "dis", "baslangic": 2015, "bitis": 2023, "tr": "Shift2Rail Bilimsel Komite", "en": "Shift2Rail Scientific Committee"},
   {"hat": "dis", "baslangic": 2016, "bitis": null, "tr": "HISIM Teknoloji genel müdürü", "en": "General manager, HISIM Technology"},
   {"hat": "dis", "baslangic": 2017, "bitis": 2020, "tr": "IFAC Yönetim ve Finans Komitesi", "en": "IFAC Admin. and Finance Committee"},
-  {"hat": "dis", "baslangic": 2020, "bitis": null, "tr": "IFAC TC 7.4 başkan yrd.", "en": "Vice-chair, IFAC TC 7.4"},
+  {"hat": "dis", "baslangic": 2020, "bitis": 2026, "tr": "IFAC TC 7.4 başkan yrd.", "en": "Vice-chair, IFAC TC 7.4"},
+  {"hat": "dis", "baslangic": 2026, "bitis": null, "tr": "IFAC TC 7.4 başkanı", "en": "Chair, IFAC TC 7.4"},
   {"hat": "dis", "baslangic": 2021, "bitis": null, "tr": "IEEE standart komisyonları", "en": "IEEE standards committees"}
  ]
 }

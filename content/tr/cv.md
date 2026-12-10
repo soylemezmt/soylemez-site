@@ -33,7 +33,7 @@ aliases: ["/gorevler/"]
 
 - HISIM Teknoloji, ortak kurucu ve genel müdür, 2016–
 - Otomatik Kontrol Türk Milli Komitesi (TOK) genel sekreteri, 2009–; TOK'08, TOK'13 ve TOK'23 eş başkanı
-- IFAC TC 7.4 (Ulaştırma Sistemleri) başkan yardımcısı, 2020–
+- IFAC TC 7.4 (Ulaştırma Sistemleri) başkanı, 2026– (başkan yardımcısı, 2020–2026)
 - IFAC Yönetim ve Finans Komitesi üyesi, 2017–2020
 - IFAC ACATTA 2013 ve IFAC CTS 2016 Ulusal Organizasyon Komitesi başkanı
 - Shift2Rail / Europe's Rail Ortak Girişimi Bilimsel Komite üyesi, 2015–2023

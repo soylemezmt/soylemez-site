@@ -1,21 +1,34 @@
 {{ define "main" }}
 {{- $tr := eq .Site.Language.Lang "tr" }}
-<section class="hero">
+{{- with resources.Get "galeri/2018-02-image1.jpeg" }}
+  {{- /* yalnız alt yarı: maketin kendisi, çocuklar görünmez */}}
+  {{- $b := .Crop "1600x480 Bottom webp q60" }}
+<div class="band"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt=""></div>
+{{- end }}
+<section class="hero has-band">
   <div>
     <div class="who">
       {{- with resources.Get .Site.Params.photo }}
-        {{- $s := .Fill "168x168 Center webp q80" }}
-      <img src="{{ $s.RelPermalink }}" width="84" height="84" alt="M. Turan Söylemez">
+        {{- $s := .Fill "224x224 Center webp q80" }}
+      <img src="{{ $s.RelPermalink }}" width="112" height="112" alt="M. Turan Söylemez">
       {{- end }}
       <span>{{ .Params.unvan | safeHTML }}</span>
     </div>
     <h1>Mehmet Turan Söylemez</h1>
     <p class="lead">{{ .Params.lead }}</p>
+    {{- $prof := hugo.Data.profiller }}
     <ul class="ids">
-      <li><a href="https://orcid.org/{{ .Site.Params.orcid }}" rel="me">ORCID</a></li>
-      <li><a href="https://www.scopus.com/authid/detail.uri?authorId={{ .Site.Params.scopus }}" rel="me">Scopus</a></li>
-      <li><a href="https://www.webofscience.com/wos/author/rid/{{ .Site.Params.researcherid }}" rel="me">ResearcherID</a></li>
-      {{- with .Site.GetPage "/cv" }}<li><a href="{{ .RelPermalink }}">CV</a></li>{{ end }}
+      {{- range $ad := slice "ORCID" "Scopus" "Web of Science" "ResearchGate" }}
+        {{- range where $prof "ad" $ad }}
+      <li><a href="{{ .url }}" rel="me noopener">{{ partial "simge.html" .ad }}<span>{{ .ad }}</span></a></li>
+        {{- end }}
+      {{- end }}
+      {{- with .Site.GetPage "/cv" }}<li><a href="{{ .RelPermalink }}">{{ partial "simge.html" "CV" }}<span>CV</span></a></li>{{ end }}
+    </ul>
+    <ul class="social" aria-label="{{ if $tr }}Sosyal medya{{ else }}Social media{{ end }}">
+      {{- range where $prof "akademik" false }}
+      <li><a href="{{ .url }}" rel="me noopener" aria-label="{{ .ad }}" title="{{ .ad }}">{{ partial "simge.html" .ad }}</a></li>
+      {{- end }}
     </ul>
   </div>
   {{- $d := .Params.dongu }}
@@ -122,6 +135,20 @@
   {{- with .Site.GetPage (cond $tr "/projeler" "/projects") }}
   <p style="margin:1rem 0 0"><a href="{{ .RelPermalink }}">{{ if $tr }}Projelerin tamamı{{ else }}All projects{{ end }} ({{ len hugo.Data.projeler }})</a></p>
   {{- end }}
+</section>
+
+<section class="hsec" aria-labelledby="hF">
+  <h2 class="first" id="hF">{{ if $tr }}Kareler{{ else }}Snapshots{{ end }}</h2>
+  {{- $gal := .Site.GetPage (cond $tr "/galeri" "/gallery") }}
+  <ul class="shots">
+    {{- range slice "2018-02-image1.jpeg" "2018-02-IMG_7470.jpg" "2016-10-DSC05273.jpg" "2016-10-DSC06137.jpg" "2016-10-CIMG0796.jpg" "2017-08-IMG_2416.jpg" }}
+      {{- with resources.Get (printf "galeri/%s" .) }}
+        {{- $th := cond (eq .Name "galeri/2018-02-image1.jpeg") (.Fill "400x300 Bottom webp q70") (.Fill "400x300 Smart webp") }}
+    <li><a href="{{ with $gal }}{{ .RelPermalink }}{{ end }}"><img src="{{ $th.RelPermalink }}" width="{{ $th.Width }}" height="{{ $th.Height }}" loading="lazy" alt="{{ i18n "photo" }}"></a></li>
+      {{- end }}
+    {{- end }}
+  </ul>
+  {{- with $gal }}<p style="margin:.8rem 0 0"><a href="{{ .RelPermalink }}">{{ if $tr }}Galerinin tamamı{{ else }}Full gallery{{ end }}</a></p>{{ end }}
 </section>
 
 <section class="hsec" aria-labelledby="hL">

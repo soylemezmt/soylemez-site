@@ -33,7 +33,7 @@ aliases: ["/gorevler/"]
 
 - HISIM Technology, co-founder and general manager, 2016–
 - General Secretary of TOK (Turkish NMO of IFAC), 2009–; co-chair of TOK'08, TOK'13 and TOK'23
-- Vice-chair, IFAC TC 7.4 (Transportation Systems)
+- Chair, IFAC TC 7.4 (Transportation Systems), 2026– (vice-chair, 2020–2026)
 - Member, IFAC Administration and Finance Committee, 2017–2020
 - NOC chair, IFAC ACATTA 2013 and IFAC CTS 2016
 - Member of the Scientific Committee, Shift2Rail / Europe's Rail Joint Undertaking, 2016–2023

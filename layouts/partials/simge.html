@@ -1,0 +1,20 @@
+{{- /* Profil simgesi: harf/şekil tabanlı, marka logosu kopyası değil. Kullanım: partial "simge.html" "ORCID" */ -}}
+{{- $t := `<text x="12" y="%s" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="%s" class="f">%s</text>` -}}
+{{- $s := dict
+  "ORCID"          (slice "#A6CE39" 12 (printf $t "16" "11" "iD"))
+  "Scopus"         (slice "#E9711C" 5 (printf $t "16" "11" "Sc"))
+  "Web of Science" (slice "#5E33BF" 5 (printf $t "15" "8" "WoS"))
+  "İTÜ Akademi"    (slice "#062E5F" 5 (printf $t "15.5" "8" "İTÜ"))
+  "İTÜ Research"   (slice "#062E5F" 5 (printf $t "17" "13" "R"))
+  "OpenAlex"       (slice "#C2410C" 5 (printf $t "16" "10" "OA"))
+  "ResearchGate"   (slice "#00A99D" 5 (print (printf $t "17.5" "13" "R") `<text x="17.6" y="11" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="7" class="f">G</text>`))
+  "LinkedIn"       (slice "#0A66C2" 5 (printf $t "17" "13" "in"))
+  "YouTube"        (slice "#FF0000" 6 `<path d="M9.5 7.5v9l7-4.5z" class="f"/>`)
+  "X"              (slice "#111111" 5 `<path d="M6.5 6h3l8 12h-3z M17 6h-1.6l-4.1 4.8.9 1.3z M7 18h1.6l4.1-4.8-.9-1.3z" class="f"/>`)
+  "Instagram"      (slice "#E1306C" 6 `<rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke-width="1.8" class="s"/><circle cx="12" cy="12" r="3.1" fill="none" stroke-width="1.8" class="s"/><circle cx="16.1" cy="7.9" r="1" class="f"/>`)
+  "Facebook"       (slice "#1877F2" 12 (printf $t "19.5" "16" "f"))
+  "CV"             (slice "#1F5FBF" 5 `<path d="M7 5h7l3 3v11H7z M14 5v3h3" fill="none" stroke-width="1.6" stroke-linejoin="round" class="s"/><path d="M9.5 12h5M9.5 15h5" stroke-width="1.6" class="s"/>`)
+-}}
+{{- with index $s . -}}
+<span class="ic" style="--b:{{ index . 0 | safeCSS }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="{{ index . 1 }}" class="bg"/>{{ index . 2 | safeHTML }}</svg></span>
+{{- end -}}

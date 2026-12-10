@@ -1,7 +1,10 @@
 <footer class="site-footer">
   <div class="wrap">
     <ul class="profiles">
-      {{- range hugo.Data.profiller }}<li><a href="{{ .url }}" rel="me noopener">{{ .ad }}</a></li>{{ end }}
+      {{- range where hugo.Data.profiller "akademik" true }}<li><a href="{{ .url }}" rel="me noopener">{{ partial "simge.html" .ad }}<span>{{ .ad }}</span></a></li>{{ end }}
+    </ul>
+    <ul class="social" aria-label="{{ if eq .Site.Language.Lang "tr" }}Sosyal medya{{ else }}Social media{{ end }}">
+      {{- range where hugo.Data.profiller "akademik" false }}<li><a href="{{ .url }}" rel="me noopener" aria-label="{{ .ad }}" title="{{ .ad }}">{{ partial "simge.html" .ad }}</a></li>{{ end }}
     </ul>
     <p>
       © {{ now.Year }} Mehmet Turan Söylemez ·
