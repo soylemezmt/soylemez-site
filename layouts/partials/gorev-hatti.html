@@ -1,0 +1,73 @@
+{{- /* Görev hattı: yönetim görevlerini sinyalizasyon şeması gibi çizer (derleme sırasında, JavaScript'siz).
+       Her görev bir hat kesimi; süren görevler yeşil, ucunda "bugün"ü gösteren tren.
+       Aynı hatta çakışan (etiketi dahil) görevler alt alta raylara yerleşir. */ -}}
+{{- $lang := .Site.Language.Lang }}
+{{- $d := hugo.Data.gorevler }}
+{{- $Y0 := 2001.0 }}{{ $Y1 := 2028.0 }}{{ $L := 92.0 }}{{ $R := 1180.0 }}
+{{- $now := add (float now.Year) (div (float now.Month) 12.0) }}
+{{- $k := div (sub $Y1 $Y0) (sub $R $L) }}{{/* yıl / piksel */}}
+{{- $rows := slice }}{{ $y := 44.0 }}
+{{- range $d.hatlar }}
+  {{- $hat := .id }}{{ $placed := slice }}{{ $ntr := 0 }}
+  {{- range where $d.gorevler "hat" $hat }}
+    {{- $s := float .baslangic }}{{ $live := not .bitis }}
+    {{- $e := cond $live $now (float (.bitis | default 0)) }}
+    {{- $t := index . $lang }}
+    {{- $lw := mul (add (mul (float (countrunes $t)) 6.4) 34.0) $k }}
+    {{- $flip := gt (add $s $lw) (sub $now 0.6) }}
+    {{- $from := cond $flip (sub $s $lw) $s }}
+    {{- $reach := add (cond $flip $now (math.Max $e (add $s $lw))) 0.3 }}
+    {{- $found := -1 }}
+    {{- range seq 0 30 }}
+      {{- $ti := sub . 1 }}
+      {{- if lt $found 0 }}
+        {{- $ok := true }}
+        {{- range $placed }}{{ if and (eq .ti $ti) (not (or (le $reach .from) (ge $from .reach))) }}{{ $ok = false }}{{ end }}{{ end }}
+        {{- if $ok }}{{ $found = $ti }}{{ end }}
+      {{- end }}
+    {{- end }}
+    {{- $placed = $placed | append (dict "ti" $found "s" $s "e" $e "from" $from "reach" $reach "flip" $flip "live" $live "t" $t "bas" .baslangic "bit" .bitis) }}
+    {{- if ge $found $ntr }}{{ $ntr = add $found 1 }}{{ end }}
+  {{- end }}
+  {{- $rows = $rows | append (dict "name" (index . $lang) "items" $placed "n" $ntr "y" $y) }}
+  {{- $y = add $y (add (mul (float $ntr) 56.0) 30.0) }}
+{{- end }}
+{{- $H := add $y 10.0 }}
+{{- $W := add $R 20.0 }}
+{{- $xn := add $L (div (sub $now $Y0) $k) }}
+<svg class="scheme" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-labelledby="gorevT gorevD">
+  <title id="gorevT">{{ if eq $lang "tr" }}Yönetim görevleri zaman şeması{{ else }}Timeline of administrative roles{{ end }}</title>
+  <desc id="gorevD">{{ range $d.gorevler }}{{ index . $lang }} ({{ .baslangic }}–{{ with .bitis }}{{ . }}{{ end }}). {{ end }}</desc>
+  {{- range seq 2002 2 2026 }}
+    {{- $x := add $L (div (sub (float .) $Y0) $k) }}
+  <line class="kmt" x1="{{ $x }}" x2="{{ $x }}" y1="26" y2="{{ sub $H 18 }}"/><text class="km" x="{{ $x }}" y="16" text-anchor="middle">{{ . }}</text>
+  {{- end }}
+  <line class="now" x1="{{ $xn }}" x2="{{ $xn }}" y1="22" y2="{{ sub $H 10 }}"/>
+  {{- range $rows }}
+    {{- $row := . }}
+    {{- range $i, $part := split .name "|" }}<text class="line-name" x="0" y="{{ add $row.y (add 38 (mul $i 14)) }}">{{ $part }}</text>{{ end }}
+    {{- range seq 0 (sub .n 1) }}
+      {{- $ty := add $row.y (add 34.0 (mul (float .) 56.0)) }}
+  <line class="trk idle" x1="{{ $L }}" x2="{{ $R }}" y1="{{ $ty }}" y2="{{ $ty }}"/>
+    {{- end }}
+    {{- range .items }}
+      {{- $ty := add $row.y (add 34.0 (mul (float .ti) 56.0)) }}
+      {{- $x1 := add $L (div (sub .s $Y0) $k) }}{{ $x2 := add $L (div (sub .e $Y0) $k) }}
+  <g><title>{{ .t }}, {{ .bas }}–{{ with .bit }}{{ . }}{{ else }}{{ if eq $lang "tr" }}sürüyor{{ else }}ongoing{{ end }}{{ end }}</title>
+    <line class="trk{{ if .live }} on{{ end }}" x1="{{ $x1 }}" x2="{{ $x2 }}" y1="{{ $ty }}" y2="{{ $ty }}"/>
+    <line class="joint" x1="{{ $x1 }}" x2="{{ $x1 }}" y1="{{ sub $ty 7 }}" y2="{{ add $ty 7 }}"/><line class="joint" x1="{{ $x2 }}" x2="{{ $x2 }}" y1="{{ sub $ty 7 }}" y2="{{ add $ty 7 }}"/>
+    <path class="mast" d="M{{ add $x1 4 }} {{ sub $ty 8 }}V{{ sub $ty 22 }}H{{ add $x1 10 }}"/><circle class="head{{ if .live }} g{{ end }}" cx="{{ add $x1 15 }}" cy="{{ sub $ty 22 }}" r="4.5"/>
+    {{- if .flip }}
+    <text class="lbl" x="{{ sub $x1 6 }}" y="{{ sub $ty 18 }}" text-anchor="end">{{ .t }}</text>
+    {{- else }}
+    <text class="lbl" x="{{ add $x1 24 }}" y="{{ sub $ty 18 }}">{{ .t }}</text>
+    {{- end }}
+    <text class="yrs" x="{{ add $x1 6 }}" y="{{ add $ty 20 }}">{{ .bas }}–{{ with .bit }}{{ . }}{{ end }}</text>
+    {{- if .live }}{{ $tx := sub $xn 30 }}
+    <path class="train" d="M{{ $tx }} {{ sub $ty 7 }}h22q8 0 8 7q0 7-8 7h-22z"/><rect class="win" x="{{ add $tx 4 }}" y="{{ sub $ty 4 }}" width="5" height="4"/><rect class="win" x="{{ add $tx 12 }}" y="{{ sub $ty 4 }}" width="5" height="4"/>
+    {{- end }}
+  </g>
+    {{- end }}
+  {{- end }}
+  <text class="nowt" x="{{ add $xn 6 }}" y="{{ sub $H 12 }}">{{ if eq $lang "tr" }}bugün{{ else }}today{{ end }}</text>
+</svg>

@@ -1,19 +1,36 @@
 {{ define "main" }}
+{{- $tr := eq .Site.Language.Lang "tr" }}
 <article class="page">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
   <h2>{{ i18n "projects" }} <span class="muted">({{ len hugo.Data.projeler }})</span></h2>
-  <ul class="projects">
-    {{- range hugo.Data.projeler }}
-    <li>
-      <span class="yr">{{ .yillar }}</span>
-      <div>
-        <strong>{{ .baslik }}</strong>
-        <div class="muted">{{ .destekci }}{{ with .rol }} · {{ i18n "role" }}: {{ . }}{{ end }}</div>
-        {{ with .aciklama }}<p>{{ . }}</p>{{ end }}
-      </div>
-    </li>
-    {{- end }}
+  <div class="filters" role="group" aria-label="{{ if $tr }}Süzgeç{{ else }}Filter{{ end }}" hidden>
+    <button type="button" aria-pressed="true" data-f="">{{ i18n "all" }}</button>
+    <button type="button" aria-pressed="false" data-f="res">{{ if $tr }}Araştırma projeleri{{ else }}Research projects{{ end }}</button>
+    <button type="button" aria-pressed="false" data-f="ind">{{ if $tr }}Sektör projeleri{{ else }}Industry projects{{ end }}</button>
+  </div>
+  <ul class="plegend">
+    <li><i></i>{{ if $tr }}Araştırma (TÜBİTAK, BAP){{ else }}Research (TÜBİTAK, BAP){{ end }}</li>
+    <li><i class="ind"></i>{{ if $tr }}Sektör / danışmanlık{{ else }}Industry / consultancy{{ end }}</li>
+    <li><i class="long"></i>{{ if $tr }}Birden çok yıl{{ else }}Several years{{ end }}</li>
+    <li><i class="live"></i>{{ if $tr }}Süren proje{{ else }}Ongoing{{ end }}</li>
   </ul>
+  {{ partial "proje-hatti.html" (dict "sayfa" . "tabela" true "id" "pAll") }}
 </article>
+<script>
+(function () {
+  var f = document.querySelector('.filters'), ol = document.getElementById('pAll');
+  if (!f || !ol) return;
+  f.hidden = false;
+  f.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    f.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+    var k = b.dataset.f, seen = {};
+    ol.querySelectorAll('li:not(.board)').forEach(function (li) {
+      li.hidden = !!k && li.dataset.k !== k; if (!li.hidden) seen[li.dataset.dec] = 1;
+    });
+    ol.querySelectorAll('li.board').forEach(function (li) { li.hidden = !seen[li.dataset.dec]; });
+  });
+})();
+</script>
 {{ end }}

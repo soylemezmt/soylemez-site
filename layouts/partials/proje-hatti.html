@@ -1,0 +1,38 @@
+{{- /* Proje hattı: projeleri dikey bir hat haritası olarak listeler.
+       Çağrı: partial "proje-hatti.html" (dict "sayfa" . "adet" 5 "tabela" false)
+       Süren projeler önce, sonra başlangıç yılına göre yeniden eskiye. Mavi = araştırma, sarı = sektör. */ -}}
+{{- $p := .sayfa }}{{ $lang := $p.Site.Language.Lang }}
+{{- $list := slice }}
+{{- range hugo.Data.projeler }}
+  {{- $parts := split (replace .yillar "-" "–") "–" }}
+  {{- $s := int (trim (index $parts 0) " ") }}
+  {{- $live := and (gt (len $parts) 1) (eq (trim (index $parts 1) " ") "") }}
+  {{- $e := cond (gt (len $parts) 1) (cond $live 9999 (int (trim (index $parts 1) " "))) $s }}
+  {{- $res := findRE "TÜBİTAK|BAP|Teknokent|KAMAG|İkili" .destekci }}
+  {{- $list = $list | append (dict "y" .yillar "t" .baslik "by" .destekci "rol" .rol "desc" .aciklama "s" $s "e" $e "live" $live "res" (gt (len $res) 0) "key" (add (cond $live 100000 0) $s)) }}
+{{- end }}
+{{- $list = sort $list "key" "desc" }}
+{{- with .adet }}{{ $list = first . $list }}{{ end }}
+{{- $tabela := .tabela }}
+<ol class="pline"{{ with .id }} id="{{ . }}"{{ end }}>
+{{- $last := "" }}
+{{- range $list }}
+  {{- $dec := cond .live "live" (printf "%d" (mul (div .s 10) 10)) }}
+  {{- if and $tabela (ne $dec $last) }}
+  <li class="board" data-dec="{{ $dec }}"><span></span>
+    {{- if .live }}<span class="sg"><svg width="18" height="34" viewBox="0 0 18 34" aria-hidden="true"><path d="M9 34V14" stroke="currentColor" stroke-width="2"/><rect x="2" y="1" width="14" height="14" rx="7" fill="var(--card)" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="8" r="4" fill="var(--route)"/></svg></span><b>{{ if eq $lang "tr" }}Süren projeler{{ else }}Ongoing projects{{ end }}</b>
+    {{- else }}<span></span><b>{{ $dec }}{{ if eq $lang "tr" }}’ler{{ else }}s{{ end }}</b>{{ end }}
+  </li>
+  {{- $last = $dec }}
+  {{- end }}
+  <li data-k="{{ cond .res "res" "ind" }}" data-dec="{{ $dec }}">
+    <span class="yr">{{ .y }}</span>
+    <span class="st{{ if not .res }} ind{{ end }}{{ if or .live (gt .e .s) }} long{{ end }}{{ if .live }} live{{ end }}" aria-hidden="true"></span>
+    <div><strong>{{ .t }}</strong>
+      {{- $meta := slice }}{{ with .by }}{{ $meta = $meta | append . }}{{ end }}{{ with .rol }}{{ $meta = $meta | append (printf "%s: %s" (i18n "role") .) }}{{ end }}
+      {{- with $meta }}<span class="by">{{ delimit . " · " }}</span>{{ end }}
+      {{- with .desc }}<p class="desc">{{ . }}</p>{{ end }}
+    </div>
+  </li>
+{{- end }}
+</ol>

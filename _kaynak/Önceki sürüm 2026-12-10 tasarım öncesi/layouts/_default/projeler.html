@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <h2>{{ i18n "projects" }} <span class="muted">({{ len hugo.Data.projeler }})</span></h2>
+  <ul class="projects">
+    {{- range hugo.Data.projeler }}
+    <li>
+      <span class="yr">{{ .yillar }}</span>
+      <div>
+        <strong>{{ .baslik }}</strong>
+        <div class="muted">{{ .destekci }}{{ with .rol }} · {{ i18n "role" }}: {{ . }}{{ end }}</div>
+        {{ with .aciklama }}<p>{{ . }}</p>{{ end }}
+      </div>
+    </li>
+    {{- end }}
+  </ul>
+</article>
+{{ end }}

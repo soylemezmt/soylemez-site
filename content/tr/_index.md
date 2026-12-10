@@ -1,60 +1,42 @@
 ---
 title: "M. Turan Söylemez"
 translationKey: "home"
-lead: "İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Bölümü öğretim üyesi. Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyorum."
+lead: "Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyorum."
+description: "İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Bölümü öğretim üyesi. Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyorum."
 aliases: ["/ev-sayfasi-2/"]
+unvan: "Prof. Dr. · İTÜ Kontrol ve Otomasyon<br>Mühendisliği Bölüm Başkanı"
+dongu:
+  - {ad: "Öğren", alt: "Dersler", url: "/dersler/"}
+  - {ad: "Araştır", alt: "Yayınlar · Tezler", url: "/yayinlar/"}
+  - {ad: "Uygula", alt: "Projeler", url: "/projeler/"}
+  - {ad: "Geri bildirim", alt: "Blog · İletişim", url: "/blog/"}
+motto:
+  - {once: "Bilmediğini bilmeyen kişiden", fiil: "uzak dur", son: ",", sinyal: "kırmızı · dur"}
+  - {once: "bilmediğini bilen kişiye", fiil: "öğret", son: ",", sinyal: "sarı · dikkatle ilerle"}
+  - {once: "bildiğini bilmeyen kişiye", fiil: "hatırlat", son: ",", sinyal: "yanıp sönen sarı · hazırlan"}
+  - {once: "bildiğini bilen kişiyi", fiil: "takip et", son: ".", sinyal: "yeşil · yol açık"}
+kisaca:
+  - "Lisansımı İTÜ Kontrol ve Bilgisayar Mühendisliği'nden (1991), yüksek lisans ve doktoramı Manchester Üniversitesi'nden (UMIST, 1994 ve 1999) aldım. 2000'den beri İTÜ'deyim; 2024'ten beri Kontrol ve Otomasyon Mühendisliği Bölüm Başkanı ve Senato üyesiyim."
+  - "IEEE kıdemli üyesi, IFAC TC 7.4 Ulaştırma Sistemleri Teknik Komitesi başkan yardımcısı ve TOK genel sekreteriyim. 100'den fazla endüstriyel projede yer aldım; 2016'dan beri ortak kurucusu olduğum [HISIM Teknoloji](https://hisim.com.tr/)'nin genel müdürüyüm."
+oneCikanlar:
+  - {b: "Doktora, UMIST, 1999", a: "Kontrol mühendisliği"}
+  - {b: "IEEE Senior Member", a: "2017'den beri"}
+  - {b: "IFAC TC 7.4 başkan yardımcısı", a: "Ulaştırma Sistemleri, 2020'den beri"}
+  - {b: "Europe's Rail (Shift2Rail)", a: "Bilimsel Komite üyesi, 2015–2023"}
+dersBolumu: "/dersler"
+ekDersler:
+  - {kod: "RSM 511E", ad: "Railway Signalling System", url: "http://www.rsm.itu.edu.tr/tr/program/rsm511e/"}
+ilgi: ["Dayanıklı kontrol", "Kutup atama", "Bilgisayar cebri", "PID kontrol", "Zaman gecikmeli sistemler", "Çok etkenli sistemler", "Raylı sistemlerin modellenmesi ve benzetimi", "Raylı sistemlerin sinyalizasyonu", "Raylı araçların kontrolü"]
+tezKonulari: "/tez-konulari/"
+baglantilar: "[İTÜ](https://www.itu.edu.tr) · [Öğrenci İşleri](https://www.sis.itu.edu.tr) · [İTÜ Kütüphane](https://kutuphane.itu.edu.tr) · [DOST](http://dost.kontrol.itu.edu.tr) · [Elektrik-Elektronik Fakültesi](https://ee.itu.edu.tr) · [Kontrol ve Otomasyon Mühendisliği Bölümü](https://kontrol.itu.edu.tr) · [Raylı Sistemler Mühendisliği](http://www.rsm.itu.edu.tr/tr/) · [İTÜ Akademi](https://akademi.itu.edu.tr/soylemezm) · [TOK](https://www.tok.itu.edu.tr/) · [IFAC](https://www.ifac-control.org/) · [IEEE](https://www.ieee.org) · [HISIM Teknoloji](https://hisim.com.tr/) · [SimuX](http://www.simulatorx.com/)"
 ---
-
-> Bilmediğini bilmeyen kişiden **uzak dur**,<br>
-> Bilmediğini bilen kişiye **öğret**,<br>
-> Bildiğini bilmeyen kişiye **hatırlat**,<br>
-> Bildiğini bilen kişiyi **takip et**.
 
 ## Biyografi
 
 **Mehmet Turan Söylemez** [İTÜ](https://www.itu.edu.tr) Kontrol ve Bilgisayar Mühendisliği Bölümü'nden lisans derecesini (1991), Manchester Üniversitesi'nden ([UMIST](https://en.wikipedia.org/wiki/University_of_Manchester_Institute_of_Science_and_Technology)) kontrol mühendisliği ve enformasyon teknolojileri üzerine yüksek lisans (1994) ve doktora (1999) derecelerini almıştır. 2000 yılından beri İTÜ öğretim üyesi olup bu süreç içinde İTÜ Elektrik Mühendisliği Bölüm Başkan Yardımcılığı (2002-2008), [Kontrol Mühendisliği Bölüm](https://kontrol.itu.edu.tr) Başkan Yardımcılığı (2008-2010), Elektrik Elektronik Fakültesi Dekan Yardımcılığı (2010-2013), [Raylı Sistemler Mühendisliği](http://www.rsm.itu.edu.tr/tr/) Anabilim Dalı Başkanlığı (2013-2025) ve [Afet ve Acil Durum Yönetimi](https://eedmi.itu.edu.tr/egitim/afet-ve-acil-durum-yonetimi-ana-bilim-dali/ana-bilim-dali-baskani) Anabilim Dalı Başkanlığı (2021-2023), Afet Yönetim Araştırma ve Uygulama Merkezi Başkanlığı (2022-2025), İTÜ Senato Üyeliği (2024'ten itibaren), [Kontrol ve Otomasyon Mühendisliği](https://kontrol.itu.edu.tr/) Bölüm Başkanlığı (2024'ten itibaren) gibi idari görevleri üstlenmiştir. Ayrıca, İTÜ [Afet Yönetim Merkezi](http://www.aym.itu.edu.tr/) kurucu üyelerindendir. Bir kitap, 28 bilimsel dergi makalesi ve 150'den fazla ulusal ve uluslararası bildirinin yazarıdır. Tamamlanmış 8 adet doktora ve 45'den fazla yüksek lisans tezine danışmanlık yapmıştır. 1999 yılından beri IEEE üyesi olup 2017 yılında [IEEE](https://www.ieee.org) Deneyimli Üye (Senior Member) statüsüne geçmiştir. 2021 yılından beri [IEEE CBTC and Signalling](https://vtsociety.org/membership/standards) ve [IEEE Traction Power Systems](https://sagroups.ieee.org/vt-tpssc/) Standart Belirleme Komisyonlarında üyelik yapmaktadır. 2006 yılından itibaren [Otomatik Kontrol Türk Milli Komitesi](https://www.tok.itu.edu.tr/) (TOK) ve 2008 yılından beri [IFAC](https://www.ifac-control.org/) (International Federation of Automatic Control) üyesidir. 2009-2012 yılları arasında IFAC'ın TC 9.2 Gelişmekte Olan Ülkeler Teknik Komisyonu başkan yardımcılığını yapmış ve 2020 yılından itibaren TC 7.4 Ulaştırma Sistemleri Teknik Komisyonu başkan yardımcılığını yürütmektedir. 2017-2020 döneminde IFAC Yönetim ve Finans Komitesi (Administration and Finance Committee) Üyeliği yapmıştır. 2009 yılından itibaren TOK genel sekreterliğini yürütmektedir. Dr. Söylemez 100'den fazla endüstriyel projede rol almış olup aralarında 2009 yılında başlayıp Nisan 2012'de sona ermiş olan Ulusal Demiryolu Sinyalizasyon Projesi'nde İTÜ adına proje yürütücülüğü ile 2019-2022 yılları arasında Ulusal CBTC Sinyalizasyon Projesinde ATP ve ATO algoritmalarını geliştiren ekiplere başkanlık görevleri de bulunan çeşitli ArGe projelerinde çalışmıştır. Ayrıca, 2015-2023 yılları arasında Ufuk 2020 kapsamında raylı sistemler ile ilgili Avrupa Birliği fonlarının toplandığı Shift2Rail (yeni adı [Europe's Rail](https://rail-research.europa.eu/)) Ortak Girişiminde Bilimsel Komite üyeliği yapmıştır. Dr. Söylemez 2016 yılından itibaren ortak kurucusu olduğu [HISIM Teknoloji](https://hisim.com.tr/) Firmasının genel müdürlüğünü de yürütmektedir.
-
-<div class="grid2">
-<div>
 
 ## Eğitim
 
 - **Doktora**, Kontrol Mühendisliği, 1999 — University of Manchester Institute of Science and Technology (UMIST)
 - **Yüksek Lisans**, Kontrol ve Enformasyon Teknolojileri, 1994 — UMIST
 - **Lisans**, Kontrol ve Bilgisayar Mühendisliği, 1991 — İstanbul Teknik Üniversitesi
-
-</div>
-<div>
-
-## İlgi Alanları
-
-- Dayanıklı Kontrol Sistemleri
-- Kutup Atama Problemleri
-- Bilgisayar Cebri
-- PID Kontrol
-- Zaman Gecikmeli Sistemler
-- Çok Etkenli Sistemler
-- Raylı Sistemlerin Modellenmesi ve Benzetimi
-- Raylı Sistemlerin Sinyalizasyonu
-- Raylı Sistem Araçlarının Kontrolü
-
-İlgilenen öğrenciler için [bitirme tasarım projesi / tez konuları](/tez-konulari/).
-
-</div>
-</div>
-
-## Bağlantılar
-
-[İTÜ](https://www.itu.edu.tr) ·
-[Öğrenci İşleri](https://www.sis.itu.edu.tr) ·
-[İTÜ Kütüphane](https://kutuphane.itu.edu.tr) ·
-[DOST](http://dost.kontrol.itu.edu.tr) ·
-[Elektrik-Elektronik Fakültesi](https://ee.itu.edu.tr) ·
-[Kontrol ve Otomasyon Mühendisliği Bölümü](https://kontrol.itu.edu.tr) ·
-[Raylı Sistemler Mühendisliği](http://www.rsm.itu.edu.tr/tr/) ·
-[İTÜ Akademi](https://akademi.itu.edu.tr/soylemezm) ·
-[TOK](https://www.tok.itu.edu.tr/) ·
-[IFAC](https://www.ifac-control.org/) ·
-[IEEE](https://www.ieee.org) ·
-[HISIM Teknoloji](https://hisim.com.tr/) ·
-[SimuX](http://www.simulatorx.com/)

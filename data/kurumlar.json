@@ -1,0 +1,10 @@
+[
+ {"ad": "İTÜ", "en": "ITU", "url": "https://www.itu.edu.tr", "logo": "itu"},
+ {"ad": "İTÜ Raylı Sistemler Mühendisliği", "en": "ITU Railway Systems Engineering", "url": "http://www.rsm.itu.edu.tr/tr/", "logo": "rsm"},
+ {"ad": "IEEE", "en": "IEEE", "url": "https://www.ieee.org", "logo": "ieee"},
+ {"ad": "IFAC", "en": "IFAC", "url": "https://www.ifac-control.org/", "logo": "ifac"},
+ {"ad": "TOK", "en": "TOK", "url": "https://www.tok.itu.edu.tr/", "logo": "tok"},
+ {"ad": "HISIM Teknoloji", "en": "HISIM Technology", "url": "https://hisim.com.tr/", "logo": "hisim"},
+ {"ad": "TÜBİTAK", "en": "TÜBİTAK", "url": "https://www.tubitak.gov.tr", "logo": "tubitak"},
+ {"ad": "TCDD", "en": "TCDD", "url": "https://www.tcdd.gov.tr", "logo": "tcdd"}
+]

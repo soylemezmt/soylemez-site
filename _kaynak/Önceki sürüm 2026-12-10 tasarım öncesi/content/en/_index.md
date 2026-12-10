@@ -1,0 +1,57 @@
+---
+title: "M. Turan Söylemez"
+translationKey: "home"
+lead: "Professor at the Control and Automation Engineering Department, Istanbul Technical University. I work on robust control, PID control, and the modelling, simulation and signalling of railway systems."
+---
+
+> **KEEP AWAY** from one who does not know he knows not,<br>
+> **TEACH** one who knows he knows not,<br>
+> **REMIND** one who does not know he knows,<br>
+> **FOLLOW** one who knows he knows.
+
+## Biography
+
+**Mehmet Turan Söylemez** was born in Turkey in 1971. He received the BSc degree in control and computer engineering in 1991 from [Istanbul Technical University](https://www.itu.edu.tr) (ITU), Turkey, and the MSc and PhD degrees in control engineering from the University of Manchester Inst. of Sci. and Tech. ([UMIST](https://en.wikipedia.org/wiki/University_of_Manchester_Institute_of_Science_and_Technology)), the U.K., in 1994 and 1999, respectively. He is currently a full professor in the [Control and Automation Eng. Dept.](https://kontrol.itu.edu.tr/en) of ITU. He worked as the vice-chair of Electrical Eng. Dept. between 2003 and 2008, vice-chair of Control and Automation Eng. Dept. between 2008 and 2013, vice dean of Electrical and Electronics Eng. Faculty between 2010 and 2013, the chair of [Disaster and Emergency Management Department](https://eedmi.itu.edu.tr/en/education/disaster-and-emergency-management-program) between 2021-2023, and has been the chair of [Railway Eng. Dept.](http://www.rsm.itu.edu.tr/) of the Graduate School of Science Engineering and Technology of ITU between 2013-2025, and the chair of [Control and Automation Engineering Department](https://kontrol.itu.edu.tr/en/home) of ITU since 2024. Besides, Dr Söylemez is a founder member and chair of ITU Centre of Excellence for Disaster Management (2022-2025). Dr Söylemez has been involved in more than 100 industrial projects and several R&D research projects, including the Turkish National Railway Signalling Project, in which he was the project manager for the ITU team, and the National CBTC Signalling Project, in which he led the teams developing ATP and ATO algorithms. He is the author of more than 150 scientific papers and a book entitled *Pole Assignment for Uncertain Systems*. He supervised 10 PhD and nearly 60 MSc theses. Dr Söylemez has also acted as the co-chair of the Turkish Automatic Control Conference in 2008, 2013 and 2023 (TOK'08, TOK'13 and TOK'23) organized by [TOK](https://www.tok.itu.edu.tr/) (Turkish NMO of IFAC) and as the NOC chair of the 1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013) and 14th IFAC Symposium on Control in Transportation Systems (CTS 2016). Dr Söylemez is a senior member of IEEE and is a voting member in [IEEE CBTC and Signalling Standards Committee](https://vtsociety.org/membership/standards) and [IEEE Traction Power Standards Committee](https://sagroups.ieee.org/vt-tpssc/). He has been actively working in several technical committees of [IFAC](https://www.ifac-control.org/) including TC 2.2 (Linear Systems), TC 2.5 (Robust Control), TC 7.4 (Transportation Systems) and acted as the vice-chair of IFAC TC 9.3 (Developing Countries) between 2011-2013 and is vice-chair of TC 7.4 (Transportation Systems). He worked as a member of the Administration and Finance Committee of IFAC (2017-2020). He has also been the general secretary of TOK since 2009 and acted as one of the twelve members of the Scientific Committee of Shift2Rail (new name [Europe's Rail](https://rail-research.europa.eu/)) Joint Undertaking of the European Union between 2016 and 2023. He is a co-founder and the general manager of [HISIM Technology](https://hisim.com.tr) in the technopolis area of ITU.
+
+<div class="grid2">
+<div>
+
+## Education
+
+- **PhD**, Control Engineering, 1999 — University of Manchester Institute of Science and Technology (UMIST)
+- **MSc**, Control and Information Technologies, 1994 — UMIST
+- **BSc**, Control and Computer Engineering, 1991 — Istanbul Technical University
+
+</div>
+<div>
+
+## Research Interests
+
+- Robust Control Systems
+- Pole Assignment
+- Computer Algebra
+- PID Control
+- Time Delay Systems
+- Multi Agent Systems
+- Modelling and Simulation of Railway Systems
+- Railway Signalling
+- Control of Railway Vehicles
+
+[Graduation project and thesis topics](/en/thesis-topics/) for students.
+
+</div>
+</div>
+
+## Links
+
+[ITU](https://www.itu.edu.tr/en) ·
+[ITU Library](https://kutuphane.itu.edu.tr/en) ·
+[Faculty of Electrical and Electronics Eng.](https://ee.itu.edu.tr/en) ·
+[Control and Automation Eng. Dept.](https://kontrol.itu.edu.tr/en) ·
+[Railway Systems Engineering](http://www.rsm.itu.edu.tr/) ·
+[ITU Akademi](https://akademi.itu.edu.tr/en/soylemezm) ·
+[TOK](https://www.tok.itu.edu.tr/) ·
+[IFAC](https://www.ifac-control.org/) ·
+[IEEE](https://www.ieee.org) ·
+[HISIM Technology](https://hisim.com.tr/) ·
+[SimuX](http://www.simulatorx.com/)

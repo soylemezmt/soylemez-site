@@ -1,20 +1,140 @@
 {{ define "main" }}
+{{- $tr := eq .Site.Language.Lang "tr" }}
 <section class="hero">
-  {{ with resources.Get .Site.Params.photo }}
-    {{ $s := .Fill "320x320 Center webp" }}{{ $l := .Fill "640x640 Center webp" }}
-    <img class="portrait" src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 1x, {{ $l.RelPermalink }} 2x" width="160" height="160" alt="M. Turan Söylemez">
-  {{ end }}
   <div>
-    <h1>Prof. Dr. M. Turan Söylemez</h1>
-    <p class="lead">{{ .Params.lead | markdownify }}</p>
-    <p class="ids">
-      <a href="https://orcid.org/{{ .Site.Params.orcid }}" rel="me">ORCID {{ .Site.Params.orcid }}</a>
-      <a href="https://www.scopus.com/authid/detail.uri?authorId={{ .Site.Params.scopus }}" rel="me">Scopus {{ .Site.Params.scopus }}</a>
-      <a href="https://www.webofscience.com/wos/author/rid/{{ .Site.Params.researcherid }}" rel="me">ResearcherID {{ .Site.Params.researcherid }}</a>
-    </p>
+    <div class="who">
+      {{- with resources.Get .Site.Params.photo }}
+        {{- $s := .Fill "168x168 Center webp q80" }}
+      <img src="{{ $s.RelPermalink }}" width="84" height="84" alt="M. Turan Söylemez">
+      {{- end }}
+      <span>{{ .Params.unvan | safeHTML }}</span>
+    </div>
+    <h1>Mehmet Turan Söylemez</h1>
+    <p class="lead">{{ .Params.lead }}</p>
+    <ul class="ids">
+      <li><a href="https://orcid.org/{{ .Site.Params.orcid }}" rel="me">ORCID</a></li>
+      <li><a href="https://www.scopus.com/authid/detail.uri?authorId={{ .Site.Params.scopus }}" rel="me">Scopus</a></li>
+      <li><a href="https://www.webofscience.com/wos/author/rid/{{ .Site.Params.researcherid }}" rel="me">ResearcherID</a></li>
+      {{- with .Site.GetPage "/cv" }}<li><a href="{{ .RelPermalink }}">CV</a></li>{{ end }}
+    </ul>
+  </div>
+  {{- $d := .Params.dongu }}
+  {{- $urls := slice }}{{ range $d }}{{ $urls = $urls | append ((strings.TrimPrefix "/" .url) | relURL) }}{{ end }}
+  <figure style="margin:0">
+    <svg class="loop" viewBox="0 0 640 290" role="img" aria-labelledby="loopT">
+      <title id="loopT">{{ if $tr }}Geri beslemeli kontrol döngüsü; her blok bir bölüme gider{{ else }}Feedback control loop; each block leads to a section{{ end }}</title>
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="arrow" d="M0 0L10 5L0 10z"/></marker></defs>
+      <text class="sig" x="8" y="96">r(t)</text>
+      <path class="wire" d="M8 110H70" marker-end="url(#ah)"/>
+      <circle class="sum" cx="86" cy="110" r="15"/><path d="M78 110h16M86 102v16" stroke="currentColor" stroke-width="2"/>
+      <text class="sig" x="64" y="146" style="font-size:13px">−</text>
+      <path class="wire" d="M101 110H140" marker-end="url(#ah)"/>
+      <a href="{{ index $urls 0 }}"><g class="blk"><rect x="142" y="76" width="130" height="68" rx="4"/><text x="207" y="106" text-anchor="middle">{{ (index $d 0).ad }}</text><text class="sub" x="207" y="126" text-anchor="middle">{{ (index $d 0).alt }}</text></g></a>
+      <path class="wire" d="M272 110H318" marker-end="url(#ah)"/>
+      <a href="{{ index $urls 1 }}"><g class="blk"><rect x="320" y="76" width="130" height="68" rx="4"/><text x="385" y="106" text-anchor="middle">{{ (index $d 1).ad }}</text><text class="sub" x="385" y="126" text-anchor="middle">{{ (index $d 1).alt }}</text></g></a>
+      <path class="wire" d="M450 110H496" marker-end="url(#ah)"/>
+      <a href="{{ index $urls 2 }}"><g class="blk"><rect x="498" y="76" width="118" height="68" rx="4"/><text x="557" y="106" text-anchor="middle">{{ (index $d 2).ad }}</text><text class="sub" x="557" y="126" text-anchor="middle">{{ (index $d 2).alt }}</text></g></a>
+      <path class="wire" d="M616 110H636"/>
+      <text class="sig" x="600" y="64">y(t)</text>
+      <path class="wire" d="M628 110V236H86V129" marker-end="url(#ah)"/>
+      <a href="{{ index $urls 3 }}"><g class="blk"><rect x="290" y="208" width="190" height="56" rx="4"/><text x="385" y="234" text-anchor="middle">{{ (index $d 3).ad }}</text><text class="sub" x="385" y="252" text-anchor="middle">{{ (index $d 3).alt }}</text></g></a>
+      <circle class="pulse" r="6" transform="translate(8 110)"><animateMotion dur="3.2s" begin=".4s" fill="freeze" path="M0 0H620V126H78V15"/></circle>
+    </svg>
+    <ol class="loop-m">
+      {{- range $i, $b := $d }}<li><a href="{{ index $urls $i }}">{{ $b.ad }}<span>{{ $b.alt }}</span></a></li>{{ end }}
+    </ol>
+    <div class="motto" role="group" aria-label="Motto">
+      <div class="head" aria-hidden="true"><span class="lamp l1"></span><span class="lamp l2"></span><span class="lamp l3"></span><span class="lamp l4"></span></div>
+      <ol>
+        {{- range .Params.motto }}
+        <li><span>{{ with .once }}{{ . }} {{ end }}<b>{{ .fiil }}</b>{{ .son }}</span></li>
+        {{- end }}
+      </ol>
+    </div>
+  </figure>
+</section>
+
+<section class="hsec" aria-labelledby="hK">
+  <div class="bio">
+    <div>
+      <h2 class="first" id="hK">{{ if $tr }}Kısaca{{ else }}In brief{{ end }}</h2>
+      {{- range .Params.kisaca }}<p>{{ . | markdownify }}</p>{{ end }}
+      <details class="full">
+        <summary>{{ if $tr }}Biyografinin tamamı ve eğitim{{ else }}Full biography and education{{ end }}</summary>
+        {{ .Content }}
+      </details>
+    </div>
+    <ul class="facts">
+      {{- range .Params.oneCikanlar }}<li><strong>{{ .b }}</strong><span>{{ .a }}</span></li>{{ end }}
+    </ul>
   </div>
 </section>
-<div class="page home">
-  {{ .Content }}
-</div>
+
+<section class="hsec" aria-labelledby="hG">
+  <h2 class="first" id="hG">{{ if $tr }}Görev hattı{{ else }}Roles timeline{{ end }}</h2>
+  <p class="intro">{{ if $tr }}Yönetim görevleri bir sinyalizasyon şeması gibi: her görev bir hat kesimi, yeşil kesimler süren görevler. Tren bugünü gösteriyor.{{ else }}Administrative roles drawn like a signalling plan: each role is a track section, green sections are ongoing roles, and the train marks today.{{ end }}</p>
+  <p class="hint">{{ if $tr }}Şemayı yana kaydırabilirsiniz.{{ else }}Scroll the plan sideways.{{ end }}</p>
+  <div class="scheme-wrap" id="gorevWrap">{{ partial "gorev-hatti.html" . }}</div>
+  <ul class="legend">
+    <li><i></i>{{ if $tr }}Tamamlanan görev{{ else }}Completed role{{ end }}</li>
+    <li><i class="on"></i>{{ if $tr }}Süren görev{{ else }}Ongoing role{{ end }}</li>
+    <li><i class="tr"></i>{{ if $tr }}Bugün{{ else }}Today{{ end }}</li>
+  </ul>
+  <script>(function(){var w=document.getElementById('gorevWrap');if(w)w.scrollLeft=w.scrollWidth;})();</script>
+</section>
+
+<section class="hsec">
+  <div class="cols">
+    <div>
+      <h2 class="first">{{ if $tr }}Verdiğim dersler{{ else }}Courses I teach{{ end }}</h2>
+      <ul class="courses">
+        {{- with .Site.GetPage .Params.dersBolumu }}
+          {{- range .Pages.ByTitle }}
+            {{- $p := split .Title " – " }}
+        <li><code>{{ index $p 0 }}</code><a href="{{ .RelPermalink }}">{{ if gt (len $p) 1 }}{{ index $p 1 }}{{ else }}{{ .Title }}{{ end }}</a></li>
+          {{- end }}
+        {{- end }}
+        {{- range .Params.ekDersler }}
+        <li><code>{{ .kod }}</code><a href="{{ .url }}" rel="noopener">{{ .ad }}</a></li>
+        {{- end }}
+      </ul>
+      <p>{{ if $tr }}Bitirme projesi ya da tez konusu arıyorsanız:{{ else }}Looking for a graduation project or thesis topic?{{ end }} <a href="{{ (strings.TrimPrefix "/" .Params.tezKonulari) | relURL }}">{{ if $tr }}açık tez konuları{{ else }}open topics{{ end }}</a>.</p>
+    </div>
+    <div>
+      <h2 class="first">{{ if $tr }}Çalıştığım konular{{ else }}Research interests{{ end }}</h2>
+      <ul class="tags">{{ range .Params.ilgi }}<li>{{ . }}</li>{{ end }}</ul>
+      <h2>{{ if $tr }}Son dergi makaleleri{{ else }}Recent journal articles{{ end }}</h2>
+      <ul class="lastpubs">
+        {{- range first 3 (where hugo.Data.yayinlar.yayinlar "tur" "makale") }}
+        <li><span class="y">{{ .yil }}</span><div>{{ with .doi }}<a href="https://doi.org/{{ . }}">{{ end }}{{ .baslik }}{{ with .doi }}</a>{{ end }}<em>{{ .yayin_yeri }}</em></div></li>
+        {{- end }}
+      </ul>
+      {{- with .Site.GetPage (cond $tr "/yayinlar" "/publications") }}
+      <p><a href="{{ .RelPermalink }}">{{ if $tr }}Tüm yayınlar{{ else }}All publications{{ end }} ({{ len hugo.Data.yayinlar.yayinlar }})</a></p>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<section class="hsec" aria-labelledby="hP">
+  <h2 class="first" id="hP">{{ if $tr }}Son projeler{{ else }}Recent projects{{ end }}</h2>
+  {{ partial "proje-hatti.html" (dict "sayfa" . "adet" 5 "tabela" false) }}
+  {{- with .Site.GetPage (cond $tr "/projeler" "/projects") }}
+  <p style="margin:1rem 0 0"><a href="{{ .RelPermalink }}">{{ if $tr }}Projelerin tamamı{{ else }}All projects{{ end }} ({{ len hugo.Data.projeler }})</a></p>
+  {{- end }}
+</section>
+
+<section class="hsec" aria-labelledby="hL">
+  <h2 class="first" id="hL">{{ if $tr }}Birlikte çalıştığım kurumlar{{ else }}Institutions I work with{{ end }}</h2>
+  <ul class="logos">
+    {{- range hugo.Data.kurumlar }}
+      {{- $k := . }}
+      {{- with resources.Get (printf "img/logolar/%s.webp" .logo) }}
+        {{- $img := . | fingerprint }}{{ $w := math.Round (div (mul 44.0 $img.Width) $img.Height) }}
+    <li><a href="{{ $k.url }}" rel="noopener"><img src="{{ $img.RelPermalink }}" alt="{{ cond $tr $k.ad $k.en }}" width="{{ $w }}" height="44" loading="lazy"></a></li>
+      {{- end }}
+    {{- end }}
+  </ul>
+  <p class="linkrow">{{ .Params.baglantilar | markdownify }}</p>
+</section>
 {{ end }}

@@ -64,3 +64,16 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
 ## C. Barındırma
 
 16. GitHub Pages mi, Turhost mu? (Karşılaştırma ve öneri: `YAYIN-VE-DNS-YONERGESI.md`.)
+
+## D. Yeni tasarım (10.12.2026, "Geri Besleme")
+
+17. **Görev hattı** (`data/gorevler.json`) TR biyografideki tarihleri kullanıyor; 2. ve 3. maddedeki farklar
+    çözülünce bu dosya da düzeltilmeli. Shift2Rail için 2015 alındı (EN biyografide 2016).
+18. **Ana sayfadaki "Kısaca" paragrafları ve öne çıkanlar** (TR/EN, `content/*/_index.md` başındaki alanlar)
+    benim kısaltmalarım; gözden geçirin. Tez sayıları TR (8 doktora, 45+ YL) ve EN (10 doktora, ~60 YL)
+    biyografide farklı olduğu için öne çıkanlara konmadı.
+19. **Yazı tipi** (Archivo) şimdilik Google Fonts'tan yükleniyor. İsterseniz yazı tipi dosyası indirilip siteye
+    gömülür (dış bağlantı kalmaz, KVKK/GDPR açısından daha temiz).
+20. **github.io alt adresi:** İçerikteki "/" ile başlayan bazı bağlantılar (favicon, birkaç blog/ders bağlantısı,
+    EN CV PDF'i) yalnız `soylemezmt.github.io/soylemez-site/` adresinde kırık; soylemez.com kök adreste
+    yayınlanınca düzelir.

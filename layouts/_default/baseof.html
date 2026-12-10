@@ -6,7 +6,7 @@
 <body>
 <a class="skip" href="#icerik">{{ i18n "skip" }}</a>
 {{ partial "header.html" . }}
-<main id="icerik" class="wrap">
+<main id="icerik" class="wrap{{ if .IsHome }} home{{ end }}">
 {{ block "main" . }}{{ end }}
 </main>
 {{ partial "footer.html" . }}
