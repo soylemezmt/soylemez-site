@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{- $tr := eq .Site.Language.Lang "tr" }}
-{{- with resources.Get "galeri/2018-02-image1.jpeg" }}
-  {{- /* yalnız alt yarı: maketin kendisi, çocuklar görünmez */}}
-  {{- $b := .Crop "1600x480 Bottom webp q60" }}
+{{- with resources.Get "img/banner-linkedin.jpg" }}
+  {{- /* LinkedIn profilindeki kapak resmi (herkese açık sürüm 800×200) */}}
+  {{- $b := .Process "webp q90" }}
 <div class="band"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt=""></div>
 {{- end }}
 <section class="hero has-band">
