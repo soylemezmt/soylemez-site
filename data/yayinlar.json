@@ -1,33 +1,22 @@
 {
  "meta": {
-  "uretim_tarihi": "2026-12-09",
-  "orcid": "0000-0002-7600-0707",
-  "orcid_eser": 105,
-  "openalex_eser": 44,
-  "ek_eser": 76,
-  "toplam": 225
+  "uretim_tarihi": "2026-12-10",
+  "kaynak_cv": "Europass-CV-20261210-Söylemez",
+  "toplam": 245,
+  "sayilar": {
+   "makale-uluslararasi": 34,
+   "makale-ulusal": 13,
+   "bildiri-uluslararasi": 121,
+   "bildiri-ulusal": 73,
+   "kitap-bolumu": 3,
+   "kitap": 1
+  },
+  "not_tr": "Bu liste güncel özgeçmişimdeki yayın listesinden üretilmiştir; DOI ve künye ayrıntıları ORCID, OpenAlex ve Crossref kayıtlarından tamamlanmıştır.",
+  "not_en": "This list is generated from the publication list of my current CV; DOIs and bibliographic details are completed from ORCID, OpenAlex and Crossref records."
  },
  "yayinlar": [
   {
-   "baslik": "Comparative Analysis of Adaptive and Extended Kalman Filter Variations for IMU and GNSS Data Fusion in Railway Vehicles",
-   "yazarlar": [
-    "İbrahim Emre Öztürk",
-    "Yiğit Cılboğlu",
-    "Ömer İkbal Kar",
-    "Serhat Boynukalın",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2026,
-   "yayin_yeri": "2026 34th Signal Processing and Communications Applications Conference (SIU)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "1-4",
-   "tur": "bildiri",
-   "doi": "10.1109/siu71813.2026.11636587",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Design of discrete PI‐PR 2 controllers for time‐delayed systems using dominant pole placement method",
+   "baslik": "Design of discrete PI-PR2 controllers for time-delayed systems using dominant pole placement method",
    "yazarlar": [
     "Ayşe Duman Mammadov",
     "Emre Dincel",
@@ -39,39 +28,9 @@
    "sayi": "4",
    "sayfa": "2119-2127",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.3790",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Dijital PIR Denetleyicilerde Ulasilabilir En Buyuk Baskinlik Faktorunun Belirlenmesi ve Gecikme Parametresi ile Iliskisi",
-   "yazarlar": [
-    "Ayşe Duman Mammadov",
-    "Mehmet Turan Söylemez",
-    "Emre Dinçel"
-   ],
-   "yil": 2026,
-   "yayin_yeri": "Zenodo (CERN European Organization for Nuclear Research)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": "10.5281/zenodo.24195431",
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "Rayli Sistemlerde Gercek Zamanli Tren Durumlari ve Guzergah Uyumluluguna Dayali Dinamik Sanal Kuplaj Konvoy Yonetimi",
-   "yazarlar": [
-    "Emin Karaman",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2026,
-   "yayin_yeri": "Zenodo (CERN European Organization for Nuclear Research)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": "10.5281/zenodo.24200578",
-   "kaynak": "OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Tekirdağ ve Çanakkale Bölgesi için Raylı Sistemlerin Rüzgâr Enerjisi ile Entegrasyonu",
@@ -88,8 +47,97 @@
    "sayi": "24",
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.1970983",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Comparative Analysis of Adaptive and Extended Kalman Filter Variations for IMU and GNSS Data Fusion in Railway Vehicles",
+   "yazarlar": [
+    "İbrahim Emre Öztürk",
+    "Yiğit Cılboğlu",
+    "Ömer İkbal Kar",
+    "Serhat Boynukalın",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "2026 34th Signal Processing and Communications Applications Conference (SIU)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "1-4",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/siu71813.2026.11636587",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Digital Design of Delay-Based Control for Hybrid Switch-Mode DC-DC Converters",
+   "yazarlar": [
+    "A Duman Mammadov",
+    "E Moreno-Negrete",
+    "J A Hernández-Gallardo",
+    "E Dincel",
+    "C F Méndez-Barrios",
+    "M T Söylemez"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "23rd IFAC World Congress (IFAC 2026), Busan, Korea",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Raylı Sistemlerde Gerçek Zamanlı Tren Durumları ve Güzergah Uyumluluğuna Dayalı Dinamik Sanal Kuplaj Konvoy Yönetimi",
+   "yazarlar": [
+    "Emin Karaman",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "TOK 2026, Ankara, pp 1129-1134",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": "10.5281/zenodo.24200578",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Dijital PIR Denetleyicilerde Ulaşılabilir En Büyük Baskınlık Faktörünün Belirlenmesi ve Gecikme Parametresi ile İlişkisi",
+   "yazarlar": [
+    "Ayşe Duman Mammadov",
+    "Mehmet Turan Söylemez",
+    "Emre Dinçel"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "TOK 2026, Ankara, pp 951-958",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": "10.5281/zenodo.24195431",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Raylı Sistemlerde Bir Sanal Kuplaj Uygulaması",
+   "yazarlar": [
+    "Muhammed Mustafa Kaya",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2025,
+   "yayin_yeri": "Demiryolu Mühendisliği",
+   "cilt": null,
+   "sayi": "21",
+   "sayfa": "27-38",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": "10.47072/demiryolu.1532577",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "A Modular and Layered Perspective on Lateral Vehicle Motion Control: A Survey for ADAS and Autonomous Driving Systems",
@@ -105,23 +153,61 @@
    "sayi": null,
    "sayfa": "2762-2767",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/codit66093.2025.11321808",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Raylı Sistemlerde Bir Sanal Kuplaj Uygulaması",
+   "baslik": "Enhancing Aircraft Avionics Safety: Integrating STPA With ARP4761",
    "yazarlar": [
-    "Muhammed Mustafa Kaya",
-    "Mehmet Turan Söylemez"
+    "Ş C Sulak",
+    "M T Söylemez"
    ],
    "yil": 2025,
-   "yayin_yeri": "Demiryolu Mühendisliği",
+   "yayin_yeri": "4th International Graduate Research Symposium (IGRS'25), İTÜ, Istanbul, p 573 (extended abstract)",
    "cilt": null,
-   "sayi": "21",
-   "sayfa": "27-38",
-   "tur": "makale",
-   "doi": "10.47072/demiryolu.1532577",
-   "kaynak": "ORCID+Crossref"
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Dijital PI ve PR Denetleyiciler ile Baskın Kutup Çifti Seçiminde Sınırlamalar",
+   "yazarlar": [
+    "A Duman Mammadov",
+    "E Dincel",
+    "M T Söylemez"
+   ],
+   "yil": 2025,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2025), pp 475-480",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "SCADE Ortamında C Programlama Dili Kullanılarak PLC'lere MODBUS Protokolü Üzerinden Bağlantı Sağlanması ve Temel Anklaşman Sisteminin Gerçekleştirilmesi",
+   "yazarlar": [
+    "D Demir",
+    "İ C Kolotoğlu",
+    "M Işık",
+    "S Boynukalın",
+    "M T Söylemez"
+   ],
+   "yil": 2025,
+   "yayin_yeri": "TOK 2025, pp 34-39",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "A platoon ordering algorithm on reservation based intersection management systems",
@@ -139,8 +225,25 @@
    "sayi": null,
    "sayfa": "36-44",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.aej.2023.12.064",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Zero/low overshoot conditions based on maximally-flatness for PID-type controller design for uncertain systems with time-delay or zeros",
+   "yazarlar": [
+    "Mehmet Canevi",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2024,
+   "yayin_yeri": "IET Control Theory & Applications",
+   "cilt": "18",
+   "sayi": "8",
+   "sayfa": "1070-1084",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1049/cth2.12646",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Control of Emergency Vehicles with Deep Q-Learning",
@@ -156,8 +259,9 @@
    "sayi": null,
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
   },
   {
    "baslik": "Model for Positioning Stationary Battery Energy Storage Systems for Energy Efficiency in Urban Rail Transportation Systems",
@@ -171,8 +275,9 @@
    "sayi": null,
    "sayfa": "1-6",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/eleco64362.2024.10847081",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Self-Tuning Digital PIR Controller Design and Application",
@@ -188,24 +293,145 @@
    "cilt": "58",
    "sayi": "27",
    "sayfa": "49-54",
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2024.10.298",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Zero/low overshoot conditions based on maximally‐flatness for PID‐type controller design for uncertain systems with time‐delay or zeros",
+   "baslik": "Determination of System Architecture Based on RAMS Analysis",
    "yazarlar": [
-    "Mehmet Canevi",
-    "Mehmet Turan Söylemez"
+    "H Can",
+    "M T Söylemez"
    ],
    "yil": 2024,
-   "yayin_yeri": "IET Control Theory &amp; Applications",
-   "cilt": "18",
-   "sayi": "8",
-   "sayfa": "1070-1084",
+   "yayin_yeri": "3rd International Graduate Research Symposium (IGRS'24), İTÜ, Istanbul, pp 328-336",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Belirsiz Parametrelere Sahip Sistemler için Dayanıklı Dijital PIR Kontrolör Tasarımı",
+   "yazarlar": [
+    "A Duman Mammadov",
+    "E Dincel",
+    "M T Söylemez"
+   ],
+   "yil": 2024,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2024), pp 69-75",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Bursa Şehri Şehreküstü ve Gökdere Bölgeleri için Derin Q Öğrenme Yöntemiyle Trafik Işık Kontrolü",
+   "yazarlar": [
+    "M B Aydoğan",
+    "M E Muslu",
+    "İ Tunç",
+    "M T Söylemez"
+   ],
+   "yil": 2024,
+   "yayin_yeri": "TOK 2024, pp 229-234",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Elektrikli Araçlar İçin Derin Q Öğrenme Temelli Mobil Şarj Planlama Asistanı Uygulaması",
+   "yazarlar": [
+    "Ö A Selçuk",
+    "A Tunga",
+    "İ Tunç",
+    "M T Söylemez"
+   ],
+   "yil": 2024,
+   "yayin_yeri": "TOK 2024, pp 217-222",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Raylı Sistemlerde Risk Analizi",
+   "yazarlar": [
+    "İlker Üstoğlu",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "in Afetlerde Risk Analizi ve Afet Risklerinin Azaltılması, H İskender (ed.), İTÜ Yayınevi, Istanbul, pp 67-97 (in Turkish)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "kitap-bolumu",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Ana Kayıt §5",
+   "isbn": "978-975-561-594-3"
+  },
+  {
+   "baslik": "Fuzzy logic and deep Q learning based control for traffic lights",
+   "yazarlar": [
+    "Ilhan Tunc",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "Alexandria Engineering Journal",
+   "cilt": "67",
+   "sayi": null,
+   "sayfa": "343-359",
    "tur": "makale",
-   "doi": "10.1049/cth2.12646",
-   "kaynak": "OpenAlex+Crossref"
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.aej.2022.12.028",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Analysis of disturbance observer-based control systems via spherical polynomials",
+   "yazarlar": [
+    "İsa Eray Akyol",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "International Journal of Control",
+   "cilt": "96",
+   "sayi": "2",
+   "sayfa": "435-448",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1080/00207179.2021.2000030",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Design of decentralized proportional-integral proportional-retarded controllers in discrete-time domain for two-input two-output processes",
+   "yazarlar": [
+    "Ayşe Duman Mammadov",
+    "Emre Dincel",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "Transactions of the Institute of Measurement and Control",
+   "cilt": "45",
+   "sayi": "3",
+   "sayfa": "427-439",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1177/01423312221110702",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Sistemi İçin Hibrit Bir RAMS Değerlendirme Yöntemi",
@@ -220,42 +446,29 @@
    "sayi": "17",
    "sayfa": "145-160",
    "tur": "makale",
+   "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.1216606",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Düşük Hızlı Otomatik Sürüş için Treyler Farkındalıklı Saf Takip Algoritması",
+   "baslik": "İki Girişli İki Çıkışlı Sistemlerde Ayrık Zamanda PI-PR2 Kontrolör Tasarımı",
    "yazarlar": [
-    "Mert Sever",
-    "Mehmet Selcuk Arslan",
-    "Mehmet Turan Söylemez"
+    "Ayşe DUMAN MAMMADOV",
+    "Emre DİNCEL",
+    "Mehmet Turan SÖYLEMEZ"
    ],
    "yil": 2023,
-   "yayin_yeri": "Yildiz Technical University - AVESIS",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "Investigation of the Performance Characteristics of the Angle-based Proportional Navigation Guidance Law",
-   "yazarlar": [
-    "Bülent Özkan",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2023,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "56",
+   "yayin_yeri": "Fırat Üniversitesi Mühendislik Bilimleri Dergisi",
+   "cilt": "35",
    "sayi": "2",
-   "sayfa": "7020-7025",
+   "sayfa": "541-559",
    "tur": "makale",
-   "doi": "10.1016/j.ifacol.2023.10.612",
-   "kaynak": "OpenAlex+Crossref"
+   "kapsam": "ulusal",
+   "doi": "10.35234/fumbd.1249417",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "On the Trail of West – East Signalling Interoperability: A Novel Proposal for an STM and an Interface Proposal for ETCS Onboard Operations on Class B Trackside Signalling Systems",
+   "baslik": "On the Trail of West–East Signalling Interoperability: A Novel Proposal for an STM and an Interface Proposal for ETCS Onboard Operations on Class B Trackside Signalling Systems",
    "yazarlar": [
     "Çağla Kıvılcım Çiftcioğlu",
     "Mehmet Turan Söylemez"
@@ -266,24 +479,9 @@
    "sayi": null,
    "sayfa": "1-5",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/eleco60389.2023.10415866",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Raylı Sistemlerde Risk Analizi",
-   "yazarlar": [
-    "İlker Üstoğlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2023,
-   "yayin_yeri": "Afetlerde Risk Analizi ve Afet Risklerinin Azaltılması (ed. H. İskender), İTÜ Yayınevi",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "kitap-bolumu",
-   "doi": null,
-   "isbn": "978-975-561-594-3",
-   "kaynak": "Ana Kayıt §5"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Robust Control Performance in Uncertain Environments: A Semi-Heuristic Gradient Descent Approach",
@@ -299,24 +497,145 @@
    "sayi": null,
    "sayfa": "149-154",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/ica58538.2023.10273112",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "İki Girişli İki Çıkışlı Sistemlerde Ayrık Zamanda PI-PR2 Kontrolör Tasarımı",
+   "baslik": "Investigation of the Performance Characteristics of the Angle-Based Proportional Navigation Guidance Law",
    "yazarlar": [
-    "Ayşe DUMAN MAMMADOV",
-    "Emre DİNCEL",
-    "Mehmet Turan SÖYLEMEZ"
+    "Bülent Özkan",
+    "Mehmet Turan Söylemez"
    ],
    "yil": 2023,
-   "yayin_yeri": "Fırat Üniversitesi Mühendislik Bilimleri Dergisi",
-   "cilt": "35",
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "56",
    "sayi": "2",
-   "sayfa": "541-559",
-   "tur": "makale",
-   "doi": "10.35234/fumbd.1249417",
-   "kaynak": "ORCID+Crossref"
+   "sayfa": "7020-7025",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2023.10.612",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Derin Q-Öğrenimi ile Acil Durum Araçlarının Kontrolü",
+   "yazarlar": [
+    "F Güney",
+    "H H Yıldız",
+    "H Çoruh",
+    "İ Tunç",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "24. Otomatik Kontrol Ulusal Toplantısı (TOK 2023), pp 247-251",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Derin Q Öğrenmeye Dayalı Akıllı Trafik Sinyal Kontrol Stratejileri",
+   "yazarlar": [
+    "A A Fırat",
+    "A F Olgunöz",
+    "İ Tunç",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 252-257",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "PID, PI-PD ve NDI Kontrol Yöntemleri ile Asenkron Motor Hız Kontrolü ve Raylı Sisteme Uygulanması",
+   "yazarlar": [
+    "A E Çalıcıoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 585-590",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "F-16 Hava Aracının Doğrusal Olmayan Dinamik Tersleme ve Artırımlı Doğrusal Olmayan Dinamik Tersleme Yöntemleri ile Kontrolü",
+   "yazarlar": [
+    "B E Durmaz Çalıcıoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 536-541",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Düşük Hızlı Otomatik Sürüş için Treyler Farkındalıklı Saf Takip Algoritması",
+   "yazarlar": [
+    "Mert Sever",
+    "Mehmet Selcuk Arslan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 402-407",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Üst Denetimli Kontrol Yöntemiyle Raylı Sistemlerde Anklaşman Tasarımı",
+   "yazarlar": [
+    "E Karaman",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 591-596",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Dört Rotorlu Hava Aracının Modellenmesi ve Kontrolü",
+   "yazarlar": [
+    "A Öz",
+    "Y B Varol",
+    "M Canevi",
+    "M T Söylemez"
+   ],
+   "yil": 2023,
+   "yayin_yeri": "TOK 2023, pp 145-150",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "Analytical design of discrete PI–PR controllers via dominant pole assignment",
@@ -331,72 +650,9 @@
    "sayi": null,
    "sayfa": "312-322",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.isatra.2021.05.038",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Design of decentralized proportional–integral proportional–retarded controllers in discrete-time domain for two-input two-output processes",
-   "yazarlar": [
-    "Ayşe Duman Mammadov",
-    "Emre Dincel",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2022,
-   "yayin_yeri": "Transactions of the Institute of Measurement and Control",
-   "cilt": "45",
-   "sayi": "3",
-   "sayfa": "427-439",
-   "tur": "makale",
-   "doi": "10.1177/01423312221110702",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Dominant pole region assignment with discrete time PI, PID and PIR controllers",
-   "yazarlar": [
-    "Ayşe Duman Mammadov",
-    "Emre Dinçel",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2022,
-   "yayin_yeri": "Pamukkale University Journal of Engineering Sciences",
-   "cilt": "28",
-   "sayi": "5",
-   "sayfa": "692-700",
-   "tur": "makale",
-   "doi": "10.5505/pajes.2022.79710",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Fuzzy logic and deep Q learning based control for traffic lights",
-   "yazarlar": [
-    "Ilhan Tunc",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2022,
-   "yayin_yeri": "Alexandria Engineering Journal",
-   "cilt": "67",
-   "sayi": null,
-   "sayfa": "343-359",
-   "tur": "makale",
-   "doi": "10.1016/j.aej.2022.12.028",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Rezervasyon tabanlı kavşak yönetim sistemleri üzerine bir platoon sıralama algoritması",
-   "yazarlar": [
-    "K. Sert",
-    "Z. Gümüş",
-    "İlhan Tunç",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2022,
-   "yayin_yeri": "Fırat Üniversitesi Uzay ve Savunma Teknolojileri Dergisi",
-   "cilt": "1",
-   "sayi": "1",
-   "sayfa": "236-241",
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "Ana Kayıt §5"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Robust PID controller design via dominant pole assignment for systems with parametric uncertainties",
@@ -410,24 +666,95 @@
    "sayi": "2",
    "sayfa": "834-844",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.2484",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "A Reservation Method for Multi-agent System Intersection Management with Energy Consumption Considerations",
+   "baslik": "Ayrık zamanlı PI, PID ve PIR kontrolörler ile baskın kutup bölgesi atama",
    "yazarlar": [
-    "Atakan Yasin Yesilyurt",
+    "Ayşe Duman Mammadov",
+    "Emre Dinçel",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2022,
+   "yayin_yeri": "Pamukkale University Journal of Engineering Sciences",
+   "cilt": "28",
+   "sayi": "5",
+   "sayfa": "692-700",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": "10.5505/pajes.2022.79710",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Rezervasyon Tabanlı Kavşak Yönetim Sistemleri Üzerine Bir Platoon Sıralama Algoritması",
+   "yazarlar": [
+    "K. Sert",
+    "Z. Gümüş",
+    "İlhan Tunç",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2022,
+   "yayin_yeri": "Fırat Üniversitesi Uzay ve Savunma Teknolojileri Dergisi",
+   "cilt": "1",
+   "sayi": "1",
+   "sayfa": "236-241",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Ana Kayıt §5"
+  },
+  {
+   "baslik": "Raylı Sistem Araçlarının Otomatik Sürüşü için Bulanık ve PI-PD Kontrolör Tasarımı",
+   "yazarlar": [
+    "M B Dilek",
+    "M Canevi",
+    "M T Söylemez"
+   ],
+   "yil": 2022,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2022), pp 523-529",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "CBTC Sistemlerinde Tolere Edilebilir Seyahat Süre Artışı için Enerji Verimliliği Stratejilerinin Karşılaştırılması",
+   "yazarlar": [
+    "Serhat BOYNUKALIN",
+    "Süleyman AÇIKBAŞ",
+    "Mehmet Turan SÖYLEMEZ"
+   ],
+   "yil": 2021,
+   "yayin_yeri": "Demiryolu Mühendisliği",
+   "cilt": null,
+   "sayi": "14",
+   "sayfa": "154-166",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": "10.47072/demiryolu.941405",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Fuzzy Logic Controller for Leader-Follower Based Navigation of Mobile Robots in a ROS-enabled Environment",
+   "yazarlar": [
+    "Halil Aydin",
     "Ilhan Tunc",
     "Mehmet Turan Soylemez"
    ],
    "yil": 2021,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "54",
-   "sayi": "2",
-   "sayfa": "246-251",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2021.06.050",
-   "kaynak": "OpenAlex+Crossref"
+   "yayin_yeri": "2021 13th International Conference on Electrical and Electronics Engineering (ELECO)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "57-61",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.23919/eleco54474.2021.9677701",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Agent-Based Route Planning with Deep Q Learning",
@@ -445,55 +772,9 @@
    "sayi": null,
    "sayfa": "403-407",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.23919/eleco54474.2021.9677711",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Analysis of disturbance observer-based control systems via spherical polynomials",
-   "yazarlar": [
-    "İsa Eray Akyol",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2021,
-   "yayin_yeri": "International Journal of Control",
-   "cilt": "96",
-   "sayi": "2",
-   "sayfa": "435-448",
-   "tur": "makale",
-   "doi": "10.1080/00207179.2021.2000030",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "CBTC Sistemlerinde Tolere Edilebilir Seyahat Süre Artışı için Enerji Verimliliği Stratejilerinin Karşılaştırılması",
-   "yazarlar": [
-    "Serhat BOYNUKALIN",
-    "Süleyman AÇIKBAŞ",
-    "Mehmet Turan SÖYLEMEZ"
-   ],
-   "yil": 2021,
-   "yayin_yeri": "Demiryolu Mühendisliği",
-   "cilt": null,
-   "sayi": "14",
-   "sayfa": "154-166",
-   "tur": "makale",
-   "doi": "10.47072/demiryolu.941405",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Different Fuzzy Logic Control Strategies for Traffic Signal Timing Control with State Inputs",
-   "yazarlar": [
-    "Ilhan Tunc",
-    "Atakan Yasin Yesilyurt",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2021,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "54",
-   "sayi": "2",
-   "sayfa": "265-270",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2021.06.032",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Effect of Guaranteed Emergency Braking Rate and Gradient on Turnback Headway Time in Metro Lines",
@@ -508,39 +789,9 @@
    "sayi": null,
    "sayfa": "52-56",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.23919/eleco54474.2021.9677669",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Fuzzy Logic Controller for Leader-Follower Based Navigation of Mobile Robots in a ROS-enabled Environment",
-   "yazarlar": [
-    "Halil Aydin",
-    "Ilhan Tunc",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2021,
-   "yayin_yeri": "2021 13th International Conference on Electrical and Electronics Engineering (ELECO)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "57-61",
-   "tur": "bildiri",
-   "doi": "10.23919/eleco54474.2021.9677701",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Implementation and Comparison of PID, PI-PD, LQR and MPC on Separation Clutch System in Slip",
-   "yazarlar": [
-    "Berkan Kacmaz",
-    "M. Turan Soylemez"
-   ],
-   "yil": 2021,
-   "yayin_yeri": "2021 22nd IEEE International Conference on Industrial Technology (ICIT)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "61-67",
-   "tur": "bildiri",
-   "doi": "10.1109/icit46573.2021.9453664",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Traffic Light Control for Multi Intersection Model in Istanbul/Altunizade",
@@ -558,38 +809,95 @@
    "sayi": null,
    "sayfa": "548-553",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/med51440.2021.9480194",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Comparison of main energy efficiency strategies implemented in a communication based train control system",
+   "baslik": "A Reservation Method for Multi-agent System Intersection Management with Energy Consumption Considerations",
    "yazarlar": [
-    "Suleyman ACIKBAS",
+    "Atakan Yasin Yesilyurt",
+    "Ilhan Tunc",
     "Mehmet Turan Soylemez"
    ],
-   "yil": 2020,
-   "yayin_yeri": "",
+   "yil": 2021,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "54",
+   "sayi": "2",
+   "sayfa": "246-251",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2021.06.050",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Different Fuzzy Logic Control Strategies for Traffic Signal Timing Control with State Inputs",
+   "yazarlar": [
+    "Ilhan Tunc",
+    "Atakan Yasin Yesilyurt",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2021,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "54",
+   "sayi": "2",
+   "sayfa": "265-270",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2021.06.032",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Implementation and Comparison of PID, PI-PD, LQR and MPC on Separation Clutch System in Slip",
+   "yazarlar": [
+    "Berkan Kacmaz",
+    "M. Turan Soylemez"
+   ],
+   "yil": 2021,
+   "yayin_yeri": "2021 22nd IEEE International Conference on Industrial Technology (ICIT)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "61-67",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/icit46573.2021.9453664",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Açık Hatla İstasyon Bölgelerinin Hatada Emniyetli Anklaşman Tasarımı ve PLC'de Gerçeklenmesi",
+   "yazarlar": [
+    "M İ Yıldız",
+    "M T Söylemez"
+   ],
+   "yil": 2021,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2021), pp 273-278",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "diger",
-   "doi": "10.26226/morressier.5e4fe9c06bc493207536f811",
-   "kaynak": "OpenAlex+Crossref"
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
-   "baslik": "Skyhook Controller Design using Bilinear Matrix Inequalities",
+   "baslik": "Derin Q Öğrenme Tekniği ile Ajan Bazlı Trafik Işık Kontrolü",
    "yazarlar": [
-    "Mehmet Canevi",
-    "M. Turan Söylemez"
+    "İ Tunç",
+    "Ö Elmas",
+    "A E Edem",
+    "A O Köroğlu",
+    "S N Akmeşe",
+    "M T Söylemez"
    ],
-   "yil": 2020,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "53",
-   "sayi": "2",
-   "sayfa": "4510-4515",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2020.12.467",
-   "kaynak": "OpenAlex+Crossref"
+   "yil": 2021,
+   "yayin_yeri": "TOK 2021, pp 267-272",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "State Feedback Control for Intelligent Traffic Light Systems",
@@ -603,40 +911,73 @@
    "sayi": null,
    "sayfa": "446-451",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/med48518.2020.9183224",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Comparison of Disturbance Resolution Between Timetable and Headway Based Regulations in CBTC: A Case Study of Marmaray",
+   "baslik": "Skyhook Controller Design using Bilinear Matrix Inequalities",
    "yazarlar": [
-    "Anil Ates",
-    "Suleyman Acikbas",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2019,
-   "yayin_yeri": "2019 11th International Conference on Electrical and Electronics Engineering (ELECO)",
-   "cilt": "2019",
-   "sayi": null,
-   "sayfa": "1060-1065",
-   "tur": "bildiri",
-   "doi": "10.23919/eleco47770.2019.8990411",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "Development of an Adaptive Autonomous Emergency Braking System Based on Road Friction",
-   "yazarlar": [
-    "Abdullah Omer Sevil",
     "Mehmet Canevi",
-    "Mehmet Turan Soylemez"
+    "M. Turan Söylemez"
    ],
-   "yil": 2019,
-   "yayin_yeri": "2019 11th International Conference on Electrical and Electronics Engineering (ELECO)",
+   "yil": 2020,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "53",
+   "sayi": "2",
+   "sayfa": "4510-4515",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2020.12.467",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Intelligent Intersection Management using Fuzzy Logic control and PI control",
+   "yazarlar": [
+    "İ Tunç",
+    "M T Söylemez"
+   ],
+   "yil": 2020,
+   "yayin_yeri": "Transport Research Arena 2020 (TRA 2020), Helsinki, Finland",
    "cilt": null,
    "sayi": null,
-   "sayfa": "815-819",
+   "sayfa": null,
    "tur": "bildiri",
-   "doi": "10.23919/eleco47770.2019.8990620",
-   "kaynak": "OpenAlex+Crossref"
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Rail Voltage Control by System Weakening in Electrified Railways",
+   "yazarlar": [
+    "M T Söylemez",
+    "S Açıkbaş"
+   ],
+   "yil": 2020,
+   "yayin_yeri": "Transport Research Arena 2020 (TRA 2020), Helsinki, Finland",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Comparison of main energy efficiency strategies implemented in a communication based train control system",
+   "yazarlar": [
+    "Suleyman ACIKBAS",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2020,
+   "yayin_yeri": "Transport Research Arena 2020 (TRA 2020), Helsinki, Finland",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.26226/morressier.5e4fe9c06bc493207536f811",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Effect of Station Heights on Energy Efficiency in a Metro Line Using Regenerative Braking",
@@ -652,8 +993,26 @@
    "sayi": null,
    "sayfa": "825-829",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990662",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Comparison of Disturbance Resolution Between Timetable and Headway Based Regulations in CBTC: A Case Study of Marmaray",
+   "yazarlar": [
+    "Anil Ates",
+    "Suleyman Acikbas",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2019,
+   "yayin_yeri": "2019 11th International Conference on Electrical and Electronics Engineering (ELECO)",
+   "cilt": "2019",
+   "sayi": null,
+   "sayfa": "1060-1065",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.23919/eleco47770.2019.8990411",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Intelligent Traffic Light Control System Simulation for Different Strategies with Fuzzy Logic Controller",
@@ -668,8 +1027,26 @@
    "sayi": null,
    "sayfa": "830-834",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990632",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "Development of an Adaptive Autonomous Emergency Braking System Based on Road Friction",
+   "yazarlar": [
+    "Abdullah Omer Sevil",
+    "Mehmet Canevi",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2019,
+   "yayin_yeri": "2019 11th International Conference on Electrical and Electronics Engineering (ELECO)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "815-819",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.23919/eleco47770.2019.8990620",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Quadrotor Angle Stabilization using Full State Feedback by Partial Robust Pole Assignment Method: Pole Retention",
@@ -685,42 +1062,42 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.2991/csit-19.2019.32",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "A Case Study on Determining Stability Boundaries of Parameter Uncertain Systems",
+   "baslik": "Yol ve Tekerlek Arasındaki Sürtünme Katsayısının Kestirimine Dayalı Uyarlamalı Otonom Acil Frenleme Sistemi",
    "yazarlar": [
-    "Ilhan Mutlu",
-    "Frank Schrodel",
-    "Dinu Mihailescu-Stoica",
-    "Khaled Alaa",
-    "Mehmet Turan Soylemez"
+    "A Ö Sevil",
+    "M Canevi",
+    "M T Söylemez"
    ],
-   "yil": 2018,
-   "yayin_yeri": "2018 26th Mediterranean Conference on Control and Automation (MED)",
+   "yil": 2019,
+   "yayin_yeri": "Otomatik Kontrol Türk Milli Komitesi Ulusal Toplantısı TOK’19, Muğla, pp 338-343",
    "cilt": null,
    "sayi": null,
-   "sayfa": "1-9",
+   "sayfa": null,
    "tur": "bildiri",
-   "doi": "10.1109/med.2018.8442780",
-   "kaynak": "ORCID+Crossref"
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
-   "baslik": "A Comparison of Controller Performances on the Ride Comfort of the Active Suspension System",
+   "baslik": "Kavşak Yönetiminde Bulanık Mantık ve PI Kontrol Yöntemlerinin Benzetimi",
    "yazarlar": [
-    "Berkay SEKERCI",
-    "Mehmet CANEVI",
-    "M. Turan SOYLEMEZ"
+    "İ Tunç",
+    "M T Söylemez"
    ],
-   "yil": 2018,
-   "yayin_yeri": "2018 6th International Conference on Control Engineering &amp; Information Technology (CEIT)",
+   "yil": 2019,
+   "yayin_yeri": "Otomatik Kontrol Türk Milli Komitesi Ulusal Toplantısı TOK’19, Muğla, pp 91-96",
    "cilt": null,
    "sayi": null,
-   "sayfa": "1-6",
+   "sayfa": null,
    "tur": "bildiri",
-   "doi": "10.1109/ceit.2018.8751805",
-   "kaynak": "OpenAlex+Crossref"
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "A new adaptive slip-slide control system for railway vehicles",
@@ -735,8 +1112,9 @@
    "sayi": null,
    "sayfa": "265-284",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.ymssp.2018.03.050",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Digital PI-PD controller design for arbitrary order systems: Dominant pole placement approach",
@@ -750,87 +1128,43 @@
    "sayi": null,
    "sayfa": "189-201",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.isatra.2018.04.009",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Dominant pole region assignment with continuous PI and PID controllers",
+   "baslik": "A Comparison of Controller Performances on the Ride Comfort of the Active Suspension System",
    "yazarlar": [
-    "DIncel, E.",
-    "Söylemez, M.T."
+    "Berkay SEKERCI",
+    "Mehmet CANEVI",
+    "M. Turan SOYLEMEZ"
    ],
    "yil": 2018,
-   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
+   "yayin_yeri": "2018 6th International Conference on Control Engineering & Information Technology (CEIT)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "1-6",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/ceit.2018.8751805",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+  },
+  {
+   "baslik": "The Effect of Controller Selection on the Regenerative Braking Energy of Railway Traction Motors",
+   "yazarlar": [
+    "M Namazov",
+    "M Canevi",
+    "M T Söylemez"
+   ],
+   "yil": 2018,
+   "yayin_yeri": "6th International Conference on Control Engineering Information Technology, Istanbul, Turkey",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Event-based slip–slide control system for railway vehicles",
-   "yazarlar": [
-    "Öncü Ararat",
-    "Mehmet T Söylemez"
-   ],
-   "yil": 2018,
-   "yayin_yeri": "Journal of Vibration and Control",
-   "cilt": "24",
-   "sayi": "10",
-   "sayfa": "1987-2000",
-   "tur": "makale",
-   "doi": "10.1177/1077546316674156",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Further Results on Dominant Pole Placement via Stability Mapping Approach",
-   "yazarlar": [
-    "Emre Dincel",
-    "İlhan Mutlu",
-    "Frank Schrödel",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2018,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "51",
-   "sayi": "4",
-   "sayfa": "918-923",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2018.06.105",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Implementation and comparison of LQR-MPC on active suspension system",
-   "yazarlar": [
-    "Durmaz, B.E.",
-    "Kaçmaz, B.",
-    "Mutlu, I.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2018,
-   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Power consumption based multi agent intersection management method",
-   "yazarlar": [
-    "Hacioǧlu, F.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2018,
-   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "Robust Control of Railway Traction System",
@@ -847,9 +1181,10 @@
    "cilt": "51",
    "sayi": "25",
    "sayfa": "171-177",
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2018.11.100",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
    "baslik": "Robust Model Predictive Control Based on Stabilizing Parameter Space Calculus",
@@ -867,25 +1202,130 @@
    "sayi": null,
    "sayfa": "206-212",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.23919/ecc.2018.8550618",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Aktif Süspansiyon Sistemi: Farklı Kontrol Yöntemlerinin Uygulanması",
+   "baslik": "A Case Study on Determining Stability Boundaries of Parameter Uncertain Systems",
    "yazarlar": [
-    "Berkan Kaçmaz",
-    "Buse Emine Durmaz",
+    "Ilhan Mutlu",
+    "Frank Schrodel",
+    "M S Dinu",
+    "Khaled Alaa",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2018,
+   "yayin_yeri": "2018 26th Mediterranean Conference on Control and Automation (MED)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "1-9",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/med.2018.8442780",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Further Results on Dominant Pole Placement via Stability Mapping Approach",
+   "yazarlar": [
+    "Emre Dincel",
     "İlhan Mutlu",
+    "Frank Schrödel",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2017,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17",
+   "yil": 2018,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "51",
+   "sayi": "4",
+   "sayfa": "918-923",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2018.06.105",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Robust Control of Railway Traction Electric Drive systems in Terms of Energy Efficiency",
+   "yazarlar": [
+    "İ Mutlu",
+    "E Dincel",
+    "M Canevi",
+    "M T Söylemez"
+   ],
+   "yil": 2018,
+   "yayin_yeri": "Transport Research Arena (TRA 2018), Wien, Austria",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Power Consumption Based Multi Agent Intersection Management Method",
+   "yazarlar": [
+    "F Hacıoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Dominant Pole Region Assignment with Continuous PI and PID Controllers",
+   "yazarlar": [
+    "E Dincel",
+    "M T Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Implementation and Comparison of LQR-MPC on Active Suspension System",
+   "yazarlar": [
+    "B Durmaz",
+    "B Kaçmaz",
+    "İ Mutlu",
+    "M T Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "2017 10th International Conference on Electrical and Electronics Engineering, ELECO 2017",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "The Availability Evaluation of Fallback Signaling for CBTC System",
+   "yazarlar": [
+    "Vedat Söylemez",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "International Symposium on Electrical Railway Transportation Systems ERUSİS 2017",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Automatic Control of Half Barrier Level Crossing Systems and the Risk Model",
@@ -899,14 +1339,15 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "ErrorSim: A Tool for Error Propagation Analysis of Simulink Models",
+   "baslik": "ErrorSim: A tool for error propagation analysis of Simulink models",
    "yazarlar": [
     "Mustafa Saraoğlu",
-    "Andrey Morozov",
+    "A Morozof",
     "Mehmet Turan Söylemez",
     "Klaus Janschek"
    ],
@@ -915,9 +1356,62 @@
    "cilt": null,
    "sayi": null,
    "sayfa": "245-254",
-   "tur": "kitap",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1007/978-3-319-66266-4_16",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Stability Boundary Mapping for Discrete Time Linear Systems",
+   "yazarlar": [
+    "P Lorenz",
+    "İ. Mutlu",
+    "F. Schrödel",
+    "N. Bajcinca",
+    "M.T. Söylemez",
+    "D. Abel"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "50",
+   "sayi": "1",
+   "sayfa": "14495-14500",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2017.08.2299",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Position Sensorless Field Oriented Control of IPMSM Under Parameter Uncertainties",
+   "yazarlar": [
+    "İ A Akyol",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "50",
+   "sayi": "1",
+   "sayfa": "14501-14506",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2017.08.2301",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Robust Velocity Estimation for Railway Vehicles",
+   "yazarlar": [
+    "Öncü Ararat",
+    "Mehmet T. Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "50",
+   "sayi": "1",
+   "sayfa": "5961-5966",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2017.08.1256",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Hybrid controller approach for an autonomous ground vehicle path tracking problem",
@@ -932,8 +1426,9 @@
    "sayi": null,
    "sayfa": "583-588",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/med.2017.7984180",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Kararlılığı Sağlayan PID Kontrolör Parametrelerini ve En İyi PID Kontrolörünü Bulan Araç Kutusu: PIDBOX",
@@ -943,124 +1438,14 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2017,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17, İstanbul, pp 212-217",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Modelling and Control of the Qball X4 Quadrotor System based on Pid and Fuzzy Logic Structure",
-   "yazarlar": [
-    "Tolga Bodrumlu",
-    "Mehmet Turan Soylemez",
-    "Ilhan Mutlu"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "Journal of Physics: Conference Series",
-   "cilt": "783",
-   "sayi": null,
-   "sayfa": "012039",
-   "tur": "bildiri",
-   "doi": "10.1088/1742-6596/783/1/012039",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Position Sensorless Field Oriented Control of IPMSM Under Parameter Uncertainties",
-   "yazarlar": [
-    "Isa Eray Akyol",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "50",
-   "sayi": "1",
-   "sayfa": "14501-14506",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2017.08.2301",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Robust Velocity Estimation for Railway Vehicles",
-   "yazarlar": [
-    "Öncü Ararat",
-    "Mehmet T. Söylemez"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "50",
-   "sayi": "1",
-   "sayfa": "5961-5966",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2017.08.1256",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Stability Boundary Mapping for Discrete Time Linear Systems",
-   "yazarlar": [
-    "L. Pyta",
-    "İ. Mutlu",
-    "F. Schrödel",
-    "N. Bajcinca",
-    "M.T. Söylemez",
-    "D. Abel"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "50",
-   "sayi": "1",
-   "sayfa": "14495-14500",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2017.08.2299",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Stabilizing constant controllers for two-input, two-output systems with reducible and irreducible characteristic equations",
-   "yazarlar": [
-    "İlker Üstoğlu",
-    "Yavuz Eren",
-    "M Turan Söylemez"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "Transactions of the Institute of Measurement and Control",
-   "cilt": "39",
-   "sayi": "12",
-   "sayfa": "1777-1784",
-   "tur": "makale",
-   "doi": "10.1177/0142331216645649",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "The Availability Evaluation of Fallback Signaling for CBTC System",
-   "yazarlar": [
-    "Vedat Söylemez",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "International Symposium on Electrical Railway Transportation Systems ERUSİS 2017",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Zaman Gecikmeli Sistemler İçin Parametre Uzayı Yaklaşımını Kullanarak Kararlı Kılan PI Kontrolörlerin Hesaplanması",
-   "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2017,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Çok Ajanlı Sistemlerde İki Boyutlu Benzetim Programı: MUBEESIM",
@@ -1070,33 +1455,151 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2017,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17, İstanbul, pp 189-194",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "3–Eksenli Helikopter Kontrolü için Kayan Kipli Kontrolör Tasarımı",
+   "baslik": "Zaman Gecikmeli Sistemler İçin Parametre Uzayı Yaklaşımını Kullanarak Kararlı Kılan PI Kontrolörlerin Hesaplanması",
    "yazarlar": [
-    "Alp Aydınoğlu",
-    "Can Kutlucan",
-    "Cihan Doğan",
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17, İstanbul, pp 35-40",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Aktif Süspansiyon Sistemi: Farklı Kontrol Yöntemlerinin Uygulanması",
+   "yazarlar": [
+    "Berkan Kaçmaz",
+    "Buse Emine Durmaz",
+    "İlhan Mutlu",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2017,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK’17, İstanbul, pp 85-90",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "All Stabilizing Proportional Controllers for First Order Bi Proper Systems with Time Delay: An Analytical Derivation",
+   "yazarlar": [
+    "Baris Samim Nesimioglu",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "Asian Journal of Control",
+   "cilt": "18",
+   "sayi": "6",
+   "sayfa": "2203-2220",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1002/asjc.1316",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Event-based slip–slide control system for railway vehicles",
+   "yazarlar": [
+    "Öncü Ararat",
+    "Mehmet T Söylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "Journal of Vibration and Control",
+   "cilt": "24",
+   "sayi": "10",
+   "sayfa": "1987-2000",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1177/1077546316674156",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Stabilizing constant controllers for two input two output systems with reducible and irreducible characteristic equations",
+   "yazarlar": [
+    "İlker Üstoğlu",
+    "Yavuz Eren",
+    "M Turan Söylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "Transactions of the Institute of Measurement and Control",
+   "cilt": "39",
+   "sayi": "12",
+   "sayfa": "1777-1784",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1177/0142331216645649",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "TİTO Sistemlerin Köşegen Baskınlık ve Kararlılık Problemi:Statik Köşegen Kontrolör Durumu",
+   "yazarlar": [
+    "İlhan Mutlu",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2016,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'16",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "yayin_yeri": "Beykent Üniversitesi Fen ve Mühendislik Bilimleri Dergisi",
+   "cilt": "9",
+   "sayi": "24355",
+   "sayfa": "0-0",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": "10.20854/bujse.258174",
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "A Lyapunov equation based mapping approach to achieve controller integrity",
+   "baslik": "Modelling and Control of the QBALL X4 Quadrator System Based on PID and Fuzzy Logic Structure",
+   "yazarlar": [
+    "Tolga Bodrumlu",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "Journal of Physics: Conference Series",
+   "cilt": "783",
+   "sayi": null,
+   "sayfa": "012039",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1088/1742-6596/783/1/012039",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Parameter Space Mapping for Linear Discrete-Time Systems with Parametric Uncertainties",
+   "yazarlar": [
+    "Mohamed Elsheikh",
+    "Ilhan Mutlu",
+    "Frank Schrodel",
+    "M. Turan Soylemez",
+    "Dirk Abel"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "2016 20th International Conference on System Theory, Control and Computing (ICSTCC)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "479-484",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/icstcc.2016.7790711",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "'A Lyapunov Equation Based Mapping Approach to Achieve Controller Integrity",
    "yazarlar": [
     "Khaled Alaa",
     "Ilhan Mutlu",
@@ -1110,73 +1613,9 @@
    "sayi": null,
    "sayfa": "16-22",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/icumt.2016.7765226",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "A Practical Framework for the Analysis of Average Consensus Problem: Laplacian Generator and Analyzer Algorithm",
-   "yazarlar": [
-    "Mustafa Saraoğlu",
-    "Aydın Polat",
-    "İlhan Mutlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2016,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "49",
-   "sayi": "3",
-   "sayfa": "341-346",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2016.07.057",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "All‐Stabilizing Proportional Controllers for First‐Order Bi‐Proper Systems with Time Delay: An Analytical Derivation",
-   "yazarlar": [
-    "Baris Samim Nesimioglu",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2016,
-   "yayin_yeri": "Asian Journal of Control",
-   "cilt": "18",
-   "sayi": "6",
-   "sayfa": "2203-2220",
-   "tur": "makale",
-   "doi": "10.1002/asjc.1316",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Controlling 3-DOF helicopter via fuzzy PID controller",
-   "yazarlar": [
-    "Kamil Karaman",
-    "Yusuf Talha Bekaroglu",
-    "Mehmet Turan Soylemez",
-    "Kemal Ucak",
-    "Gulay Oke Gunel"
-   ],
-   "yil": 2016,
-   "yayin_yeri": "2015 9th International Conference on Electrical and Electronics Engineering (ELECO)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "869-873",
-   "tur": "bildiri",
-   "doi": "10.1109/eleco.2015.7394494",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Limitations on dominant pole pair selection with continuous PI and PID controllers",
-   "yazarlar": [
-    "Emre Dincel",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2016,
-   "yayin_yeri": "2016 International Conference on Control, Decision and Information Technologies (CoDIT)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": "10.1109/codit.2016.7593655",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Lyapunov Equation Based Stability Mapping Approach: A MIMO Case Study",
@@ -1192,27 +1631,62 @@
    "cilt": "49",
    "sayi": "9",
    "sayfa": "130-135",
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2016.07.512",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Parameter space mapping for linear discrete-time systems with parametric uncertainties",
+   "baslik": "A Practical Framework for the Analysis of Average Consensus Problem: Laplacian Generator and Analyzer Algorithm",
    "yazarlar": [
-    "Mohamed Elsheikh",
-    "Ilhan Mutlu",
-    "Frank Schrodel",
-    "M. Turan Soylemez",
-    "Dirk Abel"
+    "Mustafa Saraoğlu",
+    "Aydın Polat",
+    "İlhan Mutlu",
+    "Mehmet Turan Söylemez"
    ],
    "yil": 2016,
-   "yayin_yeri": "2016 20th International Conference on System Theory, Control and Computing (ICSTCC)",
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "49",
+   "sayi": "3",
+   "sayfa": "341-346",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2016.07.057",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Limitations on Dominant Pole Pair Selection with Continuous PI and PID Controllers",
+   "yazarlar": [
+    "Emre Dincel",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "3rd International Conference on Control, Decision and Information Technologies (CoDIT 2016), St. Julian's, Malta, pp 741-745",
    "cilt": null,
    "sayi": null,
-   "sayfa": "479-484",
+   "sayfa": null,
    "tur": "bildiri",
-   "doi": "10.1109/icstcc.2016.7790711",
-   "kaynak": "ORCID+Crossref"
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/codit.2016.7593655",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "3–Eksenli Helikopter Kontrolü için Kayan Kipli Kontrolör Tasarımı",
+   "yazarlar": [
+    "Alp Aydınoğlu",
+    "Can Kutlucan",
+    "Cihan Doğan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2016,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'16, Eskişehir, Turkey, pp 649-654T",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Qball X4 Dört Pervaneli Rotor Sisteminin Modellenmesi ve PID ve Bulanık Mantık Yapısına Dayalı Kontrolü",
@@ -1221,109 +1695,14 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2016,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'16",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'16, Eskişehir, Turkey, pp 340-345",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "TITO SİSTEMLERİN KÖŞEGEN BASKINLIK VE KARARLILIK PROBLEMİ: STATİK KÖŞEGEN KONTROLÖR DURUMU",
-   "yazarlar": [
-    "İlhan Mutlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2016,
-   "yayin_yeri": "Beykent Üniversitesi Fen ve Mühendislik Bilimleri Dergisi",
-   "cilt": "9",
-   "sayi": "24355",
-   "sayfa": "0-0",
-   "tur": "makale",
-   "doi": "10.20854/bujse.258174",
-   "kaynak": "OpenAlex+Crossref"
-  },
-  {
-   "baslik": "A new bitwise voting strategy for safety-critical systems with binary decisions",
-   "yazarlar": [
-    "Mustafa Seçkin DURMUŞ",
-    "Oytun ERİŞ",
-    "Uğur YILDIRIM",
-    "Mehmet Turan SÖYLEMEZ"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING &amp; COMPUTER SCIENCES",
-   "cilt": "23",
-   "sayi": null,
-   "sayfa": "1507-1521",
-   "tur": "makale",
-   "doi": "10.3906/elk-1306-228",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Achieving Diagonal Dominance for Parameter Uncertain TITO Systems Using Static Diagonal Controllers",
-   "yazarlar": [
-    "Alhan Mutlu",
-    "Ugur Yildirim",
-    "Mehmet T. Söylemez"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "48",
-   "sayi": "14",
-   "sayfa": "271-277",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2015.09.469",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Achieving diagonal dominance for TITO systems using diagonal controllers",
-   "yazarlar": [
-    "Ilhan Mutlu",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "2015 European Control Conference (ECC)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "2946-2951",
-   "tur": "bildiri",
-   "doi": "10.1109/ecc.2015.7330985",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Advances in Control Theory and Applications: Selected papers from TOK 2013",
-   "yazarlar": [
-    "Serdar Ethem Hamamci",
-    "Nusret Tan",
-    "Mehmet Onder Efe",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "Transactions of the Institute of Measurement and Control",
-   "cilt": "37",
-   "sayi": "5",
-   "sayfa": "579-581",
-   "tur": "makale",
-   "doi": "10.1177/0142331215575469",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "An Optimal Robust Tuning Method for First Order plus Dead Time Systems with Parameter Uncertainty",
-   "yazarlar": [
-    "Ugur Yildirim",
-    "Alhan Mutlu",
-    "Mehmet T. Söylemez"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "IFAC-PapersOnLine",
-   "cilt": "48",
-   "sayi": "14",
-   "sayfa": "126-131",
-   "tur": "makale",
-   "doi": "10.1016/j.ifacol.2015.09.445",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Automatic Generation of the Railway Interlocking Tables by Using Computer Algebra Toolbox",
@@ -1338,12 +1717,13 @@
    "sayi": "3",
    "sayfa": "109-121",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)",
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)",
    "endeks": "Endekste taranmıyor"
   },
   {
-   "baslik": "Decision‐making strategies in fixed‐block railway signaling systems: A discrete event systems approach",
+   "baslik": "Decision Making Strategies in Fixed-Block Railway Signaling Systems: A Discrete Event Systems Approach",
    "yazarlar": [
     "Mustafa Seçkin Durmuş",
     "Shigemasa Takai",
@@ -1355,24 +1735,112 @@
    "sayi": "2",
    "sayfa": "186-194",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1002/tee.22052",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Demiryolu Sinyalizasyon Sistemlerinde RAMS Yönetimi Mescid i Selam İstasyonu için FMEA FTA Uygulaması",
+   "baslik": "A New Bitwise Voting Strategy for Safety Critical Systems with Binary Decisions",
    "yazarlar": [
-    "İsmail Yakın",
-    "Mustafa Seçkin Durmuş",
+    "Mustafa Seçkin DURMUŞ",
+    "Oytun ERİŞ",
+    "Uğur YILDIRIM",
+    "Mehmet Turan SÖYLEMEZ"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES",
+   "cilt": "23",
+   "sayi": null,
+   "sayfa": "1507-1521",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.3906/elk-1306-228",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Controlling 3-DOF Helicopter via Fuzzy PID Controller",
+   "yazarlar": [
+    "K Kahraman",
+    "Yusuf Talha Bekaroglu",
+    "Mehmet Turan Soylemez",
+    "Kemal Ucak",
+    "Gulay Oke Gunel"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "2015 9th International Conference on Electrical and Electronics Engineering (ELECO)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "869-873",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/eleco.2015.7394494",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "On Stabilisability Conditions Of Unstable Bi-Proper First-Order Systems With Time-Delay",
+   "yazarlar": [
+    "Barış Samim Nesimioğlu",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2015,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK)",
+   "yayin_yeri": "International Conference on Advanced Technology & Sciences (ICAT)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Achieving diagonal dominance for TITO systems using diagonal controllers",
+   "yazarlar": [
+    "Ilhan Mutlu",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "2015 European Control Conference (ECC)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "2946-2951",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/ecc.2015.7330985",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "An Optimal Robust Tuning Method for First Order plus Dead Time Systems with Parameter Uncertainty",
+   "yazarlar": [
+    "Ugur Yildirim",
+    "İ Mutlu",
+    "Mehmet T. Söylemez"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "48",
+   "sayi": "14",
+   "sayfa": "126-131",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2015.09.445",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Achieving Diagonal Dominance for Parameter Uncertain TITO Systems Using Static Diagonal Controllers",
+   "yazarlar": [
+    "Ugur Yildirim",
+    "İ Mutlu",
+    "Mehmet T. Söylemez"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "IFAC-PapersOnLine",
+   "cilt": "48",
+   "sayi": "14",
+   "sayfa": "271-277",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1016/j.ifacol.2015.09.469",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Estimate of the farthest possible non-dominant pole locations with PID controllers",
@@ -1386,28 +1854,47 @@
    "sayi": null,
    "sayfa": "237-241",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/med.2015.7158756",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "On Stabilisability Conditions Of Unstable Bi Proper First Order Systems With Time Delay",
+   "baslik": "Sistem Kararlılığını Zaman Gecikmesinden Bağımsız Hale Getiren Tüm P-Tipi Kontrolörlerin Kök Eğrisi Yöntemiyle Hesaplanması ve Bir DC Motora Uygulanması",
    "yazarlar": [
     "Barış Samim Nesimioğlu",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2015,
-   "yayin_yeri": "International Conference on Advanced Technology & Sciences (ICAT)",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Demiryolu Sinyalizasyon Sistemlerinde RAMS Yönetimi: Mescid-i Selam İstasyonu için FMEA-FTA Uygulaması",
+   "yazarlar": [
+    "İsmail Yakın",
+    "Mustafa Seçkin Durmuş",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2015,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "PI ve PID Kontrolörler ile Baskın Kutup Atamayı Garantileyen Baskın Kutup Bölgesinin Belirlenmesi",
    "yazarlar": [
-    "Barış Samim Nesimioğlu",
+    "E Dincel",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2015,
@@ -1416,41 +1903,9 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Sistem Kararlılığını Zaman Gecikmesinden Bağımsız Hale Getiren Tüm P Tipi Kontrolörlerin Kök Eğrisi Yöntemiyle Hesaplanması ve Bir DC Motora Uygulanması",
-   "yazarlar": [
-    "Barış Samim Nesimioğlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2015,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "The use of symbolic algebra in control",
-   "yazarlar": [
-    "Munro, N.",
-    "Kontogiannis, E.",
-    "Impram, S.T.",
-    "Soylemez, M.T.",
-    "Baki, H."
-   ],
-   "yil": 2015,
-   "yayin_yeri": "European Control Conference, ECC 1999 - Conference Proceedings",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "İki Girişli İki Çıkışlı Sistemlerin Köşegen Baskınlığının Statik ve Dinamik Köşegen Kontrolörlerle Sağlanması",
@@ -1464,56 +1919,31 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Calculation of all gains providing time-delay independent stability via root locus",
+   "baslik": "3-Eksenli Helikopter Kontrolü için Bulanık PID Kontrolör Tasarımı",
    "yazarlar": [
-    "Baris Samim Nesimioglu",
-    "Mehmet Turan Soylemez"
+    "K Karaman",
+    "Yusuf Talha Bekaroğlu",
+    "Mehmet Turan Söylemez",
+    "Kemal Uçak",
+    "Günel Gülay Öke"
    ],
-   "yil": 2014,
-   "yayin_yeri": "2014 International Conference on Control, Decision and Information Technologies (CoDIT)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "566-571",
-   "tur": "bildiri",
-   "doi": "10.1109/codit.2014.6996957",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Calculation of robust stabilizing PI controllers for systems with unstructured uncertainty",
-   "yazarlar": [
-    "Bayhan, N.",
-    "Soylemez, M.T."
-   ],
-   "yil": 2014,
-   "yayin_yeri": "2009 European Control Conference, ECC 2009",
+   "yil": 2015,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2015), Denizli, pp 174-179",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Determination of static diagonal controllers to achieve diagonal dominance for TITO systems at fixed frequencies",
-   "yazarlar": [
-    "Ilhan Mutlu",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2014,
-   "yayin_yeri": "2014 IEEE International Conference on Control System, Computing and Engineering (ICCSCE 2014)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "355-360",
-   "tur": "bildiri",
-   "doi": "10.1109/iccsce.2014.7072744",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Fault diagnosis in fixed‐block railway signaling systems: a discrete event systems approach",
+   "baslik": "Fault Diagnosis in Fixed-Block Railway Signaling Systems: A Discrete Event Systems Approach",
    "yazarlar": [
     "Mustafa S Durmuş",
     "Shigemasa Takai",
@@ -1525,39 +1955,41 @@
    "sayi": "5",
    "sayfa": "523-531",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1002/tee.22001",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Guaranteed dominant pole placement with discrete-pid controllers: A modified nyquist plot approach",
+   "baslik": "Guaranteed Dominant Pole Placement with Discrete-PID Controllers: A Modified Nyquist Plot Approach",
    "yazarlar": [
-    "Dincel, E.",
-    "Söylemez, M.T."
+    "E Dincel",
+    "M T Söylemez"
    ],
    "yil": 2014,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
+   "yayin_yeri": "19th IFAC World Congress, Cape Town, South Africa, pp 3122-3127",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
-   "baslik": "Sabit Blok Demiryolu Sinyalizasyon Sistemlerinde Karar Verme Yöntemleri Ayrık Olay Sistem Yaklaşımı",
+   "baslik": "Determination of Static Diagonal Controllers to Achieve Diagonal Dominance for TITO Systems at Fixed Frequencies",
    "yazarlar": [
-    "Mustafa Seçkin Durmuş",
-    "Takai Shigemasa",
-    "Mehmet Turan Söylemez"
+    "Ilhan Mutlu",
+    "Mehmet Turan Soylemez"
    ],
    "yil": 2014,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'14",
+   "yayin_yeri": "2014 IEEE International Conference on Control System, Computing and Engineering (ICCSCE 2014)",
    "cilt": null,
    "sayi": null,
-   "sayfa": null,
+   "sayfa": "355-360",
    "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/iccsce.2014.7072744",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Sabit Frekanslarda İki Girişli İki Çıkışlı Sistemleri Köşegen Baskın Kılan Statik Köşegen Kontrolörlerin Belirlenmesi",
@@ -1566,162 +1998,34 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2014,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'14",
+   "yayin_yeri": "TOK'14, Kocaeli, pp 242-247",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "A symbolic PI tuning method for first order systems with time delay",
-   "yazarlar": [
-    "Ugur Yildirim",
-    "Emre Dincel",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2013,
-   "yayin_yeri": "2013 IEEE International Conference on Control System, Computing and Engineering",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "325-328",
-   "tur": "bildiri",
-   "doi": "10.1109/iccsce.2013.6719983",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "A uml modelling approach for a railway signalization system simulator and scada system",
-   "yazarlar": [
-    "Mecitoǧlu, F.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2013,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Automatic interlocking table generation for non-ideal railway yards",
-   "yazarlar": [
-    "Mutlu, I.",
-    "Yildirim, U.",
-    "Durmuş, M.S.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2013,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Birinci Dereceden Ölü Zamanlı Sistemler için Optimal PI Kontrolör Tasarımı",
-   "yazarlar": [
-    "Uğur Yıldırım",
-    "Emre Dincel",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2013,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Comparison of the parallel and serial architectures for n-version programming as applied to railway interlocking systems",
-   "yazarlar": [
-    "Eriş, O.",
-    "Anik, V.G.",
-    "Yildirim, U.",
-    "Söylemez, M.T.",
-    "Kurtulan, S."
-   ],
-   "yil": 2013,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Manyetik Askı MAGLEV Sisteminin Kontrolünde PID Tabanlı Yöntemler",
-   "yazarlar": [
-    "Emre Dincel",
-    "Uğur Yıldırım",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2013,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Modeling and control of under-damped second order systems with dead-time and inverse response",
-   "yazarlar": [
-    "Emre Dincel",
-    "Ugur Yildirim",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2013,
-   "yayin_yeri": "2013 IEEE International Conference on Control System, Computing and Engineering",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": "10.1109/iccsce.2013.6719984",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Oransal Kontrol Destekli Katsayı Diyagram Yöntemi",
-   "yazarlar": [
-    "Selman Fatih Avşar",
-    "Serdar Ethem Hamamcı",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2013,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Raylı Sistem Sinyalizasyon Tasarımında Ayrık Olay Sistem Yaklaşımı ile Arıza Teşhisi",
+   "baslik": "Sabit-Blok Demiryolu Sinyalizasyon Sistemlerinde Karar Verme Yöntemleri: Ayrık Olay Sistem Yaklaşımı",
    "yazarlar": [
     "Mustafa Seçkin Durmuş",
-    "S Takai",
+    "Takai Shigemasa",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2013,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13",
+   "yil": 2014,
+   "yayin_yeri": "TOK'14, Kocaeli, pp 372-378",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "The Application of Automation Theory to Railway Signaling Systems: Turkish National Railway Signaling Project",
+   "baslik": "The Application of Automation Theory to Railway Signaling Systems: The Turkish National Railway Signaling Project",
    "yazarlar": [
     "Mustafa Seckin Durmus",
     "Ugur Yildirim",
@@ -1733,44 +2037,167 @@
    "sayi": "5",
    "sayfa": "216-223",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.5505/pajes.2013.14633",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "Train speed control in moving-block railway systems: An online adaptive pd controller design",
+   "baslik": "A Symbolic PI Tuning Method for First Order Systems with Time Delay",
    "yazarlar": [
-    "Durmus, M.S.",
-    "Ucak, K.",
-    "Oke, G.",
-    "Soylemez, M.T."
+    "Ugur Yildirim",
+    "Emre Dincel",
+    "Mehmet Turan Soylemez"
    ],
    "yil": 2013,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
+   "yayin_yeri": "2013 IEEE International Conference on Control System, Computing and Engineering",
    "cilt": null,
    "sayi": null,
-   "sayfa": null,
+   "sayfa": "325-328",
    "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/iccsce.2013.6719983",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "A computer algebra toolbox for finding all stabilizing PID controllers",
+   "baslik": "Modeling and Control of Under-Damped Second Order Systems with Dead-Time and Inverse Response",
    "yazarlar": [
-    "Yildirim, U.",
-    "Durmuş, M.S.",
-    "Söylemez, M.T."
+    "Emre Dincel",
+    "Ugur Yildirim",
+    "Mehmet Turan Soylemez"
    ],
-   "yil": 2012,
-   "yayin_yeri": "2012 2nd Australian Control Conference, AUCC 2012",
+   "yil": 2013,
+   "yayin_yeri": "2013 IEEE International Conference on Control System, Computing and Engineering",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/iccsce.2013.6719984",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "A simple derivation of all stabilizing proportional controllers for first order time‐delay systems",
+   "baslik": "Automatic Interlocking Table Generation for Non-ideal Railway Yards",
+   "yazarlar": [
+    "İ Mutlu",
+    "U Yıldırım",
+    "M S Durmuş",
+    "M T Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013), Istanbul, Turkey, pp 55-59",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Comparison of the Parallel and Serial Architectures for N-Version Programming as Applied to Railway Interlocking Systems",
+   "yazarlar": [
+    "O Eriş",
+    "V G Anık",
+    "U Yıldırım",
+    "M T Söylemez",
+    "S Kurtulan"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013), Istanbul, Turkey, pp 60-64",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "A UML Modelling Approach for a Railway Signalization System Simulator and SCADA System",
+   "yazarlar": [
+    "F Mecitoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "1st IFAC Workshop on Advances in Control and Automation Theory for Transportation Applications (ACATTA 2013), Istanbul, Turkey, pp 77-82",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Oransal Kontrol Destekli Katsayı Diyagram Yöntemi",
+   "yazarlar": [
+    "Selman Fatih Avşar",
+    "Mehmet Turan Söylemez",
+    "Serdar Ethem Hamamcı"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13, Malatya, pp 320-324",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Raylı Sistem Sinyalizasyon Tasarımında Ayrık Olay Sistem Yaklaşımı ile Arıza Teşhisi",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "S Takai",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13, Malatya, pp 738-744",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Manyetik Askı (MAGLEV) Sisteminin Kontrolünde PID Tabanlı Yöntemler",
+   "yazarlar": [
+    "Emre Dincel",
+    "Uğur Yıldırım",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13, Malatya, pp 862-867",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Birinci Dereceden Ölü Zamanlı Sistemler için Optimal PI Kontrolör Tasarımı",
+   "yazarlar": [
+    "Uğur Yıldırım",
+    "Emre Dincel",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2013,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'13, Malatya, pp 1375-1378",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "A Simple Derivation of All Stabilizing Proportional Controllers for First Order Time-Delay Systems",
    "yazarlar": [
     "B. S. Nesimioglu",
     "M. T. Soylemez"
@@ -1781,8 +2208,59 @@
    "sayi": "2",
    "sayfa": "598-604",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.318",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Arbitrary Precision Computation of the set of Stabilizing Gains for Time-Delay LTI Systems",
+   "yazarlar": [
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "International Journal of Control",
+   "cilt": "85",
+   "sayi": "1",
+   "sayfa": "26-40",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1080/00207179.2011.638324",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "A Computer Algebra Toolbox for Finding All Stabilizing PID Controllers",
+   "yazarlar": [
+    "U Yıldırım",
+    "M S Durmuş",
+    "M T Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "2012 2nd Australian Control Conference, AUCC 2012",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Automatic Generation of Petri Net Supervisors for Railway Interlocking Design",
+   "yazarlar": [
+    "M S Durmuş",
+    "U Yıldırım",
+    "M T Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "2012 2nd Australian Control Conference, AUCC 2012",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
    "baslik": "ATO İşletme Altında Enerji Verimli Sürüş: Kadıköy - Kartal Metro Hattı Uygulaması",
@@ -1797,55 +2275,26 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Arbitrary precision computation of the set of stabilising gains for time-delay LTI systems",
+   "baslik": "Interlocking System Design for ERTMS / ETCS: An Approach with Batches Petri Nets",
    "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "International Journal of Control",
-   "cilt": "85",
-   "sayi": "1",
-   "sayfa": "26-40",
-   "tur": "makale",
-   "doi": "10.1080/00207179.2011.638324",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Automatic Interlocking Table Generation for Railway Stations using Symbolic Algebra",
-   "yazarlar": [
-    "U˘ur Yıldırım",
     "Mustafa S. Durmuş",
+    "Ugur Yildirim",
     "Mehmet T. Söylemez"
    ],
    "yil": 2012,
    "yayin_yeri": "IFAC Proceedings Volumes",
    "cilt": "45",
-   "sayi": "24",
-   "sayfa": "171-176",
+   "sayi": "29",
+   "sayfa": "110-115",
    "tur": "bildiri",
-   "doi": "10.3182/20120912-3-bg-2031.00035",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Automatic generation of Petri Net supervisors for railway interlocking design",
-   "yazarlar": [
-    "Durmuş, M.S.",
-    "Yildirim, U.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2012,
-   "yayin_yeri": "2012 2nd Australian Control Conference, AUCC 2012",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kapsam": "uluslararasi",
+   "doi": "10.3182/20121003-3-mx-4033.00021",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Design of a Hardware and Software based Test Bed for Railway Signalization Systems",
@@ -1861,85 +2310,9 @@
    "sayi": "24",
    "sayfa": "185-190",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00038",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Determination of minimum required damping in stochastic following seas modeled by using Gaussian white noise",
-   "yazarlar": [
-    "E. Üçer",
-    "M. Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "Communications in Nonlinear Science and Numerical Simulation",
-   "cilt": "17",
-   "sayi": "12",
-   "sayfa": "4870-4876",
-   "tur": "makale",
-   "doi": "10.1016/j.cnsns.2012.05.012",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Hareketli Blok Raylı Ulaşım Sistemlerinde Tren Hız Kontrolü",
-   "yazarlar": [
-    "Mustafa Seçkin Durmuş",
-    "Uğur Yıldırım",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Interlocking System Design for ERTMS / ETCS: An Approach with Batches Petri Nets",
-   "yazarlar": [
-    "Mustafa S. Durmuş",
-    "Ugur Yildirim",
-    "Mehmet T. Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "IFAC Proceedings Volumes",
-   "cilt": "45",
-   "sayi": "29",
-   "sayfa": "110-115",
-   "tur": "bildiri",
-   "doi": "10.3182/20121003-3-mx-4033.00021",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Katsayı Diyagram Yöntemi’nin Etkin Kullanımı için Kullanıcı Arayüzü Tasarımı",
-   "yazarlar": [
-    "Selman Fatih Avşar",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Kesirli Dereceli Sistemleri Kararlı Yapan Oransal Kontrolör Setinin Hesaplanması",
-   "yazarlar": [
-    "Selman Fatih Avşar",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2012,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "N-version Programming for Railway Interlocking Systems: Synchronization and Voting Strategy",
@@ -1956,23 +2329,26 @@
    "sayi": "24",
    "sayfa": "177-180",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00036",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Optimizing CDM controllers under control signal constraints",
+   "baslik": "Automatic Interlocking Table Generation for Railway Stations using Symbolic Algebra",
    "yazarlar": [
-    "Selman Fatih Avsar",
-    "Mehmet Turan Soylemez"
+    "U˘ur Yıldırım",
+    "Mustafa S. Durmuş",
+    "Mehmet T. Söylemez"
    ],
    "yil": 2012,
-   "yayin_yeri": "2012 International Symposium on Innovations in Intelligent Systems and Applications",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "1-5",
+   "yayin_yeri": "IFAC Proceedings Volumes",
+   "cilt": "45",
+   "sayi": "24",
+   "sayfa": "171-176",
    "tur": "bildiri",
-   "doi": "10.1109/inista.2012.6247036",
-   "kaynak": "ORCID+Crossref"
+   "kapsam": "uluslararasi",
+   "doi": "10.3182/20120912-3-bg-2031.00035",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Safety-Critical Interlocking Software Development Process for Fixed-Block Signalization Systems",
@@ -1988,11 +2364,95 @@
    "sayi": "24",
    "sayfa": "165-170",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00034",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "A new test environment for PLC based interlocking systems",
+   "baslik": "Optimizing CDM Controllers under Control Signal Constraints",
+   "yazarlar": [
+    "Selman Fatih Avsar",
+    "Mehmet Turan Soylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "2012 International Symposium on Innovations in Intelligent Systems and Applications",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "1-5",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/inista.2012.6247036",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Hareketli-Blok Raylı Ulaşım Sistemlerinde Tren Hız Kontrolü",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "Uğur Yıldırım",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12, Niğde, pp 360-363",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Kesirli Dereceli Sistemleri Kararlı Yapan Oransal Kontrolör Setinin Hesaplanması",
+   "yazarlar": [
+    "Selman Fatih Avşar",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12, Niğde, pp 418-423",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Katsayı Diyagram Yöntemi’nin Etkin Kullanımı için Kullanıcı Arayüzü Tasarımı",
+   "yazarlar": [
+    "Selman Fatih Avşar",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2012,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'12, Niğde, pp 300-305",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Synchronizing Automata and Petri Net Based Controllers",
+   "yazarlar": [
+    "M S Durmuş",
+    "U Yıldırım",
+    "O Eriş",
+    "M T Söylemez"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "7th International Conference on Electrical and Electronics Engineering (ELECO 2011), Bursa, Turkey, vol 2, pp 386-390",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "A New Test Environment for PLC Based Interlocking Systems",
    "yazarlar": [
     "Ilhan Mutlu",
     "Tolga Ovatman",
@@ -2005,11 +2465,12 @@
    "sayi": null,
    "sayfa": "686-690",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/tmee.2011.6199295",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "A new voting strategy in Diverse programming for railway interlocking systems",
+   "baslik": "A New Voting Strategy in Diverse Programming for Railway Interlocking Systems",
    "yazarlar": [
     "Mustafa Seckin Durmus",
     "Oytun Eris",
@@ -2022,204 +2483,9 @@
    "sayi": null,
    "sayfa": "723-726",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1109/tmee.2011.6199304",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Application of functional safety on railways part I: Modelling &amp; design",
-   "yazarlar": [
-    "Durmus, M.S.",
-    "Yildirim, U.",
-    "Soylemez, M.T."
-   ],
-   "yil": 2011,
-   "yayin_yeri": "ASCC 2011 - 8th Asian Control Conference - Final Program and Proceedings",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Application of functional safety on railways part II: Software development",
-   "yazarlar": [
-    "Yildirim, U.",
-    "Durmus, M.S.",
-    "Soylemez, M.T."
-   ],
-   "yil": 2011,
-   "yayin_yeri": "ASCC 2011 - 8th Asian Control Conference - Final Program and Proceedings",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Automated interlocking algorithm generation from interlocking tables for railway signalization systems",
-   "yazarlar": [
-    "Serhat Turk",
-    "Arcan Sonat",
-    "Ahmet Kuzu",
-    "M.T. Soylemez",
-    "Ozgur Songuler",
-    "Tarkan Taralp"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "2011 IEEE International Conference on Mechatronics",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "57-63",
-   "tur": "bildiri",
-   "doi": "10.1109/icmech.2011.5971195",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Demiryolu Sinyalizasyon Sistemleri için Otomatik Anklaşman Tablosu Oluşturulması",
-   "yazarlar": [
-    "Uğur Yıldırım",
-    "Mustafa Seçkin Durmuş",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Demiryolu Sinyalizasyon Tasarımında Fonksiyonel Güvenlik ve Ayrık Olay Sistem Yaklaşımı",
-   "yazarlar": [
-    "Mustafa Seçkin Durmuş",
-    "Uğur Yıldırım",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Demiryolu Sinyalizasyonunda Farklı Programlama Tekniği ile Otomat ve Petri Ağı Tabanlı Kontrolörlerin Senkronizasyonu",
-   "yazarlar": [
-    "Mustafa Seçkin Durmuş",
-    "Uğur Yıldırım",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK 2011",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Functional Safety Applications on Railway Systems: Turkish National Railway Signalization Project",
-   "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "Mustafa Seçkin Durmuş",
-    "Uğur Yıldırım"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "24th International Congress on Condition Monitoring and Diagnostics Engineering Management (COMADEM 2011)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Kadıköy-Kartal Metro Hattı Cer Gücü Besleme Sistemi Yeterlilik Değerlendirmesi",
-   "yazarlar": [
-    "Süleyman Açıkbaş",
-    "Mehmet Turan Söylemez",
-    "Hasan Pezük"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "PLC Tabanlı Demiryolu Anklaşman Sistemleri için Yeni Bir Test Ortamının Oluşturulması",
-   "yazarlar": [
-    "Tolga Ovatman",
-    "İlhan Mutlu",
-    "Mehmet Turan Söylemez",
-    "Afife Leyla Gören"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK 2011",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Raylı Toplu Taşıma Sistemlerinde Boşta Gitme Noktalarının Optimizasyonu",
-   "yazarlar": [
-    "S Acikbas",
-    "Adnan Kaypmaz",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "İTÜDERGİSİ/d",
-   "cilt": "9",
-   "sayi": "1",
-   "sayfa": "3-14",
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "Stochastic rolling motion of ships in following seas",
-   "yazarlar": [
-    "E. Üçer",
-    "M. Söylemez"
-   ],
-   "yil": 2011,
-   "yayin_yeri": "Ocean Engineering",
-   "cilt": "38",
-   "sayi": "8-9",
-   "sayfa": "1001-1006",
-   "tur": "makale",
-   "doi": "10.1016/j.oceaneng.2011.03.008",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Synchronizing automata and Petri net based controllers",
-   "yazarlar": [
-    "Durmuş, M.S.",
-    "Yildirim, U.",
-    "Eriş, O.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2011,
-   "yayin_yeri": "ELECO 2011 - 7th International Conference on Electrical and Electronics Engineering",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "The Application of Automation Theory to Railway Signalization Systems: The Case of Turkish National Railway Signalization Project",
@@ -2236,76 +2502,234 @@
    "sayi": "1",
    "sayfa": "10752-10757",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.3182/20110828-6-it-1002.03755",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Anklaşman Tasarımı için Petri Ağı Denetçilerinin Otomatik Oluşturulması",
+   "baslik": "Application of Functional Safety on Railways Part I: Modelling and Design",
+   "yazarlar": [
+    "M S Durmuş",
+    "U Yıldırım",
+    "M T Söylemez"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "8th Asian Control Conference (ASCC 2011), Kaohsiung, Taiwan, pp 1090-1095",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Application of Functional Safety on Railways Part II: Software Development",
+   "yazarlar": [
+    "U Yıldırım",
+    "M S Durmuş",
+    "M T Söylemez"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "8th Asian Control Conference (ASCC 2011), Kaohsiung, Taiwan, pp 1096-1101",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Functional Safety Applications on Railway Systems: Turkish National Railway Signalization Project",
+   "yazarlar": [
+    "Mehmet Turan Söylemez",
+    "Mustafa Seçkin Durmuş",
+    "Uğur Yıldırım"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "24th International Congress on Condition Monitoring and Diagnostics Engineering Management (COMADEM 2011), Stavanger, Norway, pp 1683-1692",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Automated Interlocking Algorithm Generation from Interlocking Tables for Railway Signalization Systems",
+   "yazarlar": [
+    "Serhat Turk",
+    "Arcan Sonat",
+    "Ahmet Kuzu",
+    "M.T. Soylemez",
+    "Ozgur Songuler",
+    "Tarkan Taralp"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "2011 IEEE International Conference on Mechatronics",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "57-63",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/icmech.2011.5971195",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Demiryolu Sinyalizasyonunda Farklı Programlama Tekniği ile Otomat ve Petri Ağı Tabanlı Kontrolörlerin Senkronizasyonu",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "Uğur Yıldırım",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'11, İzmir, pp 146-151",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "PLC Tabanlı Demiryolu Anklaşman Sistemleri için Yeni Bir Test Ortamının Oluşturulması",
+   "yazarlar": [
+    "Tolga Ovatman",
+    "İlhan Mutlu",
+    "Mehmet Turan Söylemez",
+    "L Gören Sümer"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı TOK'11, İzmir, pp 152-157",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Demiryolu Sinyalizasyon Sistemleri için Otomatik Anklaşman Tablosu Oluşturulması",
    "yazarlar": [
     "Uğur Yıldırım",
     "Mustafa Seçkin Durmuş",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2010,
-   "yayin_yeri": "Elektrik - Elektronik ve Bilgisayar Mühendisliği Sempozyumu ELECO 2010",
+   "yil": 2011,
+   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Automatic generation of petri net supervisors for interlocking design,Anklaşman tasarimi için petri aǧi denetç ilerinin otomatik oluşturulmasi",
+   "baslik": "Demiryolu Sinyalizasyon Tasarımında Fonksiyonel Güvenlik ve Ayrık Olay Sistem Yaklaşımı",
    "yazarlar": [
-    "Yildirim, U.",
-    "Durmuş, M.S.",
-    "Söylemez, M.T."
-   ],
-   "yil": 2010,
-   "yayin_yeri": "2010 National Conference on Electrical, Electronics and Computer Engineering, ELECO 2010",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Demiryolu Hemzemin Geçitleri için Hatada-Güvenli Sinyalizasyon ve Anklaşman Tasarımı",
-   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
     "Uğur Yıldırım",
-    "Mustafa Seçkin Durmuş",
-    "Ayşegül Kurşun",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2010,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2010",
+   "yil": 2011,
+   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Demiryolu Sinyalizasyon Sistemi Bileşenlerinin Otomasyon Petri Ağları ile Modellenmesi ve PLC ile Gerçeklenmesi",
+   "baslik": "Kadıköy-Kartal Metro Hattı Cer Gücü Besleme Sistemi Yeterlilik Değerlendirmesi",
    "yazarlar": [
-    "Kadir Akın",
-    "Mustafa Seçkin Durmuş",
-    "Mehmet Turan Söylemez"
+    "Süleyman Açıkbaş",
+    "Mehmet Turan Söylemez",
+    "Hasan Pezük"
    ],
-   "yil": 2010,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2010",
+   "yil": 2011,
+   "yayin_yeri": "Elektrikli Ulaşım Sistemleri Sempozyumu ve Sergisi (EUSİS 2011)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Fail safe signalization and interlocking design for a railway yard An automation petri net approach",
+   "baslik": "Satisfaction of Gain and Phase Margin Constraints Using Proportional Controllers",
+   "yazarlar": [
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "International Journal of Systems Science",
+   "cilt": "41",
+   "sayi": "7",
+   "sayfa": "853-864",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1080/00207720903470114",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Optimization of Coasting Points in a Mass Rail Transit System",
+   "yazarlar": [
+    "S Acikbas",
+    "Adnan Kaypmaz",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "İTÜDERGİSİ/d",
+   "cilt": "9",
+   "sayi": "1",
+   "sayfa": "3-14",
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "P and PI Controller Design for Systems with Unstructured Uncertainty",
+   "yazarlar": [
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "İTÜ Dergisi, Seri D, ISSN:1303-703X, 9(1), pp 107-120 (in Turkish)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Stabilizing Constant Diagonal Controllers for TITO Systems",
+   "yazarlar": [
+    "İlker Üstoğlu",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "İTÜ Dergisi, Seri d, ISSN:1303-703X, 9(1), pp 134-142 (in Turkish)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Fail-Safe Signalization and Interlocking Design for a Railway Yard: An Automation Petri Net Approach",
    "yazarlar": [
     "Uğur Yıldırım",
     "Mustafa Seçkin Durmuş",
@@ -2317,54 +2741,125 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Fail-safe signalization design for a railway yard: A level crossing case",
+   "baslik": "Signalization and Interlocking Design for a Railway Yard: A Supervisory Control Approach by Enabling Arcs",
    "yazarlar": [
-    "Durmuş, M.S.",
-    "Yildirim, U.",
-    "Kurşun, A.",
-    "Söylemez, M.T."
+    "M S Durmuş",
+    "U Yıldırım",
+    "Mehmet Turan Söylemez"
    ],
    "yil": 2010,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
+   "yayin_yeri": "The 7th International Symposium on Intelligent and Manufacturing Systems \"Progress in Inteligent Technologies for Society\", IMS 2010, Sarajevo, Bosnia Herzegovina",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
   },
   {
-   "baslik": "LĠNEER SĠSTEMLER ĠÇĠN KARARLILIĞI SAĞLAYAN TÜM PID KONTROLÖRLERĠN BULUNMASI: BĠLGĠSAYAR CEBRĠ YAKLAġIMI",
+   "baslik": "Fail-Safe Signalization Design for a Railway Yard: A Level Crossing Case",
    "yazarlar": [
-    "Mehmet Turan Söylemez"
+    "M S Durmuş",
+    "U Yıldırım",
+    "A Kurşun",
+    "M T Söylemez"
    ],
    "yil": 2010,
-   "yayin_yeri": "",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "Petri Ağları Kullanılarak Demiryolu Sinyalizasyonu için Genel Algoritma Oluşturulması",
-   "yazarlar": [
-    "Berkin Birol",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2010",
+   "yayin_yeri": "10th International Workshop on Discrete Event Systems (WODES 2010), Berlin, Germany, pp 347-352",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Supervisory Control Approach by Inhibitor Arcs for Signalization and Interlocking Design of a Railway Yard",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "Kadir Akın",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "International Symposium on INnovations in Intelligent SysTems and Applications (INISTA 2010), Kayseri, Turkey, pp 508-512",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "The Effects of Traction Effort Characteristics of Vehicles on the Performance and Energy Efficiency of DC Supplied Metro Lines",
+   "yazarlar": [
+    "M.T. Söylemez",
+    "S Açıkbaş"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "IET Conference on Railway Traction Systems (RTS 2010)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "34-34",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1049/ic.2010.0040",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "The Effects of No-Load Voltage Level of Traction Power Supplies on Energy Consumption of a Mass Rail Transit System",
+   "yazarlar": [
+    "S. Acikbaş",
+    "M.T. Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "IET Conference on Railway Traction Systems (RTS 2010)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "33-33",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1049/ic.2010.0039",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Raylı Sistemlerde Fonksiyonel Güvenlik Uygulamaları: Ulusal Demiryolu Sinyalizasyon Projesi",
+   "yazarlar": [
+    "M T Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "Uluslararası Endüstriyel Güvenlik Sistemleri Konferansı 2010 (in Turkish)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Anklaşman Tasarımı için Petri Ağı Denetçilerinin Otomatik Oluşturulması - Automatic Generation of Petri Net Supervisors for Interlocking Design",
+   "yazarlar": [
+    "Uğur Yıldırım",
+    "Mustafa Seçkin Durmuş",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "Elektrik - Elektronik ve Bilgisayar Mühendisliği Sempozyumu ELECO 2010",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Ulaşım Sinyalizasyon Sistemleri için Anklaşman Tablosundan Otomatik Anklaşman Algoritması Üreteci",
@@ -2376,166 +2871,81 @@
     "Özgür Songüler"
    ],
    "yil": 2010,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2010",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'10, Gebze, pp 218-223",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Satisfaction of gain and phase margin constraints using proportional controllers",
+   "baslik": "Petri Ağları Kullanılarak Demiryolu Sinyalizasyonu için Genel Algoritma Oluşturulması",
    "yazarlar": [
-    "Nevra Bayhan",
+    "Berkin Birol",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2010,
-   "yayin_yeri": "International Journal of Systems Science",
-   "cilt": "41",
-   "sayi": "7",
-   "sayfa": "853-864",
-   "tur": "makale",
-   "doi": "10.1080/00207720903470114",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Signalization and Interlocking Design for a Railway Yard: A Supervisory Control Approach by Enabling Arcs",
-   "yazarlar": [
-    "Mustafa Seçkin",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'10, Gebze, pp 229-234",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Supervisory Control Approach by Inhibitor Arcs for Signalization and Interlocking Design of a Railway Yard",
+   "baslik": "Demiryolu Hemzemin Geçitleri için Hatada-Güvenli Sinyalizasyon ve Anklaşman Tasarımı",
    "yazarlar": [
+    "Uğur Yıldırım",
     "Mustafa Seçkin Durmuş",
+    "Ayşegül Kurşun",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2010,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'10, Gebze, pp 235-240",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Demiryolu Sinyalizasyon Sistemi Bileşenlerinin Otomasyon Petri Ağları ile Modellenmesi ve PLC ile Gerçeklenmesi",
+   "yazarlar": [
     "Kadir Akın",
+    "Mustafa Seçkin Durmuş",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2010,
-   "yayin_yeri": "International Symposium on INnovations in Intelligent SysTems and Applications (INISTA 2010)",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'10, Gebze, pp 241-245",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "TITO Sistemleri Kararlı Kılan Sabit Köşegen Kontrolörler",
-   "yazarlar": [
-    "İlker Üstoğlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "Yildiz Technical University - AVESIS",
-   "cilt": "9",
-   "sayi": "1",
-   "sayfa": "134-142",
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "The effects of no-load voltage level of traction power supplies on energy consumption of a mass rail transit system",
-   "yazarlar": [
-    "S. Acikbaş",
-    "M.T. Söylemez"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "IET Conference on Railway Traction Systems (RTS 2010)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "33-33",
-   "tur": "bildiri",
-   "doi": "10.1049/ic.2010.0039",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "The effects of traction effort characteristics of vehicles on the performance and energy efficiency of DC supplied metro lines",
-   "yazarlar": [
-    "M.T. Söylemez",
-    "S. Ackbaş"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "IET Conference on Railway Traction Systems (RTS 2010)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "34-34",
-   "tur": "bildiri",
-   "doi": "10.1049/ic.2010.0040",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Turkish Journal of Electrical Engineering and Computer Sciences: Guest editorial",
-   "yazarlar": [
-    "Eksin, I.",
-    "Kuzucu, A.",
-    "Soylemez, M.T."
-   ],
-   "yil": 2010,
-   "yayin_yeri": "Turkish Journal of Electrical Engineering and Computer Sciences",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Untitled",
-   "yazarlar": [
-    "Eksin, Ibrahim",
-    "Kuzucu, Ahmet",
-    "Soylemez, M. Turan"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "Turkish Journal of Electrical Engineering and Computer Sciences",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Yapısal Olmayan Belirsizliğe Sahip Sistemler İçin P ve Pı Kontrolör Tasarımı",
+   "baslik": "Fast Calculation of Robust Stabilizing PI Controllers",
    "yazarlar": [
     "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2010,
-   "yayin_yeri": "Istanbul University-Cerrahpaşa - AVESIS",
-   "cilt": "9",
-   "sayi": "1",
-   "sayfa": "107-120",
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "Automation Petri Net Based Railway Interlocking and Signalization Design",
-   "yazarlar": [
-    "Mustafa Seçkin Durmuş",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2009,
-   "yayin_yeri": "International Symposium on INnovations in Intelligent SysTems and Applications",
+   "yayin_yeri": "The 6th IFAC International Workshop on Knowledge and Technology Transfer in/to Developing Countries DECOM-IFAC-09, Ohridean Rivieara, Macedonia, pp 315-320",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Coloured Automation Petri Nets Based Interlocking and Signalization Design",
@@ -2545,13 +2955,78 @@
     "Eren Avşaroğulları"
    ],
    "yil": 2009,
-   "yayin_yeri": "The 6th IFAC International Workshop on Knowledge and Technology Transfer in/to Developing Countries DECOM-IFAC-09",
+   "yayin_yeri": "The 6th IFAC International Workshop on Knowledge and Technology Transfer in/to Developing Countries DECOM-IFAC-09, Ohridean Rivieara, Macedonia, pp 171-176",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Calculation of Robust Stabilizing PI Controllers for Systems with Unstructured Uncertainty",
+   "yazarlar": [
+    "N Bayhan",
+    "M T Söylemez"
+   ],
+   "yil": 2009,
+   "yayin_yeri": "European Control Conference (ECC'09), Budapest, Hungary, pp 561-566",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Railway Signalization and Interlocking Design via Automation Petri Nets",
+   "yazarlar": [
+    "M S Durmuş",
+    "M T Söylemez"
+   ],
+   "yil": 2009,
+   "yayin_yeri": "7th Asian Control Conference (ASCC'09), Hong Kong, China, pp 1558 - 1563",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Automation Petri Net Based Railway Interlocking and Signalization Design",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2009,
+   "yayin_yeri": "International Symposium on INnovations in Intelligent SysTems and Applications (INISTA 2009), Trabzon, Turkey, pp 12 - 16",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Design of a New Toolbox for Calculating Robust Low-Order Controllers",
+   "yazarlar": [
+    "U Yıldırım",
+    "M T Söylemez"
+   ],
+   "yil": 2009,
+   "yayin_yeri": "6th International Conference on Electrical and Electronics Engineering (ELECO 2009), Bursa, Turkey",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
    "baslik": "Petri Ağları ile Demiryolu Makas Bölgelerinin Anklaşman ve Sinyalizasyon Tasarımı",
@@ -2567,24 +3042,9 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Railway Signalization and Interlocking Design via Automation Petri Nets",
-   "yazarlar": [
-    "Durmus, M. S.",
-    "Soylemez, M. T.",
-    "IEEE"
-   ],
-   "yil": 2009,
-   "yayin_yeri": "Ascc: 2009 7th Asian Control Conference, Vols 1-3",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Zaman Gecikmeli Sistemler İçin Oransal Kontrolörler Kullanılarak Erişilebilecek Maksimum Faz Payını ve Kazanç Payını Hesaplayan Yeni Bir Yöntem",
@@ -2598,26 +3058,12 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Calculation of all H∞ robust stabilizing gains for SISO LTI systems",
-   "yazarlar": [
-    "Söylemez, M.T.",
-    "Bayhan, N."
-   ],
-   "yil": 2008,
-   "yayin_yeri": "IFAC Proceedings Volumes (IFAC-PapersOnline)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": "10.3182/20080706-5-kr-1001.1523",
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Coasting point optimisation for mass rail transit lines using artificial neural networks and genetic algorithms",
+   "baslik": "Coasting Point Optimization for Mass Rail Transit Lines using Artificial Neural Networks and Genetic Algorithms",
    "yazarlar": [
     "S. Açıkbaş",
     "M.T. Söylemez"
@@ -2628,8 +3074,9 @@
    "sayi": "3",
    "sayfa": "172-182",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1049/iet-epa:20070381",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Effects of Changing Gradients on Coasting Point Optimization",
@@ -2638,44 +3085,14 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2008,
-   "yayin_yeri": "2nd International Railway Symposium, IRSTurkey’xx08",
+   "yayin_yeri": "2nd International Railway Symposium, IRSTurkey'08, Istanbul, Turkey, pp 495 - 506",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Katsayı Diyagramı Yöntemi Tabanlı Dayanıklı Kontrolör Tasarımı",
-   "yazarlar": [
-    "Ömür Öcal",
-    "Mehmet Turan Söylemez",
-    "Atilla Bir"
-   ],
-   "yil": 2008,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2008",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Petri Ağları ile Demiryolu Anklaşman ve Sinyalizasyon Tasarımı",
-   "yazarlar": [
-    "Mustafa Seçkin Durmuş",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2008,
-   "yayin_yeri": "Elektrik - Elektronik ve Bilgisayar Mühendisliği Sempozyumu ELECO 2008",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Robust Controller Tuning Based on Coefficient Diagram Method",
@@ -2690,23 +3107,57 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Yapısal Olmayan Belirsizlik İçeren Sistemlerde Dayanıklı Kararlılığı Sağlayan P ve PI Tipi Kontrolörlerin Tasarlanması İçin Bir Yöntem",
+   "baslik": "Calculation of All H∞ Robust Stabilizing Gains for SISO LTI Systems",
    "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
+    "M T Söylemez",
+    "N Bayhan"
    ],
    "yil": 2008,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2008",
+   "yayin_yeri": "17th IFAC World Congress (IFAC 08), Seoul, S. Korea, pp 3982 - 3987",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.3182/20080706-5-kr-1001.1523",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Energy Efficiency Case of Istanbul Mass Rail Transit",
+   "yazarlar": [
+    "S Açıkbaş",
+    "M T Söylemez"
+   ],
+   "yil": 2008,
+   "yayin_yeri": "UITP 9th Light Rail Conference, Istanbul, Turkey",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Petri Ağları ile Demiryolu Anklaşman ve Sinyalizasyon Tasarımı",
+   "yazarlar": [
+    "Mustafa Seçkin Durmuş",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2008,
+   "yayin_yeri": "ELECO'08, Bursa, pp 447 - 451",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "İntegratör Etkili Ölü Zamanlı Süreçlerin PI-PD Kontrolü için Bir Bulanık Ayar Mekanizması",
@@ -2718,43 +3169,97 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2008,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2008",
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'08, Istanbul, pp 365 - 369",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "A new technique for calculation of maximum achievable gain and phase margins with proportional control",
+   "baslik": "Yapısal Olmayan Belirsizlik İçeren Sistemlerde Dayanıklı Kararlılığı Sağlayan P ve PI Tipi Kontrolörlerin Tasarlanması İçin Bir Yöntem",
    "yazarlar": [
     "Nevra Bayhan",
-    "Mehmet Turan Soylemez"
-   ],
-   "yil": 2007,
-   "yayin_yeri": "2007 Mediterranean Conference on Control &amp; Automation",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "1-6",
-   "tur": "bildiri",
-   "doi": "10.1109/med.2007.4433865",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Belirsiz Kontrol Sistemleri Yazılım Aracının Geliştirilmesi",
-   "yazarlar": [
-    "Rıfat Volkan Şenyuva",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2007,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2007",
+   "yil": 2008,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'08, Istanbul, pp 182-187",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Katsayı Diyagramı Yöntemi Tabanlı Dayanıklı Kontrolör Tasarımı",
+   "yazarlar": [
+    "Ömür Öcal",
+    "Mehmet Turan Söylemez",
+    "Atilla Bir"
+   ],
+   "yil": 2008,
+   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK'08, Istanbul, pp 166 - 171",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Belirsiz Kararlılık Türevleri İçeren Bir Taşıma Uçağı Dinamiğinin Boylamsal Kararlılık Analizi",
+   "yazarlar": [
+    "U Özdemir",
+    "M Ş Kavsaoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2008,
+   "yayin_yeri": "II. Ulusal Havacılık ve Uzay Konferansı (UHUK 2008), İTÜ, Istanbul",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10"
+  },
+  {
+   "baslik": "Polynomial Control Systems [product review]",
+   "yazarlar": [
+    "M T Söylemez",
+    "İ Üstoğlu"
+   ],
+   "yil": 2007,
+   "yayin_yeri": "IEEE Control Systems",
+   "cilt": "27",
+   "sayi": "4",
+   "sayfa": "124-137",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/mcs.2007.384118",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Overshoot Free PI Controller Tuning Based on Pole Assignment",
+   "yazarlar": [
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez",
+    "Tuğba Bostan"
+   ],
+   "yil": 2007,
+   "yayin_yeri": "5th International Conference on Electrical and Electronics Engineering (ELECO 2007), Bursa, Turkey, pp 418-422",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Energy Wise Driving of a Mass Transit Train",
@@ -2763,43 +3268,78 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2007,
-   "yayin_yeri": "5th International Conference on Electrical and Electronics Engineering (ELECO 2007)",
+   "yayin_yeri": "5th International Conference on Electrical and Electronics Engineering (ELECO 2007), Bursa, Turkey, pp 116-121",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Feasibility conditions on PID controller synthesis using dominant pole assignment",
+   "baslik": "The Effect of Real Pole Ratio on the Performance of Pole Assignment Algorithms",
    "yazarlar": [
-    "Ustoglu, I.",
-    "Soylemez, M.T."
+    "E M Bozkurt",
+    "M T Söylemez"
    ],
    "yil": 2007,
-   "yayin_yeri": "2007 European Control Conference, ECC 2007",
+   "yayin_yeri": "European Control Conference (ECC'07), Kos, Greece, pp 1082-1087",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
-   "baslik": "Katsayı Diyagram Metodu Tabanlı Bir PI-PD Kontrolör Katsayı Ayarlama Yöntemi",
+   "baslik": "Feasibility Conditions on PID Controller Synthesis using Dominant Pole Assignment",
+   "yazarlar": [
+    "İ Üstoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2007,
+   "yayin_yeri": "European Control Conference (ECC'07), Kos, Greece, pp 483-489",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "A New Technique for Calculation of Maximum Achievable Gain and Phase Margins with Proportional Control",
    "yazarlar": [
     "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
+    "Mehmet Turan Soylemez"
    ],
    "yil": 2007,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı, TOK 2007",
+   "yayin_yeri": "2007 Mediterranean Conference on Control & Automation",
    "cilt": null,
    "sayi": null,
-   "sayfa": null,
+   "sayfa": "1-6",
    "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/med.2007.4433865",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "The Effect of Distance between Open-Loop Poles and Closed-Loop Poles on the Numerical Accuracy of Pole Assignment",
+   "yazarlar": [
+    "E. Murat Bozkurt",
+    "M. Turan Soylemez"
+   ],
+   "yil": 2007,
+   "yayin_yeri": "2007 Mediterranean Conference on Control & Automation",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": "1-6",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/med.2007.4433889",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
    "baslik": "Open-loop Stable Systems Under Proportional Controllers: Maximum Achievable Phase Margin Calculation",
@@ -2813,27 +3353,12 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Overshoot Free PI Controller Tuning Based on Pole Assignment",
-   "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez",
-    "Tuğba Bostan"
-   ],
-   "yil": 2007,
-   "yayin_yeri": "5th International Conference on Electrical and Electronics Engineering (ELECO 2007)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Parameters Affecting Braking Energy Recuperation Rate in DC Rail Transit",
+   "baslik": "Parameters affecting braking energy recuperation rate in DC rail transit",
    "yazarlar": [
     "Su¨leyman Ac¸ikbas¸",
     "M. Turan So¨ylemez"
@@ -2844,39 +3369,41 @@
    "sayi": null,
    "sayfa": "263-268",
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": "10.1115/jrc/ice2007-40023",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Polynomial Control Systems",
+   "baslik": "Belirsiz Kontrol Sistemleri Yazılım Aracının Geliştirilmesi",
    "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "İlker Üstoğlu"
+    "Rıfat Volkan Şenyuva",
+    "Mehmet Turan Söylemez"
    ],
    "yil": 2007,
-   "yayin_yeri": "IEEE Control Systems Magazıne",
-   "cilt": "27",
-   "sayi": "4",
-   "sayfa": "124-137",
-   "tur": "makale",
+   "yayin_yeri": "TOK'2007 Otomatik Kontrol Ulusal Toplantısı, Istanbul, pp 31-36",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)",
-   "endeks": "SCI-Expanded"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Polynomial Control Systems [Product Review]",
+   "baslik": "Katsayı Diyagram Metodu Tabanlı Bir PI-PD Kontrolör Katsayı Ayarlama Yöntemi",
    "yazarlar": [
-    "Soeylemez, Mehmet Turan",
-    "Uestoglu, Ilker"
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
    ],
    "yil": 2007,
-   "yayin_yeri": "IEEE Control Systems",
-   "cilt": "27",
-   "sayi": "4",
-   "sayfa": "124-137",
-   "tur": "makale",
-   "doi": "10.1109/mcs.2007.384118",
-   "kaynak": "ORCID+Crossref"
+   "yayin_yeri": "TOK'2007 Otomatik Kontrol Ulusal Toplantısı, Istanbul, pp 37-42",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Toplu Taşımada Enerji Tüketim Değerine Etki Eden Bazı Parametrelerin İncelenmesi",
@@ -2890,84 +3417,26 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "The effect of distance between open-loop poles and closed-loop poles on the numerical accuracy of pole assignment",
+   "baslik": "Controlling Rail Potential of DC Supplied Rail Traction Systems",
    "yazarlar": [
-    "E. Murat Bozkurt",
-    "M. Turan Soylemez"
-   ],
-   "yil": 2007,
-   "yayin_yeri": "2007 Mediterranean Conference on Control &amp; Automation",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": "1-6",
-   "tur": "bildiri",
-   "doi": "10.1109/med.2007.4433889",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "The effect of real pole ratio on the performance of pole assignment algorithms",
-   "yazarlar": [
-    "Bozkurt, E.M.",
-    "Soylemez, M.T."
-   ],
-   "yil": 2007,
-   "yayin_yeri": "2007 European Control Conference, ECC 2007",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Ayrık Zamanlı Sistemlerde İstenen Faz Payını Sağlayan Oransal Kazançlar",
-   "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
+    "M T Söylemez",
+    "S Açıkbaş",
+    "A Kaypmaz"
    ],
    "yil": 2006,
-   "yayin_yeri": "Elektrik - Elektronik ve Bilgisayar Mühendisliği Sempozyumu ELECO 2006",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Controlling rail potential of DC supplied rail traction systems",
-   "yazarlar": [
-    "Söylemez, M.T.",
-    "Açikbaş, S.",
-    "Kaypmaz, A."
-   ],
-   "yil": 2006,
-   "yayin_yeri": "Turkish Journal of Electrical Engineering and Computer Sciences",
+   "yayin_yeri": "Turkish Journal of Electrical Engineering & Computer Sciences, 14(3), pp 475 - 484",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "DC Baslemeli Raylı Ulaşım Sistemlerinin Simülasyonunda Hat Gerilimi Düşümlerinin Etkiler",
-   "yazarlar": [
-    "Süleyman Açıkbaş",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2006,
-   "yayin_yeri": "Uluslararası Demiryolu Sempozyumu (International Railway Symposium)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
    "baslik": "Designing control systems using exact and symbolic manipulations of formulae",
@@ -2981,11 +3450,12 @@
    "sayi": "11",
    "sayfa": "1418-1430",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1080/00207170600725677",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Estimate of the smallest stabilisable left-half-plane for all pole plants",
+   "baslik": "Estimate of the Smallest Stabilizable Left-Half-Plane for All Pole Plants",
    "yazarlar": [
     "M.T. Söylemez"
    ],
@@ -2995,23 +3465,56 @@
    "sayi": "1",
    "sayfa": "124-126",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1049/ip-cta:20050121",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Fast calculation of all stabilizing gains for discrete-time systems",
+   "baslik": "Fast Calculation Of All Stabilizing Gains For Discrete-Time Systems",
    "yazarlar": [
-    "Bayhan, N.",
-    "Söylemez, M.T."
+    "N Bayhan",
+    "M T Söylemez"
    ],
    "yil": 2006,
-   "yayin_yeri": "Istanbul University - Journal of Electrical and Electronics Engineering",
+   "yayin_yeri": "Istanbul University - Journal of Electrical & Electronics Engineering (IU - JEEE) Issue 6/1, pp 19-26",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "DC Baslemeli Raylı Ulaşım Sistemlerinin Simülasyonunda Hat Gerilimi Düşümlerinin Etkiler",
+   "yazarlar": [
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2006,
+   "yayin_yeri": "Uluslararası Demiryolu Sempozyumu (International Railway Symposium)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Ayrık Zamanlı Sistemlerde İstenen Faz Payını Sağlayan Oransal Kazançlar",
+   "yazarlar": [
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 2006,
+   "yayin_yeri": "ELECO’06, Bursa, pp 259-263",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Minimal Sistemlerde Durum Geribeslemesi ile Kutup Atama Probleminin Nümerik Analizi",
@@ -3020,58 +3523,80 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2006,
-   "yayin_yeri": "Elektrik - Elektronik ve Bilgisayar Mühendisliği Sempozyumu ELECO 2006",
+   "yayin_yeri": "ELECO’06, Bursa, pp 254-258",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Statik çıkış geribeslemesi probleminin parametre uzayında LMI problemine indirgenmesi",
-   "yazarlar": [
-    "İlker Üstoğlu",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2006,
-   "yayin_yeri": "Yildiz Technical University - AVESIS",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "OpenAlex"
-  },
-  {
-   "baslik": "İstenen Kazanç Papyı ve Faz Payı Kriterlerini Sağlayan Oransal Kontrolörlerin Hesaplanması",
+   "baslik": "İstenen Kazanç Payı ve Faz Payı Kriterlerini Sağlayan Oransal Kontrolörlerin Hesaplanması",
    "yazarlar": [
     "Nevra Bayhan",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2006,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2006)",
+   "yayin_yeri": "TOK'2006 Otomatik Kontrol Ulusal Toplantısı, Ankara, pp 38-43",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Belirsiz Sistemler için PID Kontrolör İle Baskın Kutup Atama",
+   "baslik": "Statik Çıkış Geribeslemesi Probleminin Parametre Uzayında LMI Problemine İndirgenmesi",
    "yazarlar": [
-    "Özgür Cemil Özkan",
+    "İlker Üstoğlu",
     "Mehmet Turan Söylemez"
    ],
-   "yil": 2005,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2005)",
+   "yil": 2006,
+   "yayin_yeri": "TOK'2006 Otomatik Kontrol Ulusal Toplantısı, Ankara, pp 514-516",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+  },
+  {
+   "baslik": "Robust Pole Assignment using Coefficient Diagram Method",
+   "yazarlar": [
+    "Ömür Öcal",
+    "Mehmet Turan Söylemez",
+    "Atilla Bir"
+   ],
+   "yil": 2005,
+   "yayin_yeri": "International Conference on Automatic Control and System Engineering (ACSE'05), Cairo, Egypt, pp 197 - 202",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Controlling Rail Potential on DC Supplied Rail Traction Systems",
+   "yazarlar": [
+    "Mehmet Turan Söylemez",
+    "Süleyman Açıkbaş",
+    "Adnan Kaypmaz"
+   ],
+   "yil": 2005,
+   "yayin_yeri": "4th International Conference on Electrical and Electronics Engineering (ELECO 2005), Bursa, Turkey, pp 88 - 92",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Catenary System Paralleling and its Effect on Power Consumption and Regenerated Energy Recuperation",
@@ -3080,28 +3605,14 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2005,
-   "yayin_yeri": "4th International Conference on Electrical and Electronics Engineering (ELECO 2005)",
+   "yayin_yeri": "4th International Conference on Electrical and Electronics Engineering (ELECO 2005), Bursa, Turkey, pp 17 - 21",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Chebyshev Dizisi ile Ayrık Zamanlı Sistemlerin Kararlı Kılınması Problemi",
-   "yazarlar": [
-    "Nevra Bayhan",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2005,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2005)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Comparison of Stray Currents and Rail Voltage Profiles between 750 VDC And 1500 VDC Power Supply Systems Using Simulation",
@@ -3115,54 +3626,9 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "DC Beslemeli Raylı Ulaşım Sistemlerinin Simülasyonu",
-   "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "Süleyman Açıkbaş"
-   ],
-   "yil": 2005,
-   "yayin_yeri": "Elektrik-Elektronik Bilgisayar Mühendisliği 11. Ulusal Kongresi",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Raylı Sistemlerde Enerji Verimliliği ve Kataner Sistemlerinin Paralellenmesi",
-   "yazarlar": [
-    "Süleyman Açıkbaş",
-    "Mehmet Turan Söylemez"
-   ],
-   "yil": 2005,
-   "yayin_yeri": "I. Enerji Verimliliği ve Kalitesi Sempozyumu (EVK 2005)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
-  },
-  {
-   "baslik": "Robust Pole Assignment using Coefficient Diagram Method",
-   "yazarlar": [
-    "Ömür Öcal",
-    "Mehmet Turan Söylemez",
-    "Atilla Bir"
-   ],
-   "yil": 2005,
-   "yayin_yeri": "International Conference on Automatic Control and System Engineering (ACSE’xx05)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Upgrading the Rolling Stock – Its Effects on the Traction Power Supply System",
@@ -3176,74 +3642,90 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Şehiriçi Raylı Ulaşım Sistemlerinde Ray Gerilimi ve Sıznıtı Akımı Problemleri",
+   "baslik": "DC Beslemeli Raylı Ulaşım Sistemlerinin Simülasyonu",
+   "yazarlar": [
+    "Mehmet Turan Söylemez",
+    "Süleyman Açıkbaş"
+   ],
+   "yil": 2005,
+   "yayin_yeri": "Elektrik-Elektronik Bilgisayar Mühendisliği 11. Ulusal Kongresi, Istanbul, pp 492-495",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Şehiriçi Raylı Ulaşım Sistemlerinde Ray Gerilimi ve Sızıntı Akımı Problemleri",
    "yazarlar": [
     "Kerim Çolak",
     "Süleyman Açıkbaş",
     "Mehmet Turan Söylemez"
    ],
    "yil": 2005,
-   "yayin_yeri": "Elektrik-Elektronik Bilgisayar Mühendisliği 11. Ulusal Kongresi",
+   "yayin_yeri": "Elektrik-Elektronik Bilgisayar Mühendisliği 11. Ulusal Kongresi, Istanbul, pp 296-299",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Block Diagram Reduction Using Symbolic Algebra",
+   "baslik": "Belirsiz Sistemler için PID Kontrolör İle Baskın Kutup Atama",
    "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "İlker Üstoğlu"
+    "Özgür Cemil Özkan",
+    "Mehmet Turan Söylemez"
    ],
-   "yil": 2004,
-   "yayin_yeri": "IEEE Mediterranean Conference on Control and Automation (MED’xx04)",
+   "yil": 2005,
+   "yayin_yeri": "TOK'2005 Otomatik Kontrol Ulusal Toplantısı, Istanbul, pp. 7--12",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Energy loss comparison between 750 VDC and 1500 VDC power supply systems using rail power simulation",
+   "baslik": "Chebyshev Dizisi ile Ayrık Zamanlı Sistemlerin Kararlı Kılınması Problemi",
    "yazarlar": [
-    "Acikbas, S",
-    "Soylemez, MT",
-    "Allan, J",
-    "Brebbia, CA",
-    "Hill, RJ",
-    "Sciutto, G",
-    "Sone, S"
+    "Nevra Bayhan",
+    "Mehmet Turan Söylemez"
    ],
-   "yil": 2004,
-   "yayin_yeri": "Computers in Railway Six",
+   "yil": 2005,
+   "yayin_yeri": "TOK'2005 Otomatik Kontrol Ulusal Toplantısı, Istanbul, pp 35--39",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "kitap-bolumu",
+   "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Multi-train simulation of DC rail traction power systems with regenerative braking",
+   "baslik": "Raylı Sistemlerde Enerji Verimliliği ve Kataner Sistemlerinin Paralellenmesi",
    "yazarlar": [
-    "Söylemez, M.T.",
-    "Açikbaş, S."
+    "Süleyman Açıkbaş",
+    "Mehmet Turan Söylemez"
    ],
-   "yil": 2004,
-   "yayin_yeri": "Advances in Transport",
+   "yil": 2005,
+   "yayin_yeri": "I. Enerji Verimliliği ve Kalitesi Sempozyumu (EVK 2005)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "kitap",
+   "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Robust Control of F16 Aircraft Short-Period Mode by Parametric Space Approach",
@@ -3257,31 +3739,79 @@
    "sayi": "1",
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
   },
   {
-   "baslik": "Control of a single-link robot-arm using a multi-loop PI controller",
+   "baslik": "F16 Uçağının Boylamsal Haraketinin Parametre Uzay Yaklaşımı ile Dayanıklı Kontrolü",
    "yazarlar": [
-    "Soylemez, MT",
-    "Gokasan, M",
-    "Bogosyan, OS",
-    "IEEE"
+    "A Doğancı",
+    "M T Söylemez"
    ],
-   "yil": 2003,
-   "yayin_yeri": "Cca 2003: Proceedings of 2003 Ieee Conference on Control Applications, Vols 1 and 2",
+   "yil": 2004,
+   "yayin_yeri": "Anadolu Üniversitesi Bilim ve Teknoloji Dergisi, 5(2), pp 333-342",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "makale",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10"
   },
   {
-   "baslik": "Design of a sliding mode controller with a nonlinear time-varying sliding surface",
+   "baslik": "Block Diagram Reduction Using Symbolic Algebra",
    "yazarlar": [
-    "Ibrahim Eksin",
+    "Mehmet Turan Söylemez",
+    "İlker Üstoğlu"
+   ],
+   "yil": 2004,
+   "yayin_yeri": "IEEE Mediterranean Conference on Control and Automation (MED’xx04)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Multi-train Simulation of DC Rail Traction Power Systems with Regenerative Braking",
+   "yazarlar": [
+    "M T Söylemez",
+    "S Açıkbaş"
+   ],
+   "yil": 2004,
+   "yayin_yeri": "Int. Conf. on Comp. Aided Design, Manufacture, and Operation in the Railway and Other Advanced Transit Systems (COMPRAIL 2004), Dresden, Germany, pp 941-950",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Energy loss comparison between 750 VDC and 1500 VDC power supply systems using rail power simulation",
+   "yazarlar": [
+    "S Açıkbaş",
+    "M T Söylemez"
+   ],
+   "yil": 2004,
+   "yayin_yeri": "Int. Conf. on Comp. Aided Design, Manufacture, and Operation in the Railway and Other Advanced Transit Systems (COMPRAIL 2004), Dresden, Germany, pp 951-960",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Design of a Sliding Mode Controller with a Nonlinear Time-Varying Sliding Surface",
+   "yazarlar": [
     "Sezai Tokat",
+    "Ibrahim Eksin",
     "Müjde Güzelkaya",
     "M. Turan Söylemez"
    ],
@@ -3291,11 +3821,12 @@
    "sayi": "2",
    "sayfa": "145-162",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1191/0142331203tm079oa",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Fast calculation of stabilizing PID controllers",
+   "baslik": "Fast Calculation of Stabilizing PID Controllers",
    "yazarlar": [
     "M.T. Söylemez",
     "N. Munro",
@@ -3307,15 +3838,16 @@
    "sayi": "1",
    "sayfa": "121-126",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/s0005-1098(02)00180-2",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Position control of a single-link robot-arm using a multi-loop PI controller",
+   "baslik": "Position Control of a Single-Link Robot-Arm Using a Multi-Loop PI Controller",
    "yazarlar": [
-    "Söylemez, M.T.",
-    "Gökaşan, M.",
-    "Boǧosyan, O.S."
+    "M T Söylemez",
+    "M Gökaşan",
+    "O S Boğosyan"
    ],
    "yil": 2003,
    "yayin_yeri": "IEEE Conference on Control Applications - Proceedings",
@@ -3323,24 +3855,9 @@
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Bir Robot Kolunun PID Kontrolör ile Dayanıklı Kontrolü",
-   "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "Metin Gökaşan",
-    "Seta Boğosyan"
-   ],
-   "yil": 2002,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2002)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "bildiri",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
    "baslik": "PID Kontrolör ile Baskın Kutup Atama",
@@ -3348,28 +3865,30 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2002,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2002)",
+   "yayin_yeri": "TOK'2002 Otomatik Kontrol Ulusal Toplantısı, Ankara, pp. 219-228",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "A parametric solution to the pole assignment problem using dynamic output-feedback",
+   "baslik": "Mitigation Methods for Emergency Managers",
    "yazarlar": [
-    "M.T. Soylemez",
-    "N. Munro"
+    "M T Söylemez"
    ],
    "yil": 2001,
-   "yayin_yeri": "IEEE Transactions on Automatic Control",
-   "cilt": "46",
-   "sayi": "5",
-   "sayfa": "711-723",
-   "tur": "makale",
-   "doi": "10.1109/9.920789",
-   "kaynak": "ORCID+Crossref"
+   "yayin_yeri": "S Sözen and F Piroğlu (ed.), ITU Press, Istanbul, in Turkish",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "kitap-bolumu",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10",
+   "isbn": "975-561-203-3"
   },
   {
    "baslik": "Implementing machine-directional basis weight control for a pilot paper machine",
@@ -3385,41 +3904,58 @@
    "sayi": "6",
    "sayfa": "621-630",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1016/s0967-0661(01)00025-9",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Fast calculation of stabilizing PID controllers for uncertain parameter systems",
+   "baslik": "A Parametric Solution to the Pole Assignment Problem using Dynamic Output-Feedback",
    "yazarlar": [
-    "Munro, N",
-    "Soylemez, MT",
-    "Kucera, V",
-    "Sebek, M"
+    "M.T. Soylemez",
+    "N. Munro"
+   ],
+   "yil": 2001,
+   "yayin_yeri": "IEEE Transactions on Automatic Control",
+   "cilt": "46",
+   "sayi": "5",
+   "sayfa": "711-723",
+   "tur": "makale",
+   "kapsam": "uluslararasi",
+   "doi": "10.1109/9.920789",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+  },
+  {
+   "baslik": "Bir Robot Kolunun PID Kontrolör ile Dayanıklı Kontrolü",
+   "yazarlar": [
+    "Mehmet Turan Söylemez",
+    "Metin Gökaşan",
+    "Seta Boğosyan"
+   ],
+   "yil": 2001,
+   "yayin_yeri": "TOK'2001 Otomatik Kontrol Ulusal Toplantısı, Uludağ-Bursa, pp. 125--130",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Fast Calculation of Stabilizing PID Controllers for Uncertain Parameter Systems",
+   "yazarlar": [
+    "N Munro",
+    "M T Söylemez"
    ],
    "yil": 2000,
    "yayin_yeri": "Robust Control Design 2000, Vols 1 & 2",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "makale",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "PI Kontrolör ile Ölü Zamanlı Sistemlerin Dayanıklı Kontrolü",
-   "yazarlar": [
-    "Mehmet Turan Söylemez",
-    "Salman Kurtulan",
-    "Hüsamettin Baki"
-   ],
-   "yil": 2000,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2000)",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
    "baslik": "Sanal Laboratuar Ortamında Modelleme ve Kontrol",
@@ -3429,33 +3965,50 @@
     "Mehmet Turan Söylemez"
    ],
    "yil": 2000,
-   "yayin_yeri": "Otomatik Kontrol Ulusal Toplantısı (TOK 2000)",
+   "yayin_yeri": "TOK'2000 Otomatik Kontrol Ulusal Toplantısı, Ankara, pp. 181--186",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Computation of D stabilizing low order compensators",
+   "baslik": "PI Kontrolör ile Ölü Zamanlı Sistemlerin Dayanıklı Kontrolü",
    "yazarlar": [
-    "Neil Munro",
     "Mehmet Turan Söylemez",
+    "Salman Kurtulan",
     "Hüsamettin Baki"
    ],
-   "yil": 1999,
-   "yayin_yeri": "UMIST Control Systems Centre Report",
+   "yil": 2000,
+   "yayin_yeri": "TOK'2000 Otomatik Kontrol Ulusal Toplantısı, Ankara, pp. 157--163",
    "cilt": null,
-   "sayi": "882",
+   "sayi": null,
    "sayfa": null,
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)",
-   "endeks": "Endekste taranmıyor"
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
   },
   {
-   "baslik": "Pole assignment for uncertain systems",
+   "baslik": "Pole Assignment for Uncertain Systems",
+   "yazarlar": [
+    "Mehmet Turan Söylemez"
+   ],
+   "yil": 1999,
+   "yayin_yeri": "Research Studies Press",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "kitap",
+   "kapsam": null,
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)",
+   "isbn": "086380246X"
+  },
+  {
+   "baslik": "Pole Assignment for Uncertain Systems",
    "yazarlar": [
     "Mehmet Turan Söylemez",
     "Neil Munro"
@@ -3466,89 +4019,80 @@
    "sayi": null,
    "sayfa": "251-272",
    "tur": "kitap-bolumu",
+   "kapsam": null,
    "doi": "10.1049/pbce056e_ch10",
-   "kaynak": "OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
   },
   {
-   "baslik": "A new technique for partial pole placement using constant output-feedback",
+   "baslik": "The Use of Symbolic Algebra in Control",
    "yazarlar": [
-    "Soylemez, MT",
-    "Munro, N",
-    "IEEE"
+    "N Munro",
+    "E Kontogiannis",
+    "S T Impram",
+    "M T Söylemez",
+    "H Baki"
    ],
-   "yil": 1998,
-   "yayin_yeri": "Proceedings of the 37th Ieee Conference on Decision and Control, Vols 1-4",
-   "cilt": null,
-   "sayi": null,
-   "sayfa": null,
-   "tur": "kitap-bolumu",
-   "doi": null,
-   "kaynak": "ORCID"
-  },
-  {
-   "baslik": "Model-order reduction using quasi-generalized singular perturbation method for the F16-aircraft model",
-   "yazarlar": [
-    "Baki, H.",
-    "Munro, N.",
-    "Soylemez, M.T."
-   ],
-   "yil": 1998,
-   "yayin_yeri": "IEEE Conference on Control Applications - Proceedings",
+   "yil": 1999,
+   "yayin_yeri": "European Control Conference, ECC 1999 - Conference Proceedings",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
-   "baslik": "Pole assignment and symbolic algebra: A new way of thinking",
+   "baslik": "Model-Order Reduction Using Quasi-Generalized Singular Perturbation Method for the F16-Aircraft Model",
    "yazarlar": [
-    "Soylemez, MT",
-    "Munro, N",
-    "INST ELECTR ENGINEERS"
+    "H Baki",
+    "N Munro",
+    "M T Söylemez"
    ],
    "yil": 1998,
-   "yayin_yeri": "Ukacc International Conference on Control '98, Vols I&ii",
+   "yayin_yeri": "In Proc. IEEE International Conference on Control Applications, Trieste, Italy, pp. 113—117",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
-   "baslik": "A note on pole assignment in uncertain systems",
+   "baslik": "Pole Assignment and Symbolic Algebra: A New Way of Thinking",
    "yazarlar": [
-    "M. T. Söylemez†",
-    "N. Munro†"
+    "M T Söylemez",
+    "N Munro"
    ],
-   "yil": 1997,
-   "yayin_yeri": "International Journal of Control",
-   "cilt": "66",
-   "sayi": "4",
-   "sayfa": "487-498",
-   "tur": "makale",
-   "doi": "10.1080/002071797224559",
-   "kaynak": "ORCID+Crossref"
-  },
-  {
-   "baslik": "Development of a robust eigenvalue assignment toolbox using a Kharitonov based approach",
-   "yazarlar": [
-    "Söylemez, M.T.",
-    "Munro, N."
-   ],
-   "yil": 1997,
-   "yayin_yeri": "IEE Colloquium (Digest)",
+   "yil": 1998,
+   "yayin_yeri": "In Proc. UKACC International Conference. Control’98, Swansea, UK, pp. 1306—1310",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
-   "tur": "makale",
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   },
   {
-   "baslik": "Robust pole assignment in uncertainsystems",
+   "baslik": "A New Technique for Partial Pole Placement Using Constant Output-Feedback",
+   "yazarlar": [
+    "M T Söylemez",
+    "N Munro"
+   ],
+   "yil": 1998,
+   "yayin_yeri": "Conf. Decision & Control, Tampa, FL, USA, pp. 1722--1727. Also as Control Systems Centre Report 873 (1997), UMIST, Manchester, UK",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "Robust Pole Assignment in Uncertain Systems",
    "yazarlar": [
     "M.T. Söylemez",
     "N. Munro"
@@ -3559,38 +4103,57 @@
    "sayi": "3",
    "sayfa": "217-224",
    "tur": "makale",
+   "kapsam": "uluslararasi",
    "doi": "10.1049/ip-cta:19970892",
-   "kaynak": "ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "State Feedback Dyadic Pole Assignment Methods: A Unification",
+   "baslik": "A Note on Pole Assignment in Uncertain Systems",
    "yazarlar": [
-    "Mehmet Turan Söylemez"
+    "M. T. Söylemez†",
+    "N. Munro†"
    ],
    "yil": 1997,
-   "yayin_yeri": "UMIST Control Systems Centre Report",
-   "cilt": null,
-   "sayi": "872",
-   "sayfa": null,
+   "yayin_yeri": "International Journal of Control",
+   "cilt": "66",
+   "sayi": "4",
+   "sayfa": "487-498",
    "tur": "makale",
-   "doi": null,
-   "kaynak": "Eski site (AVESİS, 2017)",
-   "endeks": "Endekste taranmıyor"
+   "kapsam": "uluslararasi",
+   "doi": "10.1080/002071797224559",
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
   },
   {
-   "baslik": "Use of symbolic algebra in pole assignment for uncertain systems",
+   "baslik": "Development of a Robust Eigenvalue Assignment Toolbox Using a Kharitonov Based Approach",
    "yazarlar": [
-    "Munro, N.",
-    "Soylemez, M.T."
+    "M T Söylemez",
+    "N Munro"
    ],
-   "yil": 1996,
-   "yayin_yeri": "IEE Conference Publication",
+   "yil": 1997,
+   "yayin_yeri": "IEE Colloquium (Digest)",
    "cilt": null,
    "sayi": null,
    "sayfa": null,
    "tur": "bildiri",
+   "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "ORCID"
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+  },
+  {
+   "baslik": "The Use of Symbolic Algebra in Pole Assignment for Uncertain Systems",
+   "yazarlar": [
+    "N Munro",
+    "M T Söylemez"
+   ],
+   "yil": 1996,
+   "yayin_yeri": "In Proc. UKACC International Conference. Control’96, Exeter, UK, pp. 1332—1337",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
   }
  ]
 }

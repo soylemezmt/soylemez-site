@@ -4,7 +4,7 @@
 <article class="page">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  <p class="muted small">{{ i18n "pubsource" }} {{ i18n "generated" }}: {{ $d.meta.uretim_tarihi }} · {{ len $d.yayinlar }} {{ i18n "pubcount" }}.</p>
+  <p class="muted small">{{ cond $tr $d.meta.not_tr $d.meta.not_en }} {{ i18n "generated" }}: {{ $d.meta.uretim_tarihi }} · {{ len $d.yayinlar }} {{ i18n "pubcount" }}.</p>
 
   <div class="pubfilter" hidden>
     <input type="search" id="pubq" placeholder="{{ i18n "search" }}" aria-label="{{ i18n "search" }}">
@@ -16,13 +16,23 @@
     </div>
   </div>
 
-  {{- $types := slice (dict "k" "makale" "t" (i18n "journal")) (dict "k" "bildiri" "t" (i18n "conference")) (dict "k" "kitap" "t" (i18n "book")) (dict "k" "kitap-bolumu" "t" (i18n "chapter")) (dict "k" "diger" "t" (i18n "otherpubs")) }}
+  {{- /* Bölümler özgeçmişin yayın ekindeki sınıflandırmayı izler: tür + kapsam (uluslararası/ulusal). */}}
+  {{- $types := slice
+      (dict "k" "makale" "kap" "uluslararasi" "t" (cond $tr "Uluslararası dergi makaleleri" "International journal articles"))
+      (dict "k" "makale" "kap" "ulusal" "t" (cond $tr "Ulusal dergi makaleleri" "National journal articles"))
+      (dict "k" "bildiri" "kap" "uluslararasi" "t" (cond $tr "Uluslararası bildiriler" "International conference papers"))
+      (dict "k" "bildiri" "kap" "ulusal" "t" (cond $tr "Ulusal bildiriler (çoğu Türkçe)" "National conference papers (mostly in Turkish)"))
+      (dict "k" "kitap" "kap" "" "t" (i18n "book"))
+      (dict "k" "kitap-bolumu" "kap" "" "t" (i18n "chapter"))
+      (dict "k" "diger" "kap" "" "t" (i18n "otherpubs")) }}
   {{- range $types }}
     {{- $k := .k }}
+    {{- $t := .t }}
     {{- $items := where $d.yayinlar "tur" $k }}
+    {{- with .kap }}{{ $items = where $items "kapsam" . }}{{ end }}
     {{- with $items }}
     <section class="pubsec" data-sec="{{ if eq $k "kitap-bolumu" }}kitap{{ else }}{{ $k }}{{ end }}">
-      <h2>{{ index (dict "makale" (i18n "journal") "bildiri" (i18n "conference") "kitap" (i18n "book") "kitap-bolumu" (i18n "chapter") "diger" (i18n "otherpubs")) $k }} <span class="muted">({{ len . }})</span></h2>
+      <h2>{{ $t }} <span class="muted">({{ len . }})</span></h2>
       <ol class="pubs" reversed>
       {{- range . }}
         <li class="pub" data-t="{{ if eq .tur "kitap-bolumu" }}kitap{{ else }}{{ .tur }}{{ end }}">
