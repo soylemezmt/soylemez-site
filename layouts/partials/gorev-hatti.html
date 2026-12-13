@@ -1,6 +1,8 @@
 {{- /* Görev hattı: yönetim görevlerini sinyalizasyon şeması gibi çizer (derleme sırasında, JavaScript'siz).
        Her görev bir hat kesimi; süren görevler yeşil, ucunda "bugün"ü gösteren tren.
-       Aynı hatta çakışan (etiketi dahil) görevler alt alta raylara yerleşir. */ -}}
+       Aynı hatta çakışan (etiketi dahil) görevler alt alta raylara yerleşir. Veride "ray" verilen görevler
+       o rayda (ilk geçiş sırasıyla üstten) toplanır; "ray"ı olmayanlar onların altındaki boş yerlere.
+       "etiket": "sol" görevin adını kesimin soluna yazar. */ -}}
 {{- $lang := .Site.Language.Lang }}
 {{- $d := hugo.Data.gorevler }}
 {{- $Y0 := 2001.0 }}{{ $Y1 := 2028.0 }}{{ $L := 92.0 }}{{ $R := 1180.0 }}
@@ -9,16 +11,22 @@
 {{- $rows := slice }}{{ $y := 44.0 }}
 {{- range $d.hatlar }}
   {{- $hat := .id }}{{ $placed := slice }}{{ $ntr := 0 }}
+  {{- $raylar := slice }}
+  {{- range where $d.gorevler "hat" $hat }}{{ with .ray }}{{ if not (in $raylar .) }}{{ $raylar = $raylar | append . }}{{ end }}{{ end }}{{ end }}
+  {{- $nray := len $raylar }}{{ $ntr = $nray }}
   {{- range where $d.gorevler "hat" $hat }}
     {{- $s := float .baslangic }}{{ $live := not .bitis }}
     {{- $e := cond $live $now (float (.bitis | default 0)) }}
     {{- $t := index . $lang }}
     {{- $lw := mul (add (mul (float (countrunes $t)) 6.4) 34.0) $k }}
-    {{- $flip := gt (add $s $lw) (sub $now 0.6) }}
+    {{- $sol := eq .etiket "sol" }}
+    {{- $flip := or $sol (gt (add $s $lw) (sub $now 0.6)) }}
     {{- $from := cond $flip (sub $s $lw) $s }}
-    {{- $reach := add (cond $flip $now (math.Max $e (add $s $lw))) 0.3 }}
+    {{- $reach := add (cond $flip (cond $sol $e $now) (math.Max $e (add $s $lw))) 0.3 }}
     {{- $found := -1 }}
-    {{- range seq 0 30 }}
+    {{- $gray := .ray | default "" }}
+    {{- if $gray }}{{ range $ri, $r := $raylar }}{{ if eq $r $gray }}{{ $found = $ri }}{{ end }}{{ end }}{{ end }}
+    {{- range seq (add $nray 1) 30 }}
       {{- $ti := sub . 1 }}
       {{- if lt $found 0 }}
         {{- $ok := true }}

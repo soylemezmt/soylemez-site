@@ -89,7 +89,6 @@
 
 <section class="hsec" aria-labelledby="hG">
   <h2 class="first" id="hG">{{ if $tr }}Görev hattı{{ else }}Roles timeline{{ end }}</h2>
-  <p class="intro">{{ if $tr }}Yönetim görevleri bir sinyalizasyon şeması gibi: her görev bir hat kesimi, yeşil kesimler süren görevler. Tren bugünü gösteriyor.{{ else }}Administrative roles drawn like a signalling plan: each role is a track section, green sections are ongoing roles, and the train marks today.{{ end }}</p>
   <p class="hint">{{ if $tr }}Şemayı yana kaydırabilirsiniz.{{ else }}Scroll the plan sideways.{{ end }}</p>
   <div class="scheme-wrap" id="gorevWrap">{{ partial "gorev-hatti.html" . }}</div>
   <ul class="legend">
