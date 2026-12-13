@@ -102,3 +102,9 @@ Site, kaynaklar arasındaki çelişkileri kendisi çözmeden kurulmuştur. Biyog
     yayın listesini ORCID'den yeniden üretiyor ve CV'ye göre eşitlenen 247 kaydın üzerine yazıyordu (canlıda 149
     görünüyordu). Kullanıcı onayıyla adım ve aylık zamanlama iş akışından çıkarıldı; liste artık
     `yayinlari_cvden_uret.py` ile CV'den üretiliyor. Yeni yayın eklenince önce CV, sonra bu betik.
+
+26. **Özgeçmiş 13.12.2026 sürümü (2026-12-13)** — CV'ye 3 yayın eklendi (IFAC 2026 "Three control design
+    questions…", ICEET 2026 Abu Zaid–Söylemez (kabul), Mimar ve Mühendis 62 (2011)). Liste
+    `yayinlari_cvden_uret.py` ile yeni CV'den yeniden üretildi: 250 yayın (1 kitap, 3 kitap bölümü,
+    48 dergi makalesi, 198 bildiri) + 6 rapor. Biyografilerdeki sayılar ve CV PDF'leri yenilendi; eski
+    dosyalar `_kaynak/Önceki sürüm/` içinde. Üretici artık CV tarihini dosya adından alıyor.

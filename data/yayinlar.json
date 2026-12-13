@@ -1,12 +1,12 @@
 {
  "meta": {
-  "uretim_tarihi": "2026-12-10",
-  "kaynak_cv": "Europass-CV-20261210-Söylemez",
-  "toplam": 247,
+  "uretim_tarihi": "2026-12-13",
+  "kaynak_cv": "Europass-CV-20261213-Söylemez",
+  "toplam": 250,
   "sayilar": {
    "makale-uluslararasi": 34,
-   "makale-ulusal": 13,
-   "bildiri-uluslararasi": 123,
+   "makale-ulusal": 14,
+   "bildiri-uluslararasi": 125,
    "bildiri-ulusal": 73,
    "kitap-bolumu": 3,
    "kitap": 1
@@ -30,7 +30,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.3790",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Tekirdağ ve Çanakkale Bölgesi için Raylı Sistemlerin Rüzgâr Enerjisi ile Entegrasyonu",
@@ -49,7 +49,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.1970983",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Comparative Analysis of Adaptive and Extended Kalman Filter Variations for IMU and GNSS Data Fusion in Railway Vehicles",
@@ -68,7 +68,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/siu71813.2026.11636587",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Digital Design of Delay-Based Control for Hybrid Switch-Mode DC-DC Converters",
@@ -88,7 +88,41 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
+  },
+  {
+   "baslik": "Three control design questions for students and lecturers",
+   "yazarlar": [
+    "M Canevi",
+    "E Dincel",
+    "İ Üstoğlu",
+    "M T Söylemez"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "23rd IFAC World Congress (IFAC 2026), Busan, Korea",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-13"
+  },
+  {
+   "baslik": "Basis Function Selection for Data-Driven Fixed-Structure H∞ Loop Shaping",
+   "yazarlar": [
+    "S Abu Zaid",
+    "M T Söylemez"
+   ],
+   "yil": 2026,
+   "yayin_yeri": "12th International Conference on Engineering and Emerging Technologies (ICEET 2026) (accepted)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "bildiri",
+   "kapsam": "uluslararasi",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Raylı Sistemlerde Gerçek Zamanlı Tren Durumları ve Güzergah Uyumluluğuna Dayalı Dinamik Sanal Kuplaj Konvoy Yönetimi",
@@ -104,7 +138,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": "10.5281/zenodo.24200578",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Dijital PIR Denetleyicilerde Ulaşılabilir En Büyük Baskınlık Faktörünün Belirlenmesi ve Gecikme Parametresi ile İlişkisi",
@@ -121,7 +155,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": "10.5281/zenodo.24195431",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Raylı Sistemlerde Bir Sanal Kuplaj Uygulaması",
@@ -137,7 +171,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.1532577",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Modular and Layered Perspective on Lateral Vehicle Motion Control: A Survey for ADAS and Autonomous Driving Systems",
@@ -155,7 +189,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/codit66093.2025.11321808",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Enhancing Aircraft Avionics Safety: Integrating STPA With ARP4761",
@@ -171,7 +205,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Dijital PI ve PR Denetleyiciler ile Baskın Kutup Çifti Seçiminde Sınırlamalar",
@@ -188,7 +222,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "SCADE Ortamında C Programlama Dili Kullanılarak PLC'lere MODBUS Protokolü Üzerinden Bağlantı Sağlanması ve Temel Anklaşman Sisteminin Gerçekleştirilmesi",
@@ -207,7 +241,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "A platoon ordering algorithm on reservation based intersection management systems",
@@ -227,7 +261,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.aej.2023.12.064",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Zero/low overshoot conditions based on maximally-flatness for PID-type controller design for uncertain systems with time-delay or zeros",
@@ -243,7 +277,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1049/cth2.12646",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Control of Emergency Vehicles with Deep Q-Learning",
@@ -261,7 +295,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Model for Positioning Stationary Battery Energy Storage Systems for Energy Efficiency in Urban Rail Transportation Systems",
@@ -277,7 +311,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/eleco64362.2024.10847081",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Self-Tuning Digital PIR Controller Design and Application",
@@ -296,7 +330,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2024.10.298",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Determination of System Architecture Based on RAMS Analysis",
@@ -312,7 +346,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Belirsiz Parametrelere Sahip Sistemler için Dayanıklı Dijital PIR Kontrolör Tasarımı",
@@ -329,7 +363,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Bursa Şehri Şehreküstü ve Gökdere Bölgeleri için Derin Q Öğrenme Yöntemiyle Trafik Işık Kontrolü",
@@ -347,7 +381,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Elektrikli Araçlar İçin Derin Q Öğrenme Temelli Mobil Şarj Planlama Asistanı Uygulaması",
@@ -365,7 +399,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Raylı Sistemlerde Risk Analizi",
@@ -381,7 +415,7 @@
    "tur": "kitap-bolumu",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Ana Kayıt §5",
+   "kaynak": "Özgeçmiş 2026-12-13 + Ana Kayıt §5",
    "isbn": "978-975-561-594-3"
   },
   {
@@ -398,7 +432,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.aej.2022.12.028",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Analysis of disturbance observer-based control systems via spherical polynomials",
@@ -414,7 +448,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1080/00207179.2021.2000030",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Design of decentralized proportional-integral proportional-retarded controllers in discrete-time domain for two-input two-output processes",
@@ -431,7 +465,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1177/01423312221110702",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Sistemi İçin Hibrit Bir RAMS Değerlendirme Yöntemi",
@@ -448,7 +482,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.1216606",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "İki Girişli İki Çıkışlı Sistemlerde Ayrık Zamanda PI-PR2 Kontrolör Tasarımı",
@@ -465,7 +499,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.35234/fumbd.1249417",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "On the Trail of West–East Signalling Interoperability: A Novel Proposal for an STM and an Interface Proposal for ETCS Onboard Operations on Class B Trackside Signalling Systems",
@@ -481,7 +515,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/eleco60389.2023.10415866",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Robust Control Performance in Uncertain Environments: A Semi-Heuristic Gradient Descent Approach",
@@ -499,7 +533,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/ica58538.2023.10273112",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Investigation of the Performance Characteristics of the Angle-Based Proportional Navigation Guidance Law",
@@ -515,7 +549,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2023.10.612",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Derin Q-Öğrenimi ile Acil Durum Araçlarının Kontrolü",
@@ -534,7 +568,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Derin Q Öğrenmeye Dayalı Akıllı Trafik Sinyal Kontrol Stratejileri",
@@ -552,7 +586,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "PID, PI-PD ve NDI Kontrol Yöntemleri ile Asenkron Motor Hız Kontrolü ve Raylı Sisteme Uygulanması",
@@ -568,7 +602,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "F-16 Hava Aracının Doğrusal Olmayan Dinamik Tersleme ve Artırımlı Doğrusal Olmayan Dinamik Tersleme Yöntemleri ile Kontrolü",
@@ -584,7 +618,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Düşük Hızlı Otomatik Sürüş için Treyler Farkındalıklı Saf Takip Algoritması",
@@ -601,7 +635,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Üst Denetimli Kontrol Yöntemiyle Raylı Sistemlerde Anklaşman Tasarımı",
@@ -617,7 +651,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Dört Rotorlu Hava Aracının Modellenmesi ve Kontrolü",
@@ -635,7 +669,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Analytical design of discrete PI–PR controllers via dominant pole assignment",
@@ -652,7 +686,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.isatra.2021.05.038",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Robust PID controller design via dominant pole assignment for systems with parametric uncertainties",
@@ -668,7 +702,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.2484",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Ayrık zamanlı PI, PID ve PIR kontrolörler ile baskın kutup bölgesi atama",
@@ -685,7 +719,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.5505/pajes.2022.79710",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Rezervasyon Tabanlı Kavşak Yönetim Sistemleri Üzerine Bir Platoon Sıralama Algoritması",
@@ -703,7 +737,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Ana Kayıt §5"
+   "kaynak": "Özgeçmiş 2026-12-13 + Ana Kayıt §5"
   },
   {
    "baslik": "Raylı Sistem Araçlarının Otomatik Sürüşü için Bulanık ve PI-PD Kontrolör Tasarımı",
@@ -720,7 +754,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "CBTC Sistemlerinde Tolere Edilebilir Seyahat Süre Artışı için Enerji Verimliliği Stratejilerinin Karşılaştırılması",
@@ -737,7 +771,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.47072/demiryolu.941405",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Fuzzy Logic Controller for Leader-Follower Based Navigation of Mobile Robots in a ROS-enabled Environment",
@@ -754,7 +788,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco54474.2021.9677701",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Agent-Based Route Planning with Deep Q Learning",
@@ -774,7 +808,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco54474.2021.9677711",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Effect of Guaranteed Emergency Braking Rate and Gradient on Turnback Headway Time in Metro Lines",
@@ -791,7 +825,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco54474.2021.9677669",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Traffic Light Control for Multi Intersection Model in Istanbul/Altunizade",
@@ -811,7 +845,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med51440.2021.9480194",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "A Reservation Method for Multi-agent System Intersection Management with Energy Consumption Considerations",
@@ -828,7 +862,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2021.06.050",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Different Fuzzy Logic Control Strategies for Traffic Signal Timing Control with State Inputs",
@@ -845,7 +879,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2021.06.032",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Implementation and Comparison of PID, PI-PD, LQR and MPC on Separation Clutch System in Slip",
@@ -861,7 +895,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/icit46573.2021.9453664",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Açık Hatla İstasyon Bölgelerinin Hatada Emniyetli Anklaşman Tasarımı ve PLC'de Gerçeklenmesi",
@@ -877,7 +911,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Derin Q Öğrenme Tekniği ile Ajan Bazlı Trafik Işık Kontrolü",
@@ -897,7 +931,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "State Feedback Control for Intelligent Traffic Light Systems",
@@ -913,7 +947,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med48518.2020.9183224",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Skyhook Controller Design using Bilinear Matrix Inequalities",
@@ -929,7 +963,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2020.12.467",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Intelligent Intersection Management using Fuzzy Logic control and PI control",
@@ -945,7 +979,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Rail Voltage Control by System Weakening in Electrified Railways",
@@ -961,7 +995,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Comparison of main energy efficiency strategies implemented in a communication based train control system",
@@ -977,7 +1011,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.26226/morressier.5e4fe9c06bc493207536f811",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Effect of Station Heights on Energy Efficiency in a Metro Line Using Regenerative Braking",
@@ -995,7 +1029,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990662",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Comparison of Disturbance Resolution Between Timetable and Headway Based Regulations in CBTC: A Case Study of Marmaray",
@@ -1012,7 +1046,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990411",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Intelligent Traffic Light Control System Simulation for Different Strategies with Fuzzy Logic Controller",
@@ -1029,7 +1063,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990632",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Development of an Adaptive Autonomous Emergency Braking System Based on Road Friction",
@@ -1046,7 +1080,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/eleco47770.2019.8990620",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Quadrotor Angle Stabilization using Full State Feedback by Partial Robust Pole Assignment Method: Pole Retention",
@@ -1064,7 +1098,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.2991/csit-19.2019.32",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Yol ve Tekerlek Arasındaki Sürtünme Katsayısının Kestirimine Dayalı Uyarlamalı Otonom Acil Frenleme Sistemi",
@@ -1081,7 +1115,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Kavşak Yönetiminde Bulanık Mantık ve PI Kontrol Yöntemlerinin Benzetimi",
@@ -1097,7 +1131,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "A new adaptive slip-slide control system for railway vehicles",
@@ -1114,7 +1148,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ymssp.2018.03.050",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Digital PI-PD controller design for arbitrary order systems: Dominant pole placement approach",
@@ -1130,7 +1164,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.isatra.2018.04.009",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Comparison of Controller Performances on the Ride Comfort of the Active Suspension System",
@@ -1147,7 +1181,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/ceit.2018.8751805",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "The Effect of Controller Selection on the Regenerative Braking Energy of Railway Traction Motors",
@@ -1164,7 +1198,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Robust Control of Railway Traction System",
@@ -1184,7 +1218,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2018.11.100",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Robust Model Predictive Control Based on Stabilizing Parameter Space Calculus",
@@ -1204,7 +1238,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.23919/ecc.2018.8550618",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "A Case Study on Determining Stability Boundaries of Parameter Uncertain Systems",
@@ -1223,7 +1257,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med.2018.8442780",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Further Results on Dominant Pole Placement via Stability Mapping Approach",
@@ -1241,7 +1275,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2018.06.105",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Robust Control of Railway Traction Electric Drive systems in Terms of Energy Efficiency",
@@ -1259,7 +1293,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Power Consumption Based Multi Agent Intersection Management Method",
@@ -1275,7 +1309,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Dominant Pole Region Assignment with Continuous PI and PID Controllers",
@@ -1291,7 +1325,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Implementation and Comparison of LQR-MPC on Active Suspension System",
@@ -1309,7 +1343,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "The Availability Evaluation of Fallback Signaling for CBTC System",
@@ -1325,7 +1359,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Automatic Control of Half Barrier Level Crossing Systems and the Risk Model",
@@ -1341,7 +1375,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "ErrorSim: A tool for error propagation analysis of Simulink models",
@@ -1359,7 +1393,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1007/978-3-319-66266-4_16",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Stability Boundary Mapping for Discrete Time Linear Systems",
@@ -1379,7 +1413,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2017.08.2299",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Position Sensorless Field Oriented Control of IPMSM Under Parameter Uncertainties",
@@ -1395,7 +1429,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2017.08.2301",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Robust Velocity Estimation for Railway Vehicles",
@@ -1411,7 +1445,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2017.08.1256",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Hybrid controller approach for an autonomous ground vehicle path tracking problem",
@@ -1428,7 +1462,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med.2017.7984180",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Kararlılığı Sağlayan PID Kontrolör Parametrelerini ve En İyi PID Kontrolörünü Bulan Araç Kutusu: PIDBOX",
@@ -1445,7 +1479,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Çok Ajanlı Sistemlerde İki Boyutlu Benzetim Programı: MUBEESIM",
@@ -1462,7 +1496,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Zaman Gecikmeli Sistemler İçin Parametre Uzayı Yaklaşımını Kullanarak Kararlı Kılan PI Kontrolörlerin Hesaplanması",
@@ -1478,7 +1512,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Aktif Süspansiyon Sistemi: Farklı Kontrol Yöntemlerinin Uygulanması",
@@ -1496,7 +1530,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "All Stabilizing Proportional Controllers for First Order Bi Proper Systems with Time Delay: An Analytical Derivation",
@@ -1512,7 +1546,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.1316",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Event-based slip–slide control system for railway vehicles",
@@ -1528,7 +1562,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1177/1077546316674156",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Stabilizing constant controllers for two input two output systems with reducible and irreducible characteristic equations",
@@ -1545,7 +1579,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1177/0142331216645649",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "TİTO Sistemlerin Köşegen Baskınlık ve Kararlılık Problemi:Statik Köşegen Kontrolör Durumu",
@@ -1561,7 +1595,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": "10.20854/bujse.258174",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "Modelling and Control of the QBALL X4 Quadrator System Based on PID and Fuzzy Logic Structure",
@@ -1577,7 +1611,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1088/1742-6596/783/1/012039",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Parameter Space Mapping for Linear Discrete-Time Systems with Parametric Uncertainties",
@@ -1596,7 +1630,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/icstcc.2016.7790711",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "'A Lyapunov Equation Based Mapping Approach to Achieve Controller Integrity",
@@ -1615,7 +1649,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/icumt.2016.7765226",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Lyapunov Equation Based Stability Mapping Approach: A MIMO Case Study",
@@ -1634,7 +1668,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2016.07.512",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Practical Framework for the Analysis of Average Consensus Problem: Laplacian Generator and Analyzer Algorithm",
@@ -1652,7 +1686,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2016.07.057",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Limitations on Dominant Pole Pair Selection with Continuous PI and PID Controllers",
@@ -1668,7 +1702,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/codit.2016.7593655",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "3–Eksenli Helikopter Kontrolü için Kayan Kipli Kontrolör Tasarımı",
@@ -1686,7 +1720,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Qball X4 Dört Pervaneli Rotor Sisteminin Modellenmesi ve PID ve Bulanık Mantık Yapısına Dayalı Kontrolü",
@@ -1702,7 +1736,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Automatic Generation of the Railway Interlocking Tables by Using Computer Algebra Toolbox",
@@ -1719,7 +1753,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)",
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)",
    "endeks": "Endekste taranmıyor"
   },
   {
@@ -1737,7 +1771,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/tee.22052",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A New Bitwise Voting Strategy for Safety Critical Systems with Binary Decisions",
@@ -1755,7 +1789,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.3906/elk-1306-228",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Controlling 3-DOF Helicopter via Fuzzy PID Controller",
@@ -1774,7 +1808,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/eleco.2015.7394494",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "On Stabilisability Conditions Of Unstable Bi-Proper First-Order Systems With Time-Delay",
@@ -1790,7 +1824,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Achieving diagonal dominance for TITO systems using diagonal controllers",
@@ -1806,7 +1840,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/ecc.2015.7330985",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "An Optimal Robust Tuning Method for First Order plus Dead Time Systems with Parameter Uncertainty",
@@ -1823,7 +1857,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2015.09.445",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Achieving Diagonal Dominance for Parameter Uncertain TITO Systems Using Static Diagonal Controllers",
@@ -1840,7 +1874,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1016/j.ifacol.2015.09.469",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Estimate of the farthest possible non-dominant pole locations with PID controllers",
@@ -1856,7 +1890,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med.2015.7158756",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Sistem Kararlılığını Zaman Gecikmesinden Bağımsız Hale Getiren Tüm P-Tipi Kontrolörlerin Kök Eğrisi Yöntemiyle Hesaplanması ve Bir DC Motora Uygulanması",
@@ -1872,7 +1906,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Sistemlerinde RAMS Yönetimi: Mescid-i Selam İstasyonu için FMEA-FTA Uygulaması",
@@ -1889,7 +1923,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "PI ve PID Kontrolörler ile Baskın Kutup Atamayı Garantileyen Baskın Kutup Bölgesinin Belirlenmesi",
@@ -1905,7 +1939,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "İki Girişli İki Çıkışlı Sistemlerin Köşegen Baskınlığının Statik ve Dinamik Köşegen Kontrolörlerle Sağlanması",
@@ -1921,7 +1955,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "3-Eksenli Helikopter Kontrolü için Bulanık PID Kontrolör Tasarımı",
@@ -1940,7 +1974,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Fault Diagnosis in Fixed-Block Railway Signaling Systems: A Discrete Event Systems Approach",
@@ -1957,7 +1991,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/tee.22001",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Guaranteed Dominant Pole Placement with Discrete-PID Controllers: A Modified Nyquist Plot Approach",
@@ -1973,7 +2007,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Calculation of All Gains Providing Time-Delay Independent Stability via Root Locus",
@@ -1989,7 +2023,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/codit.2014.6996957",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Determination of Static Diagonal Controllers to Achieve Diagonal Dominance for TITO Systems at Fixed Frequencies",
@@ -2005,7 +2039,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/iccsce.2014.7072744",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Sabit Frekanslarda İki Girişli İki Çıkışlı Sistemleri Köşegen Baskın Kılan Statik Köşegen Kontrolörlerin Belirlenmesi",
@@ -2021,7 +2055,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Sabit-Blok Demiryolu Sinyalizasyon Sistemlerinde Karar Verme Yöntemleri: Ayrık Olay Sistem Yaklaşımı",
@@ -2038,7 +2072,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "The Application of Automation Theory to Railway Signaling Systems: The Turkish National Railway Signaling Project",
@@ -2055,7 +2089,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.5505/pajes.2013.14633",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "A Symbolic PI Tuning Method for First Order Systems with Time Delay",
@@ -2072,7 +2106,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/iccsce.2013.6719983",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Modeling and Control of Under-Damped Second Order Systems with Dead-Time and Inverse Response",
@@ -2089,7 +2123,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/iccsce.2013.6719984",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Automatic Interlocking Table Generation for Non-ideal Railway Yards",
@@ -2107,7 +2141,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Comparison of the Parallel and Serial Architectures for N-Version Programming as Applied to Railway Interlocking Systems",
@@ -2126,7 +2160,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "A UML Modelling Approach for a Railway Signalization System Simulator and SCADA System",
@@ -2142,7 +2176,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Train Speed Control in Moving-Block Railway Systems: An Online Adaptive PD Controller Design",
@@ -2160,7 +2194,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Oransal Kontrol Destekli Katsayı Diyagram Yöntemi",
@@ -2177,7 +2211,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Sistem Sinyalizasyon Tasarımında Ayrık Olay Sistem Yaklaşımı ile Arıza Teşhisi",
@@ -2194,7 +2228,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Manyetik Askı (MAGLEV) Sisteminin Kontrolünde PID Tabanlı Yöntemler",
@@ -2211,7 +2245,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Birinci Dereceden Ölü Zamanlı Sistemler için Optimal PI Kontrolör Tasarımı",
@@ -2228,7 +2262,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "A Simple Derivation of All Stabilizing Proportional Controllers for First Order Time-Delay Systems",
@@ -2244,7 +2278,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1002/asjc.318",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Arbitrary Precision Computation of the set of Stabilizing Gains for Time-Delay LTI Systems",
@@ -2260,7 +2294,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1080/00207179.2011.638324",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Computer Algebra Toolbox for Finding All Stabilizing PID Controllers",
@@ -2277,7 +2311,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Automatic Generation of Petri Net Supervisors for Railway Interlocking Design",
@@ -2294,7 +2328,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "ATO İşletme Altında Enerji Verimli Sürüş: Kadıköy - Kartal Metro Hattı Uygulaması",
@@ -2311,7 +2345,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Interlocking System Design for ERTMS / ETCS: An Approach with Batches Petri Nets",
@@ -2328,7 +2362,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20121003-3-mx-4033.00021",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Design of a Hardware and Software based Test Bed for Railway Signalization Systems",
@@ -2346,7 +2380,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00038",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "N-version Programming for Railway Interlocking Systems: Synchronization and Voting Strategy",
@@ -2365,7 +2399,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00036",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Automatic Interlocking Table Generation for Railway Stations using Symbolic Algebra",
@@ -2382,7 +2416,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00035",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Safety-Critical Interlocking Software Development Process for Fixed-Block Signalization Systems",
@@ -2400,7 +2434,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20120912-3-bg-2031.00034",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Optimizing CDM Controllers under Control Signal Constraints",
@@ -2416,7 +2450,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/inista.2012.6247036",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Hareketli-Blok Raylı Ulaşım Sistemlerinde Tren Hız Kontrolü",
@@ -2433,7 +2467,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Kesirli Dereceli Sistemleri Kararlı Yapan Oransal Kontrolör Setinin Hesaplanması",
@@ -2449,7 +2483,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Katsayı Diyagram Yöntemi’nin Etkin Kullanımı için Kullanıcı Arayüzü Tasarımı",
@@ -2465,7 +2499,22 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
+  },
+  {
+   "baslik": "Raylı Sistemlerde Ar-Ge Çalışmaları ve Ulusal Demiryolu Sinyalizasyon Projesi",
+   "yazarlar": [
+    "M T Söylemez"
+   ],
+   "yil": 2011,
+   "yayin_yeri": "Mimar ve Mühendis, 62, pp 68-72 (in Turkish)",
+   "cilt": null,
+   "sayi": null,
+   "sayfa": null,
+   "tur": "makale",
+   "kapsam": "ulusal",
+   "doi": null,
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Synchronizing Automata and Petri Net Based Controllers",
@@ -2483,7 +2532,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "A New Test Environment for PLC Based Interlocking Systems",
@@ -2501,7 +2550,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/tmee.2011.6199295",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A New Voting Strategy in Diverse Programming for Railway Interlocking Systems",
@@ -2519,7 +2568,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/tmee.2011.6199304",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "The Application of Automation Theory to Railway Signalization Systems: The Case of Turkish National Railway Signalization Project",
@@ -2538,7 +2587,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20110828-6-it-1002.03755",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Application of Functional Safety on Railways Part I: Modelling and Design",
@@ -2555,7 +2604,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Application of Functional Safety on Railways Part II: Software Development",
@@ -2572,7 +2621,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Functional Safety Applications on Railway Systems: Turkish National Railway Signalization Project",
@@ -2589,7 +2638,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Automated Interlocking Algorithm Generation from Interlocking Tables for Railway Signalization Systems",
@@ -2609,7 +2658,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/icmech.2011.5971195",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Demiryolu Sinyalizasyonunda Farklı Programlama Tekniği ile Otomat ve Petri Ağı Tabanlı Kontrolörlerin Senkronizasyonu",
@@ -2626,7 +2675,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "PLC Tabanlı Demiryolu Anklaşman Sistemleri için Yeni Bir Test Ortamının Oluşturulması",
@@ -2644,7 +2693,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Sistemleri için Otomatik Anklaşman Tablosu Oluşturulması",
@@ -2661,7 +2710,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Tasarımında Fonksiyonel Güvenlik ve Ayrık Olay Sistem Yaklaşımı",
@@ -2678,7 +2727,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Kadıköy-Kartal Metro Hattı Cer Gücü Besleme Sistemi Yeterlilik Değerlendirmesi",
@@ -2695,7 +2744,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Satisfaction of Gain and Phase Margin Constraints Using Proportional Controllers",
@@ -2711,7 +2760,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1080/00207720903470114",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Optimization of Coasting Points in a Mass Rail Transit System",
@@ -2728,7 +2777,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "P and PI Controller Design for Systems with Unstructured Uncertainty",
@@ -2744,7 +2793,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Stabilizing Constant Diagonal Controllers for TITO Systems",
@@ -2760,7 +2809,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Fail-Safe Signalization and Interlocking Design for a Railway Yard: An Automation Petri Net Approach",
@@ -2777,7 +2826,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Signalization and Interlocking Design for a Railway Yard: A Supervisory Control Approach by Enabling Arcs",
@@ -2794,7 +2843,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Fail-Safe Signalization Design for a Railway Yard: A Level Crossing Case",
@@ -2812,7 +2861,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Supervisory Control Approach by Inhibitor Arcs for Signalization and Interlocking Design of a Railway Yard",
@@ -2829,7 +2878,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "The Effects of Traction Effort Characteristics of Vehicles on the Performance and Energy Efficiency of DC Supplied Metro Lines",
@@ -2845,7 +2894,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1049/ic.2010.0040",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "The Effects of No-Load Voltage Level of Traction Power Supplies on Energy Consumption of a Mass Rail Transit System",
@@ -2861,7 +2910,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1049/ic.2010.0039",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Raylı Sistemlerde Fonksiyonel Güvenlik Uygulamaları: Ulusal Demiryolu Sinyalizasyon Projesi",
@@ -2876,7 +2925,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Anklaşman Tasarımı için Petri Ağı Denetçilerinin Otomatik Oluşturulması - Automatic Generation of Petri Net Supervisors for Interlocking Design",
@@ -2893,7 +2942,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Ulaşım Sinyalizasyon Sistemleri için Anklaşman Tablosundan Otomatik Anklaşman Algoritması Üreteci",
@@ -2912,7 +2961,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Petri Ağları Kullanılarak Demiryolu Sinyalizasyonu için Genel Algoritma Oluşturulması",
@@ -2928,7 +2977,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Demiryolu Hemzemin Geçitleri için Hatada-Güvenli Sinyalizasyon ve Anklaşman Tasarımı",
@@ -2946,7 +2995,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Demiryolu Sinyalizasyon Sistemi Bileşenlerinin Otomasyon Petri Ağları ile Modellenmesi ve PLC ile Gerçeklenmesi",
@@ -2963,7 +3012,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Fast Calculation of Robust Stabilizing PI Controllers",
@@ -2979,7 +3028,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Coloured Automation Petri Nets Based Interlocking and Signalization Design",
@@ -2996,7 +3045,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Calculation of Robust Stabilizing PI Controllers for Systems with Unstructured Uncertainty",
@@ -3012,7 +3061,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Railway Signalization and Interlocking Design via Automation Petri Nets",
@@ -3028,7 +3077,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Automation Petri Net Based Railway Interlocking and Signalization Design",
@@ -3044,7 +3093,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Design of a New Toolbox for Calculating Robust Low-Order Controllers",
@@ -3060,7 +3109,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Petri Ağları ile Demiryolu Makas Bölgelerinin Anklaşman ve Sinyalizasyon Tasarımı",
@@ -3078,7 +3127,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Zaman Gecikmeli Sistemler İçin Oransal Kontrolörler Kullanılarak Erişilebilecek Maksimum Faz Payını ve Kazanç Payını Hesaplayan Yeni Bir Yöntem",
@@ -3094,7 +3143,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Coasting Point Optimization for Mass Rail Transit Lines using Artificial Neural Networks and Genetic Algorithms",
@@ -3110,7 +3159,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1049/iet-epa:20070381",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Effects of Changing Gradients on Coasting Point Optimization",
@@ -3126,7 +3175,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Robust Controller Tuning Based on Coefficient Diagram Method",
@@ -3143,7 +3192,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Calculation of All H∞ Robust Stabilizing Gains for SISO LTI Systems",
@@ -3159,7 +3208,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.3182/20080706-5-kr-1001.1523",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Energy Efficiency Case of Istanbul Mass Rail Transit",
@@ -3175,7 +3224,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Petri Ağları ile Demiryolu Anklaşman ve Sinyalizasyon Tasarımı",
@@ -3191,7 +3240,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "İntegratör Etkili Ölü Zamanlı Süreçlerin PI-PD Kontrolü için Bir Bulanık Ayar Mekanizması",
@@ -3210,7 +3259,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Yapısal Olmayan Belirsizlik İçeren Sistemlerde Dayanıklı Kararlılığı Sağlayan P ve PI Tipi Kontrolörlerin Tasarlanması İçin Bir Yöntem",
@@ -3226,7 +3275,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Katsayı Diyagramı Yöntemi Tabanlı Dayanıklı Kontrolör Tasarımı",
@@ -3243,7 +3292,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Belirsiz Kararlılık Türevleri İçeren Bir Taşıma Uçağı Dinamiğinin Boylamsal Kararlılık Analizi",
@@ -3260,7 +3309,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Polynomial Control Systems [product review]",
@@ -3276,7 +3325,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1109/mcs.2007.384118",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Overshoot Free PI Controller Tuning Based on Pole Assignment",
@@ -3293,7 +3342,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Energy Wise Driving of a Mass Transit Train",
@@ -3309,7 +3358,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "The Effect of Real Pole Ratio on the Performance of Pole Assignment Algorithms",
@@ -3325,7 +3374,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Feasibility Conditions on PID Controller Synthesis using Dominant Pole Assignment",
@@ -3341,7 +3390,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "A New Technique for Calculation of Maximum Achievable Gain and Phase Margins with Proportional Control",
@@ -3357,7 +3406,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med.2007.4433865",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "The Effect of Distance between Open-Loop Poles and Closed-Loop Poles on the Numerical Accuracy of Pole Assignment",
@@ -3373,7 +3422,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1109/med.2007.4433889",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Open-loop Stable Systems Under Proportional Controllers: Maximum Achievable Phase Margin Calculation",
@@ -3389,7 +3438,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Parameters affecting braking energy recuperation rate in DC rail transit",
@@ -3405,7 +3454,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": "10.1115/jrc/ice2007-40023",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Belirsiz Kontrol Sistemleri Yazılım Aracının Geliştirilmesi",
@@ -3421,7 +3470,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Katsayı Diyagram Metodu Tabanlı Bir PI-PD Kontrolör Katsayı Ayarlama Yöntemi",
@@ -3437,7 +3486,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Toplu Taşımada Enerji Tüketim Değerine Etki Eden Bazı Parametrelerin İncelenmesi",
@@ -3453,7 +3502,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Controlling Rail Potential of DC Supplied Rail Traction Systems",
@@ -3470,7 +3519,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Designing control systems using exact and symbolic manipulations of formulae",
@@ -3486,7 +3535,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1080/00207170600725677",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Estimate of the Smallest Stabilizable Left-Half-Plane for All Pole Plants",
@@ -3501,7 +3550,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1049/ip-cta:20050121",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Fast Calculation Of All Stabilizing Gains For Discrete-Time Systems",
@@ -3517,7 +3566,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "DC Baslemeli Raylı Ulaşım Sistemlerinin Simülasyonunda Hat Gerilimi Düşümlerinin Etkiler",
@@ -3532,7 +3581,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Ayrık Zamanlı Sistemlerde İstenen Faz Payını Sağlayan Oransal Kazançlar",
@@ -3548,7 +3597,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Minimal Sistemlerde Durum Geribeslemesi ile Kutup Atama Probleminin Nümerik Analizi",
@@ -3564,7 +3613,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "İstenen Kazanç Payı ve Faz Payı Kriterlerini Sağlayan Oransal Kontrolörlerin Hesaplanması",
@@ -3580,7 +3629,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Statik Çıkış Geribeslemesi Probleminin Parametre Uzayında LMI Problemine İndirgenmesi",
@@ -3596,7 +3645,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "Robust Pole Assignment using Coefficient Diagram Method",
@@ -3613,7 +3662,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Controlling Rail Potential on DC Supplied Rail Traction Systems",
@@ -3630,7 +3679,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Catenary System Paralleling and its Effect on Power Consumption and Regenerated Energy Recuperation",
@@ -3646,7 +3695,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Comparison of Stray Currents and Rail Voltage Profiles between 750 VDC And 1500 VDC Power Supply Systems Using Simulation",
@@ -3662,7 +3711,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Upgrading the Rolling Stock – Its Effects on the Traction Power Supply System",
@@ -3678,7 +3727,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "DC Beslemeli Raylı Ulaşım Sistemlerinin Simülasyonu",
@@ -3694,7 +3743,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Şehiriçi Raylı Ulaşım Sistemlerinde Ray Gerilimi ve Sızıntı Akımı Problemleri",
@@ -3711,7 +3760,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Belirsiz Sistemler için PID Kontrolör İle Baskın Kutup Atama",
@@ -3727,7 +3776,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Chebyshev Dizisi ile Ayrık Zamanlı Sistemlerin Kararlı Kılınması Problemi",
@@ -3743,7 +3792,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Raylı Sistemlerde Enerji Verimliliği ve Kataner Sistemlerinin Paralellenmesi",
@@ -3759,7 +3808,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Robust Control of F16 Aircraft Short-Period Mode by Parametric Space Approach",
@@ -3775,7 +3824,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex"
   },
   {
    "baslik": "F16 Uçağının Boylamsal Haraketinin Parametre Uzay Yaklaşımı ile Dayanıklı Kontrolü",
@@ -3791,7 +3840,7 @@
    "tur": "makale",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Block Diagram Reduction Using Symbolic Algebra",
@@ -3807,7 +3856,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Multi-train Simulation of DC Rail Traction Power Systems with Regenerative Braking",
@@ -3823,7 +3872,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Energy loss comparison between 750 VDC and 1500 VDC power supply systems using rail power simulation",
@@ -3839,7 +3888,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Design of a Sliding Mode Controller with a Nonlinear Time-Varying Sliding Surface",
@@ -3857,7 +3906,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1191/0142331203tm079oa",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Fast Calculation of Stabilizing PID Controllers",
@@ -3874,7 +3923,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/s0005-1098(02)00180-2",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Position Control of a Single-Link Robot-Arm Using a Multi-Loop PI Controller",
@@ -3891,7 +3940,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "PID Kontrolör ile Baskın Kutup Atama",
@@ -3906,7 +3955,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Mitigation Methods for Emergency Managers",
@@ -3921,7 +3970,7 @@
    "tur": "kitap-bolumu",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10",
+   "kaynak": "Özgeçmiş 2026-12-13",
    "isbn": "975-561-203-3"
   },
   {
@@ -3940,7 +3989,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1016/s0967-0661(01)00025-9",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Parametric Solution to the Pole Assignment Problem using Dynamic Output-Feedback",
@@ -3956,7 +4005,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1109/9.920789",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Bir Robot Kolunun PID Kontrolör ile Dayanıklı Kontrolü",
@@ -3973,7 +4022,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Fast Calculation of Stabilizing PID Controllers for Uncertain Parameter Systems",
@@ -3989,7 +4038,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Sanal Laboratuar Ortamında Modelleme ve Kontrol",
@@ -4006,7 +4055,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "PI Kontrolör ile Ölü Zamanlı Sistemlerin Dayanıklı Kontrolü",
@@ -4023,7 +4072,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)"
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)"
   },
   {
    "baslik": "Pole Assignment for Uncertain Systems",
@@ -4038,7 +4087,7 @@
    "tur": "kitap",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + Eski site (AVESİS, 2017)",
+   "kaynak": "Özgeçmiş 2026-12-13 + Eski site (AVESİS, 2017)",
    "isbn": "086380246X"
   },
   {
@@ -4055,7 +4104,7 @@
    "tur": "kitap-bolumu",
    "kapsam": null,
    "doi": "10.1049/pbce056e_ch10",
-   "kaynak": "Özgeçmiş 2026-12-10 + OpenAlex+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + OpenAlex+Crossref"
   },
   {
    "baslik": "The Use of Symbolic Algebra in Control",
@@ -4074,7 +4123,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Model-Order Reduction Using Quasi-Generalized Singular Perturbation Method for the F16-Aircraft Model",
@@ -4091,7 +4140,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Pole Assignment and Symbolic Algebra: A New Way of Thinking",
@@ -4107,7 +4156,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "A New Technique for Partial Pole Placement Using Constant Output-Feedback",
@@ -4123,7 +4172,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "Robust Pole Assignment in Uncertain Systems",
@@ -4139,7 +4188,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1049/ip-cta:19970892",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "A Note on Pole Assignment in Uncertain Systems",
@@ -4155,7 +4204,7 @@
    "tur": "makale",
    "kapsam": "uluslararasi",
    "doi": "10.1080/002071797224559",
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID+Crossref"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID+Crossref"
   },
   {
    "baslik": "Development of a Robust Eigenvalue Assignment Toolbox Using a Kharitonov Based Approach",
@@ -4171,7 +4220,7 @@
    "tur": "bildiri",
    "kapsam": "ulusal",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   },
   {
    "baslik": "The Use of Symbolic Algebra in Pole Assignment for Uncertain Systems",
@@ -4187,7 +4236,7 @@
    "tur": "bildiri",
    "kapsam": "uluslararasi",
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10 + ORCID"
+   "kaynak": "Özgeçmiş 2026-12-13 + ORCID"
   }
  ],
  "raporlar": [
@@ -4206,7 +4255,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Computation of D-Stabilizing Low Order Compensators",
@@ -4223,7 +4272,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "A New Technique for Partial Pole Placement Using Constant Output-Feedback",
@@ -4239,7 +4288,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "State Feedback Dyadic Pole Assignment Methods: A Unification",
@@ -4254,7 +4303,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "A Note on Pole Assignment in Uncertain Systems",
@@ -4270,7 +4319,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   },
   {
    "baslik": "Robust Pole Assignment in Uncertain Systems",
@@ -4286,7 +4335,7 @@
    "tur": "rapor",
    "kapsam": null,
    "doi": null,
-   "kaynak": "Özgeçmiş 2026-12-10"
+   "kaynak": "Özgeçmiş 2026-12-13"
   }
  ]
 }

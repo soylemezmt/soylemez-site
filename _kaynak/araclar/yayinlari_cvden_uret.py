@@ -98,8 +98,17 @@ def yazarlar(cv_ad, site_ad):
     return sonuc
 
 
+def onceki_kaynak(s):
+    """Havuz kaydının kaynağı, başındaki eski özgeçmiş etiketi atılarak."""
+    return re.sub(r"^Özgeçmiş [0-9-]+( \+ )?", "", s["kaynak"]) if s else ""
+
+
 def main():
     cv = cv_lists(sys.argv[1])
+    m = re.search(r"(\d{4})(\d{2})(\d{2})", Path(sys.argv[1]).name)  # CV sürüm tarihi dosya adından
+    cvtarih = f"{m[1]}-{m[2]}-{m[3]}"
+    cvad = re.sub(r"-(EN|TR)$", "", Path(sys.argv[1]).stem)
+    kaynak_cv = f"Özgeçmiş {cvtarih}"
     havuzlar = [json.load(open(f, encoding="utf-8")) for f in sys.argv[2:]]
     havuzlar = [h["yayinlar"] if isinstance(h, dict) else h for h in havuzlar]
     site = havuzlar[0]
@@ -155,7 +164,7 @@ def main():
                  sayfa=s.get("sayfa") if s and yer != c["yayin_yeri"] else None,
                  tur=c["tur"], kapsam=c["kapsam"],
                  doi=((s.get("doi") if s else None) or c["doi"] or None),
-                 kaynak="Özgeçmiş 2026-12-10" + (f" + {s['kaynak']}" if s else ""))
+                 kaynak=" + ".join(x for x in (kaynak_cv, onceki_kaynak(s)) if x))
         if e["doi"]: e["doi"] = e["doi"].lower()
         for f in ("baslik", "yayin_yeri"):
             if e[f]: e[f] = html.unescape(e[f])
@@ -176,7 +185,7 @@ def main():
         p = parse(raw)
         rap.append(dict(baslik=p["baslik"], yazarlar=p["yazarlar"], yil=p["yil"], yayin_yeri=p["yayin_yeri"].replace("--", "–"),
                         cilt=None, sayi=None, sayfa=None, tur="rapor", kapsam=None, doi=None,
-                        kaynak="Özgeçmiş 2026-12-10"))
+                        kaynak=kaynak_cv))
     rap_n = {nt(r["baslik"]) for r in rap}
     def neden(s):
         n = nt(s["baslik"])
@@ -188,7 +197,7 @@ def main():
 
     from collections import Counter
     say = Counter((e["tur"], e["kapsam"]) for e in yay)
-    meta = dict(uretim_tarihi="2026-12-10", kaynak_cv="Europass-CV-20261210-Söylemez",
+    meta = dict(uretim_tarihi=cvtarih, kaynak_cv=cvad,
                 toplam=len(yay), sayilar={f"{t}{'-' + k if k else ''}": n for (t, k), n in say.items()},
                 not_tr="Bu liste güncel özgeçmişimdeki yayın listesinden üretilmiştir; DOI ve künye ayrıntıları ORCID, OpenAlex ve Crossref kayıtlarından tamamlanmıştır.",
                 not_en="This list is generated from the publication list of my current CV; DOIs and bibliographic details are completed from ORCID, OpenAlex and Crossref records.")
