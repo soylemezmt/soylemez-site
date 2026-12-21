@@ -3,7 +3,7 @@
 {{- with resources.Get "img/banner-simux.jpg" }}
   {{- /* Saha – kabin – donanım simülatörü fotoğrafları ve SimuX tren grafiği (KHÜ N19 koşusu, site renkleriyle yeniden çizildi); 3200×640 */}}
   {{- $b := .Process "resize 2880x webp q85" }}
-<div class="band"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt=""></div>
+<div class="band"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt=""><span class="rail" aria-hidden="true"></span></div>
 {{- end }}
 <section class="hero has-band">
   <div>
