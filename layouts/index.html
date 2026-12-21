@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{- $tr := eq .Site.Language.Lang "tr" }}
-{{- with resources.Get "img/banner-linkedin.jpg" }}
-  {{- /* LinkedIn profilindeki kapak resmi (herkese açık sürüm 800×200) */}}
-  {{- $b := .Process "webp q90" }}
+{{- with resources.Get "img/banner-simux.jpg" }}
+  {{- /* Saha – kabin – donanım simülatörü fotoğrafları ve SimuX tren grafiği (KHÜ N19 koşusu, site renkleriyle yeniden çizildi); 3200×640 */}}
+  {{- $b := .Process "resize 2880x webp q85" }}
 <div class="band"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt=""></div>
 {{- end }}
 <section class="hero has-band">
