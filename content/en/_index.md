@@ -5,7 +5,7 @@ lead: "I work on robust control, PID control, and the modelling, simulation and 
 description: "Professor of Control and Automation Engineering at Istanbul Technical University, specialising in railway systems. I work on robust control, PID control, and the modelling, simulation and signalling of railway systems."
 baslik: "Prof. Dr. Mehmet Turan Söylemez · Automatic Control and Railway Systems · ITU"
 adNotu: "In publications my name also appears as M. T. Söylemez, M. Turan Söylemez, Turan Söylemez and Mehmet Söylemez, and without Turkish characters as Mehmet Turan Soylemez."
-altbaslik: "Professor of Control and Automation Engineering · Specialising in railway systems"
+altbaslik: "Professor of Control and Automation Engineering · Specialising in Railway Systems"
 unvan: "Prof. Dr. · Chair, Control and Automation<br>Engineering Department, ITU"
 dongu:
   - {ad: "Learn", alt: "Teaching", url: "/en/teaching/"}

@@ -9,7 +9,8 @@ translationKey: "contact"
 **Adres**<br>
 İTÜ Elektrik-Elektronik Fakültesi<br>
 Kontrol ve Otomasyon Mühendisliği Bölümü, Oda 4207<br>
-34469 Maslak / İstanbul
+34469 Maslak / İstanbul<br>
+[Google Haritalar’da göster](https://www.google.com/maps/search/?api=1&query=%C4%B0T%C3%9C+Elektrik-Elektronik+Fak%C3%BCltesi+Maslak)
 
 **Telefon**<br>
 [+90 212 285 35 70](tel:+902122853570)

@@ -54,7 +54,7 @@
       <text class="sig" x="600" y="64">y(t)</text>
       <path class="wire" d="M628 110V236H86V129" marker-end="url(#ah)"/>
       <a href="{{ index $urls 3 }}"><g class="blk"><rect x="290" y="208" width="190" height="56" rx="4"/><text x="385" y="234" text-anchor="middle">{{ (index $d 3).ad }}</text><text class="sub" x="385" y="252" text-anchor="middle">{{ (index $d 3).alt }}</text></g></a>
-      <circle class="pulse" r="6" transform="translate(8 110)"><animateMotion dur="3.2s" begin=".4s" fill="freeze" path="M0 0H620V126H78V15"/></circle>
+      <circle class="pulse" r="6" transform="translate(8 110)"><animateMotion id="pm" dur="3.2s" begin=".4s;pm.end+6.8s" fill="freeze" path="M0 0H620V126H78V15"/></circle>
     </svg>
     <ol class="loop-m">
       {{- range $i, $b := $d }}<li><a href="{{ index $urls $i }}">{{ $b.ad }}<span>{{ $b.alt }}</span></a></li>{{ end }}
@@ -167,4 +167,15 @@
   </ul>
   <p class="linkrow">{{ .Params.baglantilar | markdownify }}</p>
 </section>
+<script>
+/* Ana sayfadaki bağlantılar yeni sekmede açılır (sayfa içi # bağlantıları hariç) */
+document.querySelectorAll('#icerik a[href]').forEach(function (a) {
+  var h = a.getAttribute('href');
+  if (!h || h.charAt(0) === '#' || /^(mailto|tel):/.test(h)) return;
+  a.setAttribute('target', '_blank');
+  var r = (a.getAttribute('rel') || '').split(' ').filter(Boolean);
+  if (r.indexOf('noopener') < 0) r.push('noopener');
+  a.setAttribute('rel', r.join(' '));
+});
+</script>
 {{ end }}

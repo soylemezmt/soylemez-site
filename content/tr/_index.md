@@ -6,7 +6,7 @@ description: "İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği
 aliases: ["/ev-sayfasi-2/"]
 baslik: "Prof. Dr. Mehmet Turan Söylemez · Otomatik Kontrol ve Raylı Sistemler · İTÜ"
 adNotu: "Yayınlarda adım M. T. Söylemez, M. Turan Söylemez, Turan Söylemez ve Mehmet Söylemez biçimlerinde, Türkçe karakter kullanılmayan yerlerde Mehmet Turan Soylemez olarak geçer."
-altbaslik: "Kontrol ve Otomasyon Mühendisliği Profesörü · Uzmanlık: raylı sistemler"
+altbaslik: "Kontrol ve Otomasyon Mühendisliği Profesörü · Uzmanlık: Raylı Sistemler"
 unvan: "Prof. Dr. · İTÜ Kontrol ve Otomasyon<br>Mühendisliği Bölüm Başkanı"
 dongu:
   - {ad: "Öğren", alt: "Dersler", url: "/dersler/"}

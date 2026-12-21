@@ -166,9 +166,9 @@ html, body { overflow-x: clip; }
 .motto .lamp { width: 1.45rem; height: 1.45rem; border-radius: 50%; }
 .motto .l1 { background: #E5352B; box-shadow: 0 0 10px rgba(229,53,43,.5); }
 .motto .l2 { background: #F4B400; box-shadow: 0 0 10px rgba(244,180,0,.45); }
-.motto .l3 { background: #F4B400; box-shadow: 0 0 10px rgba(244,180,0,.45); animation: flash 1.4s steps(1) infinite; }
+.motto .l3 { background: #2F80ED; box-shadow: 0 0 10px rgba(47,128,237,.55); animation: flash 1.4s steps(1) infinite; }
 .motto .l4 { background: #22B26B; box-shadow: 0 0 10px rgba(34,178,107,.5); }
-@keyframes flash { 50% { background: #5A4A14; box-shadow: none; } }
+@keyframes flash { 50% { background: #16305A; box-shadow: none; } }
 .motto ol { list-style: none; margin: 0; padding: .5rem 0 0; display: grid; gap: .32rem; }
 .motto li { min-height: 1.45rem; display: flex; align-items: center; font-size: 1rem; font-variation-settings: "wdth" 88; line-height: 1.2; }
 .motto li b { font-weight: 800; }
