@@ -1,12 +1,12 @@
 ---
 title: "M. Turan Söylemez"
 translationKey: "home"
-lead: "Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyorum."
-description: "İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği Profesörü; uzmanlık alanı raylı sistemler. Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyorum."
+lead: "Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyor."
+description: "İstanbul Teknik Üniversitesi Kontrol ve Otomasyon Mühendisliği alanında profesör; uzmanlık alanı raylı sistemler. Dayanıklı kontrol, PID kontrol ve raylı sistemlerin modellenmesi, benzetimi ve sinyalizasyonu üzerine çalışıyor."
 aliases: ["/ev-sayfasi-2/"]
 baslik: "Prof. Dr. Mehmet Turan Söylemez · Otomatik Kontrol ve Raylı Sistemler · İTÜ"
-adNotu: "Yayınlarda adım M. T. Söylemez, M. Turan Söylemez, Turan Söylemez ve Mehmet Söylemez biçimlerinde, Türkçe karakter kullanılmayan yerlerde Mehmet Turan Soylemez olarak geçer."
-altbaslik: "Kontrol ve Otomasyon Mühendisliği Profesörü · Uzmanlık: Raylı Sistemler"
+adNotu: "Yayınlarda adı M. T. Söylemez, M. Turan Söylemez, Turan Söylemez ve Mehmet Söylemez biçimlerinde, Türkçe karakter kullanılmayan yerlerde Mehmet Turan Soylemez olarak geçer."
+altbaslik: "Kontrol ve Otomasyon Mühendisliği Alanında Profesör · Uzmanlık: Raylı Sistemler"
 unvan: "Prof. Dr. · İTÜ Kontrol ve Otomasyon<br>Mühendisliği Bölüm Başkanı"
 dongu:
   - {ad: "Öğren", alt: "Dersler", url: "/dersler/"}
@@ -19,8 +19,8 @@ motto:
   - {once: "bildiğini bilmeyen kişiye", fiil: "hatırlat", son: ",", sinyal: "yanıp sönen sarı · hazırlan"}
   - {once: "bildiğini bilen kişiyi", fiil: "takip et", son: ".", sinyal: "yeşil · yol açık"}
 kisaca:
-  - "Lisansımı İTÜ Kontrol ve Bilgisayar Mühendisliği'nden (1991), yüksek lisansımı Victoria University of Manchester'dan (1994), doktoramı UMIST'ten (1999) aldım. 2000'den beri İTÜ'deyim; 2024'ten beri Kontrol ve Otomasyon Mühendisliği Bölüm Başkanı ve Senato üyesiyim."
-  - "IEEE kıdemli üyesi, IFAC TC 7.4 Ulaştırma Sistemleri Teknik Komitesi başkanı ve TOK genel sekreteriyim. 100'den fazla endüstriyel projede yer aldım; 2016'dan beri ortak kurucusu olduğum [HISIM Teknoloji](https://hisim.com.tr/)'nin genel müdürüyüm."
+  - "Lisansını İTÜ Kontrol ve Bilgisayar Mühendisliği'nden (1991), yüksek lisansını Victoria University of Manchester'dan (1994), doktorasını UMIST'ten (1999) aldı. 2000'den beri İTÜ'de; 2024'ten beri Kontrol ve Otomasyon Mühendisliği Bölüm Başkanı ve Senato üyesi."
+  - "IEEE kıdemli üyesi, IFAC TC 7.4 Ulaştırma Sistemleri Teknik Komitesi başkanı ve TOK genel sekreteri. 100'den fazla endüstriyel projede yer aldı; 2016'dan beri ortak kurucusu olduğu [HISIM Teknoloji](https://hisim.com.tr/)'nin genel müdürü."
 oneCikanlar:
   - {b: "Doktora, UMIST, 1999", a: "Kontrol mühendisliği"}
   - {b: "IEEE Senior Member", a: "2017'den beri"}

@@ -1,10 +1,10 @@
 ---
 title: "M. Turan Söylemez"
 translationKey: "home"
-lead: "I work on robust control, PID control, and the modelling, simulation and signalling of railway systems."
-description: "Professor of Control and Automation Engineering at Istanbul Technical University, specialising in railway systems. I work on robust control, PID control, and the modelling, simulation and signalling of railway systems."
+lead: "Works on robust control, PID control, and the modelling, simulation and signalling of railway systems."
+description: "Professor of Control and Automation Engineering at Istanbul Technical University, specialising in railway systems. Works on robust control, PID control, and the modelling, simulation and signalling of railway systems."
 baslik: "Prof. Dr. Mehmet Turan Söylemez · Automatic Control and Railway Systems · ITU"
-adNotu: "In publications my name also appears as M. T. Söylemez, M. Turan Söylemez, Turan Söylemez and Mehmet Söylemez, and without Turkish characters as Mehmet Turan Soylemez."
+adNotu: "In publications his name also appears as M. T. Söylemez, M. Turan Söylemez, Turan Söylemez and Mehmet Söylemez, and without Turkish characters as Mehmet Turan Soylemez."
 altbaslik: "Professor of Control and Automation Engineering · Specialising in Railway Systems"
 unvan: "Prof. Dr. · Chair, Control and Automation<br>Engineering Department, ITU"
 dongu:
@@ -18,8 +18,8 @@ motto:
   - {fiil: "Remind", son: " one who does not know he knows,", sinyal: "flashing yellow · get ready"}
   - {fiil: "Follow", son: " one who knows he knows.", sinyal: "green · line clear"}
 kisaca:
-  - "I received my BSc in control and computer engineering from Istanbul Technical University (1991) my MSc from the Victoria University of Manchester (1994) and my PhD from UMIST (1999). I have been at ITU since 2000, and since 2024 I chair the Control and Automation Engineering Department and serve on the University Senate."
-  - "I am a senior member of IEEE, chair of IFAC TC 7.4 (Transportation Systems) and general secretary of TOK. I have taken part in more than 100 industrial projects and am co-founder and general manager of [HISIM Technology](https://hisim.com.tr/)."
+  - "Received his BSc in control and computer engineering from Istanbul Technical University (1991), his MSc from the Victoria University of Manchester (1994) and his PhD from UMIST (1999). At ITU since 2000; since 2024 chair of the Control and Automation Engineering Department and a member of the University Senate."
+  - "Senior member of IEEE, chair of IFAC TC 7.4 (Transportation Systems) and general secretary of TOK. Has taken part in more than 100 industrial projects; co-founder and, since 2016, general manager of [HISIM Technology](https://hisim.com.tr/)."
 oneCikanlar:
   - {b: "PhD, UMIST, 1999", a: "Control engineering"}
   - {b: "IEEE Senior Member", a: "since 2017"}
