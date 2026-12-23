@@ -3,6 +3,9 @@ title: "KOM 604E – Robust Control Systems"
 translationKey: "kom604e"
 aliases: ["/kom604e/"]
 weight: 5
+kanonikDil: "en"  # içerik öteki dildeki sayfayla aynı: canonical oraya, site haritasında yok
+sitemap:
+  disable: true
 ---
 <!-- kaynak: http://soylemez.com/kom604e/ · son değişiklik 2017-02-26 -->
 

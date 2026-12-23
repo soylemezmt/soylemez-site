@@ -3,6 +3,9 @@ title: "KOM 501E – Control of Systems with Parameter Uncertainties"
 translationKey: "kom501e"
 aliases: ["/kom501e/"]
 weight: 4
+kanonikDil: "en"  # içerik öteki dildeki sayfayla aynı: canonical oraya, site haritasında yok
+sitemap:
+  disable: true
 ---
 <!-- kaynak: http://soylemez.com/kom501e/ · son değişiklik 2017-09-11 -->
 

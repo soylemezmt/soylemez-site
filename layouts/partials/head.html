@@ -10,15 +10,23 @@
 {{- if .IsHome }}
 <meta name="keywords" content="{{ delimit (first 6 hugo.Data.kimlik.adlar) ", " }}, {{ delimit (index hugo.Data.kimlik.konular .Site.Language.Lang) ", " }}">
 {{- end }}
-<link rel="canonical" href="{{ .Permalink }}">
+{{- /* İki dilde aynı içerikli sayfalar (ör. İngilizce dersler): kopyada kanonikDil = asıl sayfanın dili.
+       Kopyanın canonical'ı asıl sayfayı gösterir; bu çiftte hreflang yazılmaz (içerik tek dilde). */}}
+{{- $canon := .Permalink }}
+{{- $tekDil := false }}
+{{- range .AllTranslations }}{{ if .Params.kanonikDil }}{{ $tekDil = true }}{{ end }}{{ end }}
+{{- with .Params.kanonikDil }}{{ range $.AllTranslations }}{{ if eq .Language.Lang $.Params.kanonikDil }}{{ $canon = .Permalink }}{{ end }}{{ end }}{{ end }}
+<link rel="canonical" href="{{ $canon }}">
+{{- if not $tekDil }}
 {{- range .AllTranslations }}
 <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
 {{- end }}
 {{- if .IsTranslated }}{{ range .AllTranslations }}{{ if eq .Language.Lang "tr" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}{{ end }}
+{{- end }}
 <meta property="og:type" content="{{ if .IsHome }}profile{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
-<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:url" content="{{ $canon }}">
 <meta property="og:locale" content="{{ replace .Site.Language.Locale "-" "_" }}">
 {{- with resources.Get .Site.Params.photo }}{{ with .Fill "600x600 Center" }}
 <meta property="og:image" content="{{ .Permalink }}">

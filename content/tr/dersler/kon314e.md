@@ -3,6 +3,9 @@ title: "KON 314E – Control System Design"
 translationKey: "kon314e"
 aliases: ["/kon314e/"]
 weight: 2
+kanonikDil: "en"  # içerik öteki dildeki sayfayla aynı: canonical oraya, site haritasında yok
+sitemap:
+  disable: true
 ---
 <!-- kaynak: http://soylemez.com/kon314e/ · son değişiklik 2017-02-26 -->
 
