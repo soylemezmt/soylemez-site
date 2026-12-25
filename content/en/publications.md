@@ -2,7 +2,7 @@
 title: "Publications"
 translationKey: "publications"
 layout: "yayinlar"
-aliases: ["/makaleler/", "/yayinlar/"]
+aliases: ["/makaleler/", "/yayinlar/", "/pubs/", "/pubs/fault-diagnosis-in-fixed-block-railway-signaling-systems-a-discrete-event-systems-approach/"]
 ---
 
 Full texts are mostly available through the DOI links. For up-to-date citation data please see my
